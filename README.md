@@ -6,4 +6,5 @@ Apuntes y material de la asignatura (máster). Contenido:
 - Examen test entero ALI.pdf
 - Presentaciones de los bloques 1–4 (curso 2026/27)
 - [Test de la asignatura](test/TEST.md): 185 preguntas tipo test de los cuatro bloques, con soluciones y página del PDF
-- [Test interactivo](test/test_interactivo.html): las mismas 185 preguntas autocorregibles; descárgalo y ábrelo en el navegador
+- [Test interactivo](test/test_interactivo.html): las mismas 185 preguntas autocorregibles, con historial de fallos guardado en el navegador («Repasar falladas», «Ver mis fallos», descargar la lista y borrar el historial); descárgalo y ábrelo en el navegador
+- Banco de preguntas del test: `herramientas/bancos/ali.json` (se regenera con `herramientas/generar_test.py`)

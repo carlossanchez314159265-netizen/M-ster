@@ -1,0 +1,2056 @@
+{
+ "titulo": "Test ALI",
+ "asignatura": "Apoyo Logístico Integrado · UPM Navales",
+ "descripcion": "185 preguntas de los cuatro bloques. Preguntas originales sacadas de las presentaciones, no de exámenes anteriores (unas pocas se inspiran en los controles de otros años y lo indican). Elige una opción y verás al momento si es correcta, por qué y en qué página repasarlo.",
+ "etiqueta": "Test ALI",
+ "clave": "ali-test-1",
+ "temas": {
+  "1": "B1 · Fundamentos del ALI y RAMS",
+  "2": "B2 · Contexto, ciclo de vida y elementos ALI",
+  "3": "B3 · Mantenimiento, RAMS y disponibilidad",
+  "4": "B4 · LCC, normas y tendencias"
+ },
+ "temas_cortos": {
+  "1": "B1",
+  "2": "B2",
+  "3": "B3",
+  "4": "B4"
+ },
+ "preguntas": [
+  {
+   "tema": 1,
+   "pregunta": "Según el Bloque 1, el ALI/ILS es ante todo…",
+   "correcta": "Una disciplina de ingeniería de sistemas orientada a todo el ciclo de vida.",
+   "incorrectas": [
+    "La logística de almacén de un astillero o una base naval.",
+    "Un departamento de compras de repuestos y consumibles.",
+    "Una actividad que empieza cuando el buque entra en servicio."
+   ],
+   "explicacion": "«ALI/ILS no es logística de almacén»: es una disciplina de ingeniería de sistemas orientada a que el sistema sea operable, mantenible, disponible, seguro y coste-eficiente. B1 p.3."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Cuál es el resultado esperado del ALI?",
+   "correcta": "Disponibilidad operacional con un coste aceptable.",
+   "incorrectas": [
+    "Tener a bordo repuestos de todos los equipos instalados.",
+    "Reducir al mínimo el precio de adquisición del sistema.",
+    "Entregar toda la documentación técnica exigida por contrato."
+   ],
+   "explicacion": "El resultado no es solo «tener repuestos», sino asegurar disponibilidad operacional con coste aceptable. B1 p.3."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué documento debe actuar como integrador de responsabilidades, hitos y entregables del apoyo?",
+   "correcta": "El plan de ILS/ALI, que integra responsabilidades, hitos y entregables.",
+   "incorrectas": [
+    "El catálogo ilustrado de repuestos (IPB).",
+    "El contrato de construcción firmado con el astillero.",
+    "El manual de operación y mantenimiento del fabricante."
+   ],
+   "explicacion": "El plan de ILS/ALI actúa como documento integrador de responsabilidades, hitos y entregables. B1 p.3."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué es la ALP-10?",
+   "correcta": "La guía OTAN sobre ALI para programas multinacionales de armamento.",
+   "incorrectas": [
+    "La norma IEC que fija los requisitos de gestión de la dependabilidad.",
+    "La especificación ASD/AIA para publicaciones técnicas estructuradas.",
+    "La norma ISO que establece el sistema de gestión de activos físicos."
+   ],
+   "explicacion": "ALP-10: NATO Guidance on Integrated Logistics Support for Multinational Armament Programmes. B1 p.4."
+  },
+  {
+   "tema": 1,
+   "pregunta": "«Design for Support» frente a «Support the Design» significa…",
+   "correcta": "Diseñar el sistema teniendo en cuenta desde el inicio cómo se sostendrá.",
+   "incorrectas": [
+    "Dar soporte a un diseño ya cerrado y entregado.",
+    "Definir el apoyo logístico una vez entregado el buque.",
+    "Sustituir decisiones de diseño por contratos de soporte."
+   ],
+   "explicacion": "Diseñar para el sostenimiento en lugar de sostener un diseño ya hecho. B1 p.5."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Al seleccionar una bomba crítica de refrigeración para un buque de guerra, ¿qué criterio NO es suficiente por sí solo?",
+   "correcta": "Su precio de adquisición.",
+   "incorrectas": [
+    "Su accesibilidad y el nivel de reparación previsto.",
+    "Los repuestos a bordo y las herramientas necesarias.",
+    "El tiempo de recuperación del sistema tras una avería."
+   ],
+   "explicacion": "No debe analizarse solo por su precio: hay que considerar accesibilidad, repuestos, herramientas, formación, manuales, nivel de reparación y tiempo de recuperación. B1 p.6."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué decisión es barata en la adquisición pero puede salir cara en el sostenimiento?",
+   "correcta": "Instalar una bomba más barata en una zona de difícil acceso.",
+   "incorrectas": [
+    "Elegir equipos estandarizados con los del resto de la flota.",
+    "Incorporar capacidad de monitorización y autodiagnóstico.",
+    "Diseñar teniendo en cuenta el nivel de reparación a bordo y en tierra."
+   ],
+   "explicacion": "Cada intervención exigirá más horas, desmontajes y tiempo de indisponibilidad. Las otras tres son buenas prácticas (su ausencia es lo que sale caro). B1 p.7."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Cuál de estos elementos NO figura en la lista de lo que debe estar definido antes de entregar el buque (B1)?",
+   "correcta": "El plan de desguace.",
+   "incorrectas": [
+    "Los objetivos RAMS y sus métricas de seguimiento.",
+    "La formación de operadores y de mantenedores.",
+    "Los acuerdos de apoyo industrial y de cadena de suministro."
+   ],
+   "explicacion": "La lista incluye plan de mantenimiento, repuestos iniciales, manuales, herramientas, formación, niveles de mantenimiento, seguridad, configuración logística, apoyo industrial y objetivos RAMS. B1 p.7."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Parque eólico offshore: ¿por qué el equipo ALI defiende el convertidor B (un 8 % más caro, modular y con autodiagnóstico)?",
+   "correcta": "Porque cada avería exige técnicos, medios marítimos y buen tiempo.",
+   "incorrectas": [
+    "Porque reduce el presupuesto inicial del proyecto de inversión.",
+    "Porque así ya no hace falta definir repuestos ni niveles de mantenimiento.",
+    "Porque el fabricante garantiza contractualmente que nunca fallará."
+   ],
+   "explicacion": "Mientras se espera, el aerogenerador no produce; ahorrar miles al principio puede costar millones durante la vida útil. B1 p.9."
+  },
+  {
+   "tema": 1,
+   "pregunta": "En ese mismo caso, ¿qué pide la Dirección?",
+   "correcta": "Un análisis de ciclo de vida que equilibre coste, riesgo y disponibilidad.",
+   "incorrectas": [
+    "Elegir la opción A para no superar el presupuesto inicial.",
+    "Elegir la opción B porque la recomienda el fabricante.",
+    "Aplazar la decisión hasta la primera avería en servicio."
+   ],
+   "explicacion": "La Dirección solicita un análisis de ciclo de vida que equilibre coste, riesgo y disponibilidad durante 25 años. B1 p.9."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué fases del ciclo de vida enumera el Bloque 1?",
+   "correcta": "Concepto, diseño, producción, operación, modernización y retirada del sistema.",
+   "incorrectas": [
+    "Concepto, diseño, construcción, pruebas de mar, entrega y periodo de garantía.",
+    "Especificación, contratación, construcción, aceptación y explotación comercial.",
+    "Adquisición, almacenamiento, transporte, distribución, consumo y reposición."
+   ],
+   "explicacion": "B1 p.10."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Para qué sirve el LSA (Logistic Support Analysis)?",
+   "correcta": "Para traducir los requisitos de misión en requisitos de soporte logístico.",
+   "incorrectas": [
+    "Para calcular el precio de adquisición de cada equipo del buque.",
+    "Para registrar los fallos reales una vez el buque está en servicio.",
+    "Para codificar y clasificar los repuestos en el almacén de la base."
+   ],
+   "explicacion": "B1 p.10."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Cuándo empieza el ALI?",
+   "correcta": "Cuando se especifican requisitos y se decide la arquitectura.",
+   "incorrectas": [
+    "Cuando el buque sufre su primera avería importante en servicio.",
+    "En la entrega, con la firma del acta de recepción del buque.",
+    "Al iniciar la modernización de media vida de la plataforma."
+   ],
+   "explicacion": "«ALI/ILS no empieza cuando el buque falla». B1 p.10."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Según el Bloque 1, ¿qué «cierra el ciclo» y alimenta mejoras?",
+   "correcta": "El dato en servicio (fallos reales, consumos, alarmas).",
+   "incorrectas": [
+    "El acta de entrega del buque.",
+    "El catálogo de repuestos iniciales.",
+    "El plan de retirada y reciclaje."
+   ],
+   "explicacion": "Fallos reales, consumos, alarmas y mantenimiento alimentan mejoras. B1 p.10."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Dos motores cumplen la potencia. A es más barato; B es más caro, más fiable y con red logística global. ¿Qué elegiría cada responsable?",
+   "correcta": "Quien solo entrega: A. Quien opera 30 años: B.",
+   "incorrectas": [
+    "B en ambos casos, porque tiene menor coste de adquisición.",
+    "A en ambos casos, porque cumple igual los requisitos de potencia.",
+    "Quien solo entrega: B. Quien opera 30 años: A, por precio."
+   ],
+   "explicacion": "Es la contraposición coste de adquisición frente a coste del ciclo de vida (LCC). B1 p.13."
+  },
+  {
+   "tema": 1,
+   "pregunta": "En la comparación logística tradicional / ALI, ¿qué métricas corresponden al ALI?",
+   "correcta": "RAMS, LCC, disponibilidad y tiempo de reparación.",
+   "incorrectas": [
+    "Plazo de entrega, nivel de stock y coste del transporte.",
+    "Número de pedidos servidos y rotación anual del almacén.",
+    "Horas facturadas por técnico y número de repuestos vendidos."
+   ],
+   "explicacion": "La logística tradicional mide entrega, stock y transporte. B1 p.14."
+  },
+  {
+   "tema": 1,
+   "pregunta": "En la logística tradicional, el ejemplo naval típico es…",
+   "correcta": "Pedir el repuesto cuando el equipo ya ha fallado a bordo.",
+   "incorrectas": [
+    "Diseñar el acceso al equipo antes de la entrega.",
+    "Definir el manual y la formación antes de entregar.",
+    "Integrar el apoyo con la ingeniería de sistemas."
+   ],
+   "explicacion": "El ALI, en cambio, diseña acceso, repuesto, manual, formación y mantenimiento antes de la entrega. B1 p.14."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Según las tendencias del Bloque 1, el futuro del ILS no es producir documentos, sino…",
+   "correcta": "Gestionar información fiable durante todo el ciclo de vida.",
+   "incorrectas": [
+    "Producir manuales en papel más completos y más detallados.",
+    "Externalizar todo el mantenimiento a los fabricantes de equipos.",
+    "Reducir al mínimo la plantilla de mantenedores embarcados."
+   ],
+   "explicacion": "Del ILS documental al ILS digital. B1 p.15."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué aporta el gemelo digital según el Bloque 1?",
+   "correcta": "Convierte datos operativos en simulación y predicción.",
+   "incorrectas": [
+    "Sustituye al sistema físico durante las pruebas de mar.",
+    "Es un modelo 3D del buque que no usa datos de operación.",
+    "Es un duplicado físico del equipo guardado como repuesto."
+   ],
+   "explicacion": "Capacidad de simulación, predicción y mejora continua. B1 p.15."
+  },
+  {
+   "tema": 1,
+   "pregunta": "«De mantener equipos a garantizar disponibilidad»: el éxito se mide por…",
+   "correcta": "La disponibilidad que se garantiza al cliente u operador.",
+   "incorrectas": [
+    "El número de averías reparadas cada año.",
+    "Las horas de mantenimiento realizadas y facturadas.",
+    "La cantidad de repuestos disponibles en almacén."
+   ],
+   "explicacion": "B1 p.16."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué integración permite evaluar la soportabilidad desde las primeras fases mediante modelos digitales?",
+   "correcta": "MBSE + ILS.",
+   "incorrectas": [
+    "PBL + contratos de suministro.",
+    "GMAO + inventario de almacén.",
+    "FMECA + análisis de vibraciones."
+   ],
+   "explicacion": "La integración de ILS y MBSE permite evaluar y optimizar la soportabilidad desde el diseño. B1 p.16."
+  },
+  {
+   "tema": 1,
+   "pregunta": "En RAMS, la «S» significa…",
+   "correcta": "Safety (seguridad).",
+   "incorrectas": [
+    "Supportability (soportabilidad).",
+    "Sustainability (sostenibilidad).",
+    "Survivability (supervivencia)."
+   ],
+   "explicacion": "Reliability, Availability, Maintainability, Safety. B1 p.18."
+  },
+  {
+   "tema": 1,
+   "pregunta": "¿Qué define la mantenibilidad?",
+   "correcta": "La facilidad y la rapidez con que se mantiene o restaura el sistema.",
+   "incorrectas": [
+    "La capacidad de funcionar sin fallo bajo condiciones definidas.",
+    "El grado en que el sistema está disponible cuando se requiere.",
+    "La ausencia de daño inaceptable a personas, sistema o entorno."
+   ],
+   "explicacion": "Las otras definiciones son fiabilidad, disponibilidad y seguridad. B1 p.18."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Un sistema muy fiable pero difícil de reparar…",
+   "correcta": "Puede ser menos disponible que otro que falla más.",
+   "incorrectas": [
+    "Siempre será el más disponible, porque falla menos que los demás.",
+    "Tendrá igual disponibilidad que cualquier sistema con su mismo MTBF.",
+    "No requiere repuestos ni personal de mantenimiento cualificado."
+   ],
+   "explicacion": "Otro con más averías pero tiempos de recuperación mucho menores puede ofrecer mayor disponibilidad. B1 p.19."
+  },
+  {
+   "tema": 1,
+   "pregunta": "Aumentar la fiabilidad (R) de un sistema…",
+   "correcta": "Reduce fallos, pero no mejora A si se repara lentamente.",
+   "incorrectas": [
+    "Garantiza siempre una mayor disponibilidad operacional del sistema.",
+    "No tiene ningún efecto sobre el número de fallos del sistema.",
+    "Hace innecesario el apoyo logístico durante la vida del sistema."
+   ],
+   "explicacion": "La disponibilidad combina fiabilidad, mantenibilidad y eficacia del apoyo logístico. B1 p.19."
+  },
+  {
+   "tema": 1,
+   "pregunta": "F110: «porcentaje de tareas realizables a bordo sin apoyo externo» es un indicador de…",
+   "correcta": "Mantenibilidad.",
+   "incorrectas": [
+    "Fiabilidad.",
+    "Disponibilidad.",
+    "Seguridad."
+   ],
+   "explicacion": "Junto con MTTR, tiempo de diagnóstico o personas necesarias para reparar. B1 p.20."
+  },
+  {
+   "tema": 1,
+   "pregunta": "F110: «número de días al año disponibles para operaciones» es un indicador de…",
+   "correcta": "Disponibilidad.",
+   "incorrectas": [
+    "Fiabilidad.",
+    "Mantenibilidad.",
+    "Seguridad."
+   ],
+   "explicacion": "B1 p.20."
+  },
+  {
+   "tema": 1,
+   "pregunta": "F110: «probabilidad de completar una misión de 30 días sin fallo crítico» es un indicador de…",
+   "correcta": "Fiabilidad.",
+   "incorrectas": [
+    "Disponibilidad.",
+    "Mantenibilidad.",
+    "Seguridad."
+   ],
+   "explicacion": "Igual que MTBF o millas navegadas sin fallo de propulsión. B1 p.20."
+  },
+  {
+   "tema": 1,
+   "pregunta": "F110: «probabilidad de pérdida de propulsión durante una maniobra crítica» es un indicador de…",
+   "correcta": "Seguridad.",
+   "incorrectas": [
+    "Fiabilidad.",
+    "Mantenibilidad.",
+    "Disponibilidad."
+   ],
+   "explicacion": "Aparece en la columna Safety. B1 p.20."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál es el objetivo del ALI, común a entornos militar y civil?",
+   "correcta": "Maximizar la disponibilidad durante todo el ciclo de vida optimizando recursos.",
+   "incorrectas": [
+    "Maximizar la capacidad de combate sin atender al coste.",
+    "Minimizar el precio de compra de cada equipo instalado.",
+    "Garantizar el retorno de la inversión del astillero constructor."
+   ],
+   "explicacion": "B2 p.3."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál de estas es una prioridad típica del entorno CIVIL?",
+   "correcta": "Rentabilidad del negocio.",
+   "incorrectas": [
+    "Éxito de la misión.",
+    "Supervivencia del sistema.",
+    "Seguridad nacional."
+   ],
+   "explicacion": "Civil: rentabilidad, disponibilidad del servicio, capacidad productiva, eficiencia económica, competitividad. B2 p.3."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Por qué el ALI es especialmente necesario en buques militares?",
+   "correcta": "Operan lejos de sus bases y con pocos repuestos.",
+   "incorrectas": [
+    "Porque sus averías solo tienen consecuencias económicas.",
+    "Porque siempre pueden volver a puerto para reparar.",
+    "Porque su indisponibilidad no compromete la misión."
+   ],
+   "explicacion": "Largos despliegues, entornos hostiles y acceso limitado a repuestos o asistencia. B2 p.4."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Un ferry fuera de servicio en temporada alta provoca, sobre todo…",
+   "correcta": "Pérdidas económicas, penalizaciones contractuales y menos ingresos.",
+   "incorrectas": [
+    "Un riesgo directo para la seguridad nacional.",
+    "La pérdida de capacidad de combate de la flota.",
+    "La desmilitarización anticipada del buque."
+   ],
+   "explicacion": "En el ámbito civil las consecuencias se relacionan con el negocio. B2 p.5."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué es un stakeholder según el Bloque 2?",
+   "correcta": "Cualquiera que influye en el sistema o se ve afectado por él.",
+   "incorrectas": [
+    "Solo el cliente que firma el contrato y paga la adquisición.",
+    "El usuario final que opera el sistema a diario a bordo.",
+    "Las empresas que diseñan, fabrican e integran el sistema."
+   ],
+   "explicacion": "Cualquier persona u organización que puede influir en el sistema o verse afectada por él durante su ciclo de vida. B2 p.6."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué tipos de complejidad cita el Bloque 2?",
+   "correcta": "Técnica, organizativa, económica y operativa.",
+   "incorrectas": [
+    "Estructural, térmica, eléctrica y de control.",
+    "Estratégica, táctica, operacional y logística.",
+    "Funcional, física, lógica y de interfaces."
+   ],
+   "explicacion": "B2 p.6."
+  },
+  {
+   "tema": 2,
+   "pregunta": "MoD, Armada o naviera, preocupados por capacidad, disponibilidad, coste total y ROI, son stakeholders…",
+   "correcta": "Estratégicos.",
+   "incorrectas": [
+    "Operativos.",
+    "Logísticos.",
+    "Industriales."
+   ],
+   "explicacion": "Definen el propósito del sistema. B2 p.7."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué stakeholders se preguntan «¿funciona cuando lo necesito?, ¿es seguro?, ¿es fácil de utilizar?»?",
+   "correcta": "Operativos.",
+   "incorrectas": [
+    "Estratégicos.",
+    "De mantenimiento.",
+    "Industriales."
+   ],
+   "explicacion": "Tripulación, operadores y personal de misión. B2 p.7."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Accesibilidad, tiempos de reparación, herramientas y formación preocupan sobre todo a los stakeholders…",
+   "correcta": "De mantenimiento.",
+   "incorrectas": [
+    "Logísticos.",
+    "Estratégicos.",
+    "Operativos."
+   ],
+   "explicacion": "B2 p.7."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál es el objetivo de los stakeholders logísticos?",
+   "correcta": "Minimizar esperas y costes de sostenimiento.",
+   "incorrectas": [
+    "Cumplir requisitos, reducir riesgos técnicos y entregar en plazo.",
+    "Definir el propósito del sistema y asegurar su retorno de inversión.",
+    "Que el sistema sea seguro y fácil de utilizar en el día a día."
+   ],
+   "explicacion": "Gestionan repuestos, inventarios, transporte y almacenamiento. Las otras son de industriales, estratégicos y operativos. B2 p.7."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Sustitución del grupo electrógeno: diseñador, operador, jefe de mantenimiento y financiero opinan distinto. ¿Quién tiene razón?",
+   "correcta": "Todos tienen razón desde su punto de vista; el ALI busca el óptimo global.",
+   "incorrectas": [
+    "El diseñador, porque la opción A es más potente y compacta.",
+    "El responsable financiero, porque la opción A es más barata.",
+    "El jefe de mantenimiento, porque B es más fácil de mantener."
+   ],
+   "explicacion": "La función del ALI es encontrar la solución que maximice el rendimiento global durante todo el ciclo de vida. B2 p.9."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Los stakeholders optimizan su parte del problema. ¿Qué intenta optimizar el ALI?",
+   "correcta": "El sistema completo durante todo su ciclo de vida.",
+   "incorrectas": [
+    "La parte de cada stakeholder por separado.",
+    "Únicamente el coste de adquisición.",
+    "El margen del astillero constructor."
+   ],
+   "explicacion": "B2 p.8."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Por qué una naviera puede considerar económicamente óptimo un 97 % de disponibilidad?",
+   "correcta": "Porque el 99,9 % puede no justificarse financieramente.",
+   "incorrectas": [
+    "Porque la normativa civil prohíbe superar el 97 % de disponibilidad.",
+    "Porque sus buques no necesitan ningún mantenimiento preventivo.",
+    "Porque la disponibilidad de sus buques no afecta a sus ingresos."
+   ],
+   "explicacion": "En civil la disponibilidad se equilibra con la rentabilidad (análisis coste-beneficio). B2 p.10."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Según el ejemplo del Bloque 2, una fragata debe estar preparada para desplegarse en…",
+   "correcta": "48 horas.",
+   "incorrectas": [
+    "24 horas.",
+    "7 días.",
+    "15 días."
+   ],
+   "explicacion": "B2 p.10."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En sistemas militares, frente a la capacidad operativa, el coste…",
+   "correcta": "Pasa en muchos casos a un segundo plano frente a la capacidad operativa.",
+   "incorrectas": [
+    "Es siempre el criterio decisivo de selección.",
+    "Se fija exclusivamente por análisis coste-beneficio.",
+    "No se tiene en cuenta en ninguna fase del programa."
+   ],
+   "explicacion": "B2 p.10."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué métrica es característica de los programas CIVILES en el Bloque 2?",
+   "correcta": "ROI.",
+   "incorrectas": [
+    "Preparación para la misión.",
+    "Sostenibilidad en despliegue.",
+    "Disponibilidad operativa (Ao) de combate."
+   ],
+   "explicacion": "Civil: disponibilidad de flota, costes de operación y mantenimiento, beneficio y ROI. B2 p.11."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Una naviera con 20 portacontenedores y una marina con 5 fragatas exigen ambas un 95 % de disponibilidad. ¿Buscan lo mismo?",
+   "correcta": "No: coincide la cifra, pero no la motivación ni el riesgo aceptable.",
+   "incorrectas": [
+    "Sí: si la cifra es la misma, también lo es la estrategia logística.",
+    "No: la fragata mide la fiabilidad y la naviera la mantenibilidad.",
+    "Sí, siempre que ambas usen el mismo GMAO y el mismo proveedor."
+   ],
+   "explicacion": "Las métricas pueden ser idénticas, pero motivaciones, riesgos aceptables y estrategias logísticas difieren. B2 pp.11–12."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En muchos sistemas complejos, ¿qué parte del coste suele corresponder a operación y mantenimiento?",
+   "correcta": "70-80 %.",
+   "incorrectas": [
+    "20-30 %.",
+    "Alrededor del 50 %.",
+    "Menos del 10 %."
+   ],
+   "explicacion": "Diseño y construcción: 20-30 %. B2 p.13."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿En qué fase del ciclo de vida se obtiene el mayor retorno del ILS?",
+   "correcta": "Diseño.",
+   "incorrectas": [
+    "Operación.",
+    "Modernización.",
+    "Retirada del servicio."
+   ],
+   "explicacion": "Las decisiones de diseño determinan repuestos futuros, coste de mantenimiento y tamaño de la tripulación. B2 p.14."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué análisis se realizan en la fase de diseño según el Bloque 2?",
+   "correcta": "Análisis de fiabilidad y mantenibilidad, FMECA, LORA y RCM.",
+   "incorrectas": [
+    "Desmilitarización, reciclaje y gestión ambiental.",
+    "Pruebas de mar, aceptación y entrega al cliente.",
+    "Actualización documental y soporte técnico en servicio."
+   ],
+   "explicacion": "B2 p.14."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál es la fase más larga del ciclo de vida de un buque?",
+   "correcta": "Operación.",
+   "incorrectas": [
+    "Diseño.",
+    "Construcción e integración.",
+    "Modernización."
+   ],
+   "explicacion": "Pueden transcurrir 30 e incluso más de 50 años. B2 p.14."
+  },
+  {
+   "tema": 2,
+   "pregunta": "La desmilitarización pertenece a la fase de…",
+   "correcta": "Retirada del servicio.",
+   "incorrectas": [
+    "Modernización.",
+    "Construcción e integración.",
+    "Operación."
+   ],
+   "explicacion": "Junto con gestión ambiental, reutilización y reciclaje y eliminación de repuestos. B2 p.14."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En la fase de construcción e integración, el ILS…",
+   "correcta": "Genera manuales, catálogos y material formativo.",
+   "incorrectas": [
+    "Define por primera vez la dotación y la velocidad del buque.",
+    "Gestiona la desmilitarización y el reciclaje de los equipos.",
+    "Sustituye radares y sensores por otros de nueva generación."
+   ],
+   "explicacion": "Además se validan los requisitos logísticos. B2 p.14."
+  },
+  {
+   "tema": 2,
+   "pregunta": "«Supply Support» en la terminología militar española es…",
+   "correcta": "Apoyo al Abastecimiento.",
+   "incorrectas": [
+    "Apoyo al Suministro.",
+    "Embalaje, Manipulación, Almacenamiento y Transporte.",
+    "Apoyo a los Recursos Informáticos."
+   ],
+   "explicacion": "«Apoyo al Suministro» es la versión civil (Supply Chain Support). B2 p.15."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué significa PHST?",
+   "correcta": "Embalaje, manipulación, almacenamiento y transporte.",
+   "incorrectas": [
+    "Personal, herramientas, software y formación técnica.",
+    "Planificación, homologación, suministro y pruebas de taller.",
+    "Plan de mantenimiento de hélices, sistemas de gobierno y timón."
+   ],
+   "explicacion": "Packaging, Handling, Storage and Transportation. B2 p.15."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué elemento ILS es el CRS?",
+   "correcta": "Apoyo a los Recursos Informáticos.",
+   "incorrectas": [
+    "Equipos de Apoyo y Ensayo.",
+    "Formación y Adiestramiento.",
+    "Instalaciones e Infraestructuras."
+   ],
+   "explicacion": "Computer Resources Support. B2 p.15."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Los nombres clásicos de los elementos ILS proceden principalmente de…",
+   "correcta": "MIL-STD-1388 y la OTAN.",
+   "incorrectas": [
+    "ISO 55000 e ISO 55001.",
+    "La familia IEC 60300.",
+    "La especificación S1000D."
+   ],
+   "explicacion": "La terminología civil moderna habla más de asset management, technical publications, supply chain management… B2 p.15."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué NO define un plan de mantenimiento?",
+   "correcta": "El precio al que se venderá el sistema al cliente final.",
+   "incorrectas": [
+    "Qué actividades deben ejecutarse y cuándo.",
+    "Quién debe realizarlas y con qué recursos.",
+    "Cómo deben registrarse los resultados obtenidos."
+   ],
+   "explicacion": "B2 p.16."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál NO es un objetivo del plan de mantenimiento?",
+   "correcta": "Hacer más intervenciones.",
+   "incorrectas": [
+    "Mantener la disponibilidad operativa.",
+    "Aumentar la seguridad.",
+    "Optimizar costes."
+   ],
+   "explicacion": "Objetivos: disponibilidad, reducir averías, seguridad y optimizar costes. B2 p.17."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál es la secuencia correcta del diseño al plan de mantenimiento?",
+   "correcta": "FMECA → RCM → tareas → plan.",
+   "incorrectas": [
+    "RCM → FMECA → plan → tareas.",
+    "Plan → tareas → FMECA → RCM.",
+    "Tareas → plan → RCM → FMECA."
+   ],
+   "explicacion": "Qué puede fallar → qué hacer con esos fallos → qué tareas → cuándo y quién. B2 pp.18–23."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál es la pregunta clave del FMECA?",
+   "correcta": "¿Qué ocurre si este elemento falla y cuáles son sus efectos?",
+   "incorrectas": [
+    "¿Qué tarea preventiva evita de forma efectiva este fallo?",
+    "¿Cuánto cuesta el repuesto y cuál es su plazo de entrega?",
+    "¿Quién realiza la tarea, cuándo y con qué recursos?"
+   ],
+   "explicacion": "Resultado: lista priorizada de fallos según impacto. La segunda es la pregunta del RCM. B2 p.19."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En el FMECA de ejemplo, «lubricación insuficiente» del rodamiento es…",
+   "correcta": "La causa del fallo.",
+   "incorrectas": [
+    "El modo de fallo.",
+    "El efecto local.",
+    "El efecto en el sistema."
+   ],
+   "explicacion": "Modo: desgaste excesivo; efecto local: vibraciones elevadas; efecto en el sistema: parada de la bomba. B2 p.20."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En el FMECA de ejemplo, el sensor de temperatura con lectura errónea (S = 4, O = 4) tiene criticidad…",
+   "correcta": "Baja.",
+   "incorrectas": [
+    "Media.",
+    "Alta.",
+    "Crítica."
+   ],
+   "explicacion": "B2 p.20."
+  },
+  {
+   "tema": 2,
+   "pregunta": "Según el RCM de ejemplo, ¿qué decisión corresponde al fallo aleatorio de una tarjeta electrónica?",
+   "correcta": "Run-to-failure.",
+   "incorrectas": [
+    "Sustitución cada X horas.",
+    "Monitorización de vibraciones.",
+    "Rediseño obligatorio del equipo."
+   ],
+   "explicacion": "Un fallo aleatorio no se previene sustituyendo por tiempo. B2 p.21."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Qué hace el RCM con la información del FMECA?",
+   "correcta": "Decide la política de mantenimiento adecuada.",
+   "incorrectas": [
+    "Calcula el coste de adquisición de cada equipo.",
+    "Asigna los repuestos a cada almacén de la flota.",
+    "Redacta los manuales técnicos del fabricante."
+   ],
+   "explicacion": "Pregunta clave: ¿existe una acción que prevenga o detecte el fallo de forma efectiva? B2 p.21."
+  },
+  {
+   "tema": 2,
+   "pregunta": "¿Cuál NO es una de las decisiones posibles del RCM?",
+   "correcta": "Ampliar la garantía.",
+   "incorrectas": [
+    "Mantenimiento por condición.",
+    "Inspección funcional.",
+    "Rediseño."
+   ],
+   "explicacion": "Decisiones: preventivo por tiempo, por condición, inspección funcional, rediseño y run-to-failure. B2 p.21."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En el plan de mantenimiento de ejemplo, ¿cómo se traduce «run-to-failure» para la tarjeta electrónica?",
+   "correcta": "Repuesto en almacén y sustitución tras la avería.",
+   "incorrectas": [
+    "No hacer nada ni guardar repuesto alguno.",
+    "Cambiar la tarjeta cada 5.000 horas de servicio.",
+    "Medir vibraciones de la tarjeta cada tres meses."
+   ],
+   "explicacion": "Run-to-failure no significa «no planificar». B2 p.23."
+  },
+  {
+   "tema": 2,
+   "pregunta": "En el plan de ejemplo, la pérdida de rendimiento de la bomba se gestiona con…",
+   "correcta": "Medición de vibraciones cada 3 meses.",
+   "incorrectas": [
+    "Cambio del rodamiento cada 5.000 h.",
+    "Sustitución de la bomba tras el fallo.",
+    "Rediseño completo del impulsor."
+   ],
+   "explicacion": "Decisión RCM: monitorización de vibraciones. B2 p.23."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál NO es una razón por la que el mantenimiento naval es diferente?",
+   "correcta": "La abundancia de espacio y peso.",
+   "incorrectas": [
+    "El entorno marino y la corrosión.",
+    "El aislamiento geográfico del buque.",
+    "Los sistemas altamente integrados."
+   ],
+   "explicacion": "Hay limitaciones de espacio y peso, no abundancia. B3 p.3."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es la secuencia que plantea el Bloque 3?",
+   "correcta": "Degradación → defecto → fallo.",
+   "incorrectas": [
+    "Fallo → defecto → degradación.",
+    "Defecto → degradación → fallo.",
+    "Degradación → fallo → defecto."
+   ],
+   "explicacion": "B3 p.4."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué es un «fault» (defecto o avería)?",
+   "correcta": "Una condición anormal que puede provocar un fallo.",
+   "incorrectas": [
+    "La incapacidad de cumplir la función requerida.",
+    "El deterioro progresivo de las prestaciones con el tiempo.",
+    "Cualquier actividad para mantener o restaurar un equipo."
+   ],
+   "explicacion": "Las otras son failure, degradation y maintenance action. B3 p.4."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿En qué se diferencian reparación y restauración?",
+   "correcta": "La reparación elimina un problema; la restauración recupera la condición operativa.",
+   "incorrectas": [
+    "La restauración elimina un problema; la reparación recupera la condición operativa.",
+    "Son sinónimos: ambas devuelven el equipo al nivel de prestaciones requerido.",
+    "La reparación es siempre preventiva y la restauración siempre es correctiva."
+   ],
+   "explicacion": "B3 p.4."
+  },
+  {
+   "tema": 3,
+   "pregunta": "El MTBF se aplica a…",
+   "correcta": "Sistemas reparables: tiempo medio de funcionamiento entre fallos.",
+   "incorrectas": [
+    "Elementos no reparables, como fusibles o bombillas.",
+    "Solo a equipos electrónicos con tasa de fallo creciente.",
+    "Tiempos de reparación, no a tiempos de funcionamiento."
+   ],
+   "explicacion": "Para elementos no reparables se usa el MTTF. B3 pp.5 y 20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "El MTTF (Mean Time To Failure) es aplicable a…",
+   "correcta": "Elementos no reparables.",
+   "incorrectas": [
+    "Sistemas reparables con redundancia activa.",
+    "Equipos sometidos a mantenimiento por condición.",
+    "Cualquier equipo cuyo MTTR sea mayor de 24 h."
+   ],
+   "explicacion": "Ejemplos: fusibles, bombillas, cartuchos filtrantes. B3 p.20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un inconveniente del mantenimiento correctivo?",
+   "correcta": "Posibles daños secundarios.",
+   "incorrectas": [
+    "Requiere mucha planificación previa.",
+    "Tiene un coste inicial elevado.",
+    "Sustituye componentes todavía útiles."
+   ],
+   "explicacion": "Ventajas: no requiere planificación, bajo coste inicial, fácil de gestionar. Sustituir piezas útiles es un inconveniente del preventivo. B3 p.6."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un inconveniente del mantenimiento preventivo?",
+   "correcta": "Puede cambiar piezas todavía útiles.",
+   "incorrectas": [
+    "No permite planificar la logística.",
+    "Aumenta el número de averías.",
+    "Necesita sensores y análisis de datos."
+   ],
+   "explicacion": "También incrementa la carga de trabajo. Los sensores son inconveniente del predictivo. B3 p.6."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál NO es una técnica de mantenimiento predictivo?",
+   "correcta": "Cambio por horas.",
+   "incorrectas": [
+    "Termografía.",
+    "Análisis de aceite.",
+    "Ultrasonidos."
+   ],
+   "explicacion": "El tiempo calendario es un criterio del preventivo. B3 pp.6–7."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un inconveniente del mantenimiento predictivo?",
+   "correcta": "Necesita sensores y análisis de datos.",
+   "incorrectas": [
+    "Aumenta las intervenciones innecesarias.",
+    "Reduce la vida útil de los componentes.",
+    "Provoca muchos daños secundarios."
+   ],
+   "explicacion": "Ventajas: menos intervenciones innecesarias, máxima vida útil y menores costes. B3 p.7."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Las tecnologías digitales permiten evolucionar del preventivo tradicional hacia un mantenimiento…",
+   "correcta": "Predictivo e incluso prescriptivo.",
+   "incorrectas": [
+    "Exclusivamente correctivo.",
+    "Run-to-failure generalizado.",
+    "Preventivo por calendario."
+   ],
+   "explicacion": "IoT, sensórica, Big Data, IA y gemelos digitales. B3 p.8."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Un sensor detecta un aumento anormal de vibraciones en una bomba y se programa la intervención para la semana siguiente. ¿Qué mantenimiento es?",
+   "correcta": "Predictivo (por condición).",
+   "incorrectas": [
+    "Correctivo.",
+    "Preventivo.",
+    "Run to failure."
+   ],
+   "explicacion": "B3 p.9, caso 2."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Cada seis meses se analizan los aceites del reductor. ¿Qué mantenimiento es?",
+   "correcta": "Predictivo.",
+   "incorrectas": [
+    "Preventivo, porque es periódico.",
+    "Correctivo diferido.",
+    "Run to failure."
+   ],
+   "explicacion": "Aunque sea periódico, mide el estado real del equipo: es predictivo. B3 p.9, caso 5."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Se funde una bombilla del pasillo y se cambia cuando deja de funcionar. ¿Qué es?",
+   "correcta": "Run to failure.",
+   "incorrectas": [
+    "Preventivo.",
+    "Predictivo.",
+    "Mantenimiento por condición."
+   ],
+   "explicacion": "Decisión consciente de dejar funcionar hasta el fallo. B3 p.9, caso 3."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Cada 1.000 horas de operación se sustituye el filtro de combustible. ¿Qué es?",
+   "correcta": "Preventivo.",
+   "incorrectas": [
+    "Predictivo.",
+    "Correctivo.",
+    "Run to failure."
+   ],
+   "explicacion": "B3 p.9, caso 1."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Quién realiza el primer escalón (O-Level)?",
+   "correcta": "La dotación del buque o el personal técnico de la unidad.",
+   "incorrectas": [
+    "El personal técnico de la base naval.",
+    "Los especialistas del astillero.",
+    "El fabricante en sus instalaciones."
+   ],
+   "explicacion": "Mantenimiento organizativo, a bordo, con herramientas básicas y repuestos de línea. B3 pp.11 y 14."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un ejemplo típico del segundo escalón (intermedio)?",
+   "correcta": "Reparar una bomba o calibrar instrumentos.",
+   "incorrectas": [
+    "Cambiar una lámpara de señalización en el puente.",
+    "Reconstruir por completo un motor en fábrica.",
+    "Modernizar el sistema de combate del buque."
+   ],
+   "explicacion": "Talleres de base, unidades de apoyo o astilleros; complejidad media o alta. B3 p.12."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Dónde se realiza el tercer escalón (D-Level)?",
+   "correcta": "En arsenales, astilleros o el fabricante.",
+   "incorrectas": [
+    "A bordo, por la propia dotación.",
+    "En unidades móviles de apoyo.",
+    "En el puente, por los operadores."
+   ],
+   "explicacion": "Grandes reparaciones, reconstrucción de equipos y modernizaciones. B3 p.14."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Las compañías aéreas envían los motores a los fabricantes para su revisión. ¿Qué escalón es?",
+   "correcta": "Tercer escalón.",
+   "incorrectas": [
+    "Primer escalón.",
+    "Segundo escalón.",
+    "Escalón cero."
+   ],
+   "explicacion": "B3 p.14."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Un equipo del fabricante se desplaza a reparar al lugar donde está el equipo. Según el resumen del Bloque 3, es…",
+   "correcta": "Segundo escalón.",
+   "incorrectas": [
+    "Primer escalón.",
+    "Tercer escalón.",
+    "No es un escalón de mantenimiento."
+   ],
+   "explicacion": "Segundo escalón: in situ por personal técnico especializado. B3 p.14."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Avería en el estator del generador eléctrico de un buque factoría (pregunta de controles anteriores). ¿Dónde conviene repararla?",
+   "correcta": "2.º o 3.er escalón, con personal y medios del fabricante.",
+   "incorrectas": [
+    "En el primer escalón, por la propia dotación del buque.",
+    "En cualquiera de los tres escalones, de forma indistinta.",
+    "Solo en el primer escalón, para no inmovilizar el buque."
+   ],
+   "explicacion": "Es una reparación compleja que excede las capacidades de a bordo. B3 pp.12–14 y controles 2016-2020."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál NO es uno de los cuatro elementos de la definición de fiabilidad?",
+   "correcta": "Coste de adquisición.",
+   "incorrectas": [
+    "Probabilidad.",
+    "Función requerida.",
+    "Condiciones especificadas."
+   ],
+   "explicacion": "El cuarto es el periodo de tiempo especificado. B3 pp.15–16."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Una bomba contra incendios gira, pero no entrega el caudal necesario. ¿Ha fallado?",
+   "correcta": "Sí: no cumple su función requerida, es un fallo funcional.",
+   "incorrectas": [
+    "No, porque el motor sigue funcionando.",
+    "No, solo es una degradación sin efecto.",
+    "Solo si además salta una alarma."
+   ],
+   "explicacion": "La fiabilidad se asocia a una función concreta: agua a una presión y caudal determinados. B3 p.15."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Por qué una bomba puede ser fiable en puerto y no en navegación con mar gruesa?",
+   "correcta": "Porque la fiabilidad depende de las condiciones.",
+   "incorrectas": [
+    "Porque su tasa de fallos no depende del entorno.",
+    "Porque en navegación el MTTR es siempre cero.",
+    "Porque la fiabilidad solo se mide en puerto."
+   ],
+   "explicacion": "Temperatura, humedad, vibraciones, salinidad, estado de la mar. B3 p.16."
+  },
+  {
+   "tema": 3,
+   "pregunta": "«No arranca», «fuga interna», «rotor bloqueado» y «bajo caudal» son, para una bomba…",
+   "correcta": "Modos de fallo.",
+   "incorrectas": [
+    "Causas de fallo.",
+    "Efectos del fallo.",
+    "Fallos sistemáticos."
+   ],
+   "explicacion": "Los modos describen cómo falla; las causas (desgaste, corrosión…) explican por qué. B3 p.17."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un ejemplo de fallo sistemático?",
+   "correcta": "Un error de programación.",
+   "incorrectas": [
+    "La rotura de un rodamiento.",
+    "La fatiga del material.",
+    "Una avería electrónica aleatoria."
+   ],
+   "explicacion": "Proceden de errores de diseño, fabricación, software o procedimientos. B3 p.18."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Los fallos sistemáticos…",
+   "correcta": "Dependen del defecto, no del tiempo.",
+   "incorrectas": [
+    "Se modelan solo mediante probabilidades.",
+    "Aparecen siempre al final de la vida útil.",
+    "Se evitan con preventivo por horas."
+   ],
+   "explicacion": "Los aleatorios son los que se modelan mediante probabilidades. B3 p.18."
+  },
+  {
+   "tema": 3,
+   "pregunta": "En la zona central (vida útil) de la curva de la bañera, la tasa de fallos es…",
+   "correcta": "Aproximadamente constante.",
+   "incorrectas": [
+    "Decreciente, por defectos de fabricación.",
+    "Creciente, por desgaste y corrosión.",
+    "Nula, porque no hay fallos."
+   ],
+   "explicacion": "Los fallos son principalmente aleatorios. B3 p.19."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Al principio de la curva de la bañera, la tasa de fallos…",
+   "correcta": "Disminuye.",
+   "incorrectas": [
+    "Es constante.",
+    "Crece por desgaste.",
+    "Es siempre nula."
+   ],
+   "explicacion": "Aparecen defectos de diseño, fabricación, montaje o ajuste que se van eliminando. B3 p.19."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Una tasa de fallos λ = 0,00001 fallos/h significa aproximadamente…",
+   "correcta": "Un fallo cada 100.000 horas.",
+   "incorrectas": [
+    "Un fallo cada 10.000 horas.",
+    "Un fallo cada 1.000.000 de horas.",
+    "Un 0,001 % de fiabilidad anual."
+   ],
+   "explicacion": "MTBF = 1/λ. B3 p.19."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Con λ = 0,0001 fallos/h, ¿cuál es R(1.000 h)?",
+   "correcta": "≈ 0,905",
+   "incorrectas": [
+    "≈ 0,990",
+    "≈ 0,368",
+    "≈ 0,100"
+   ],
+   "explicacion": "R(t) = e^(−λt) = e^(−0,1) ≈ 0,905. B3 p.20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Si λ = 0,0002 fallos/h y la tasa es constante, el MTBF es…",
+   "correcta": "5.000 h",
+   "incorrectas": [
+    "2.000 h",
+    "20.000 h",
+    "500 h"
+   ],
+   "explicacion": "MTBF = 1/λ = 1/0,0002. B3 p.20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Tres equipos en serie con R = 0,98, 0,99 y 0,97. ¿Cuál es la fiabilidad del sistema?",
+   "correcta": "≈ 0,941",
+   "incorrectas": [
+    "≈ 0,970",
+    "≈ 0,980",
+    "≈ 0,999"
+   ],
+   "explicacion": "R = 0,98 × 0,99 × 0,97. En serie, la del sistema es menor que la del peor componente. B3 p.20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Añadir elementos en serie a un sistema…",
+   "correcta": "Reduce la fiabilidad global.",
+   "incorrectas": [
+    "Aumenta la fiabilidad global.",
+    "No afecta a la fiabilidad.",
+    "Duplica el MTBF del sistema."
+   ],
+   "explicacion": "Incrementa funcionalidad pero reduce fiabilidad. B3 p.20."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un inconveniente de la redundancia en espera (standby)?",
+   "correcta": "Que el equipo en reserva debe arrancar correctamente cuando se le necesita.",
+   "incorrectas": [
+    "Que todos los equipos se desgastan a la vez.",
+    "Que no ofrece ninguna protección ante fallos.",
+    "Que exige que ambos equipos trabajen en paralelo."
+   ],
+   "explicacion": "Su ventaja es el menor desgaste. El mayor desgaste es inconveniente de la redundancia activa. B3 p.21."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál es un ejemplo de redundancia activa?",
+   "correcta": "Dos bombas funcionando en paralelo.",
+   "incorrectas": [
+    "Un generador de emergencia parado.",
+    "Una bomba de repuesto en el almacén.",
+    "Un equipo que arranca al fallar otro."
+   ],
+   "explicacion": "B3 p.21."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Ejercicio del Jefe de Máquinas: ¿cuál es la preocupación principal del responsable ALI?",
+   "correcta": "El sostenimiento a lo largo de la vida.",
+   "incorrectas": [
+    "Entregar el buque dentro del presupuesto.",
+    "Que el buque nunca pierda la navegación.",
+    "Completar la misión asignada al buque."
+   ],
+   "explicacion": "Las otras son de la Dirección del programa, del Jefe de Máquinas y del Comandante. B3 p.23."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué es la mantenibilidad según el Bloque 3?",
+   "correcta": "La probabilidad de restaurar un sistema en un tiempo dado.",
+   "incorrectas": [
+    "La probabilidad de que el sistema no falle durante una misión.",
+    "La fracción del tiempo en que el sistema está disponible.",
+    "El número de fallos por hora de funcionamiento del sistema."
+   ],
+   "explicacion": "…utilizando recursos y procedimientos establecidos. La fiabilidad evita fallos; la mantenibilidad repara rápido. B3 p.24."
+  },
+  {
+   "tema": 3,
+   "pregunta": "20 reparaciones suman 100 horas acumuladas de reparación. ¿Cuál es el MTTR?",
+   "correcta": "5 h",
+   "incorrectas": [
+    "20 h",
+    "2.000 h",
+    "0,2 h"
+   ],
+   "explicacion": "MTTR = Σ tiempos de reparación / nº de reparaciones. B3 p.25."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cómo se descompone el MDT (Mean Down Time)?",
+   "correcta": "MMT + ADT + LDT",
+   "incorrectas": [
+    "MTBF + MTTR",
+    "MTTR − LDT",
+    "MUT + MMT"
+   ],
+   "explicacion": "ADT = Administrative Delay Time; LDT = Logistic Delay Time. B3 p.25."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Bomba: diagnóstico 1 h, reparación 3 h, pruebas 1 h, espera de repuesto 12 h, espera de técnico 4 h. ¿Cuál es el MDT?",
+   "correcta": "21 h",
+   "incorrectas": [
+    "5 h",
+    "16 h",
+    "17 h"
+   ],
+   "explicacion": "MDT = 1 + 3 + 1 + 12 + 4. El MMT sería 5 h. B3 p.26."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Con los mismos datos de la bomba (1 + 3 + 1 h de trabajo, 16 h de esperas), ¿cuál es el MMT?",
+   "correcta": "5 h",
+   "incorrectas": [
+    "21 h",
+    "16 h",
+    "4 h"
+   ],
+   "explicacion": "El MMT es el tiempo en que los mantenedores trabajan realmente sobre el sistema. B3 p.26."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Según el Bloque 3, la mantenibilidad mejora el MMT, mientras que el apoyo logístico mejora sobre todo…",
+   "correcta": "El MDT.",
+   "incorrectas": [
+    "El MTBF.",
+    "La tasa de fallos λ.",
+    "El MTTF."
+   ],
+   "explicacion": "La bomba es fácil de reparar pero pasa mucho tiempo indisponible por causas logísticas. B3 p.26."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué ventajas aporta la estandarización a la mantenibilidad?",
+   "correcta": "Menos formación, repuestos y errores.",
+   "incorrectas": [
+    "Más tipos de piezas y más proveedores.",
+    "Más horas de formación por técnico.",
+    "Mayor MTTR, pero menor coste inicial."
+   ],
+   "explicacion": "Menos tipos de piezas. B3 p.27."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Según el Bloque 3, una mala documentación incrementa significativamente…",
+   "correcta": "El MTTR.",
+   "incorrectas": [
+    "El MTBF.",
+    "La fiabilidad.",
+    "El MTTF."
+   ],
+   "explicacion": "B3 p.27."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Sistemas A y B con MTBF = 5.000 h; MTTR de A = 5 h y de B = 25 h. ¿Cuál tiene más disponibilidad?",
+   "correcta": "A.",
+   "incorrectas": [
+    "B, porque dedica más tiempo a reparar bien.",
+    "Ambos igual, porque tienen el mismo MTBF.",
+    "No se puede saber sin conocer la λ de cada uno."
+   ],
+   "explicacion": "Fallan con la misma frecuencia, pero A se recupera mucho antes. B3 p.28."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Con MTBF = 990 h y MDT = 10 h, ¿cuál es la disponibilidad A = MTBF / (MTBF + MDT)?",
+   "correcta": "0,99",
+   "incorrectas": [
+    "0,90",
+    "0,999",
+    "0,01"
+   ],
+   "explicacion": "990 / 1.000. B3 p.29."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué NO tiene en cuenta la disponibilidad inherente?",
+   "correcta": "Demoras y preventivo.",
+   "incorrectas": [
+    "El mantenimiento correctivo.",
+    "Las características de diseño.",
+    "El tiempo de reparación activa."
+   ],
+   "explicacion": "Excluye demoras logísticas y administrativas y mantenimiento preventivo. B3 p.30."
+  },
+  {
+   "tema": 3,
+   "pregunta": "La disponibilidad alcanzada (achieved)…",
+   "correcta": "Incluye el preventivo, pero normalmente no las demoras.",
+   "incorrectas": [
+    "Incluye todas las demoras logísticas y administrativas.",
+    "Solo considera las características de diseño del equipo.",
+    "Excluye tanto el mantenimiento correctivo como el preventivo."
+   ],
+   "explicacion": "Incluye correctivo y preventivo; normalmente excluye demoras logísticas y administrativas. B3 p.30."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Cuál de estas afirmaciones de controles anteriores es correcta?",
+   "correcta": "Con tasa de fallos constante, la fiabilidad es R(t) = e^(−t/MTBF).",
+   "incorrectas": [
+    "El MTBF de un sistema es siempre menor que su MTTR.",
+    "Dos equipos iguales en dos instalaciones tienen el mismo MTTR.",
+    "Fiabilidad = (H totales − H de parada no programada) / H totales."
+   ],
+   "explicacion": "λ = 1/MTBF. La última fórmula describe una disponibilidad, no una fiabilidad; el MTTR depende de la instalación, el personal y los medios. B3 pp.20, 25 y 29."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Caso «Misión en 48 h», evento 3: el GMAO muestra 1 bomba en stock, pero el almacén no tiene ninguna. ¿Qué problema es?",
+   "correcta": "Un problema de información.",
+   "incorrectas": [
+    "De diseño de la bomba.",
+    "De formación de la dotación.",
+    "De fiabilidad de la bomba."
+   ],
+   "explicacion": "La salida del almacén no se registró: un GMAO con datos no fiables no sirve. B3 p.38."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Evento 5: falta un equipo portátil de alineación y vibraciones. ¿Qué elemento ALI interviene?",
+   "correcta": "Equipos de prueba y apoyo.",
+   "incorrectas": [
+    "Documentación técnica.",
+    "Instalaciones.",
+    "Transporte."
+   ],
+   "explicacion": "B3 p.40."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Evento 6: solo una persona de la dotación está certificada para usar el equipo y no estará disponible en 10 h. ¿Qué elemento ALI interviene?",
+   "correcta": "Personal y formación.",
+   "incorrectas": [
+    "Repuestos.",
+    "Recursos informáticos.",
+    "Instalaciones."
+   ],
+   "explicacion": "La formación afecta directamente a la disponibilidad. B3 p.41."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Evento 7: la bomba recibida es de una modificación más reciente y el manual de a bordo es de la versión anterior. ¿Qué falla?",
+   "correcta": "Documentación y configuración.",
+   "incorrectas": [
+    "El transporte del repuesto.",
+    "Las instalaciones del atraque.",
+    "El nivel de mantenimiento."
+   ],
+   "explicacion": "No basta con «tener manuales»: deben corresponder a la configuración real. B3 p.42."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Evento 8: el medio de izado del atraque está fuera de servicio. ¿Qué elemento ALI interviene?",
+   "correcta": "Instalaciones.",
+   "incorrectas": [
+    "Personal y formación.",
+    "Repuestos.",
+    "Documentación técnica."
+   ],
+   "explicacion": "B3 p.43."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Según el Bloque 3, el objetivo de los repuestos es…",
+   "correcta": "Reducir el tiempo fuera de servicio.",
+   "incorrectas": [
+    "Evitar que se produzcan fallos.",
+    "Aumentar el MTBF de los equipos.",
+    "Sustituir al mantenimiento preventivo."
+   ],
+   "explicacion": "Disminuyen el LDT y aumentan la disponibilidad operacional; no evitan fallos. B3 p.49."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Un repuesto «crítico por logística» es aquel que…",
+   "correcta": "Es difícil de obtener.",
+   "incorrectas": [
+    "Es muy caro, como una turbina.",
+    "Impide la operación si falta.",
+    "Se consume a diario a bordo."
+   ],
+   "explicacion": "Críticos por misión: impiden la operación; por coste: muy caros; por logística: difíciles de obtener. B3 p.49."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué es el punto de reposición?",
+   "correcta": "El nivel de stock que lanza un nuevo pedido.",
+   "incorrectas": [
+    "El almacén en el que se repara el material.",
+    "El máximo de unidades que pueden almacenarse.",
+    "El momento en que el repuesto queda obsoleto."
+   ],
+   "explicacion": "Debe garantizar que el nuevo material llegue antes de agotar las existencias. B3 p.49."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Lubricantes y grasas se consideran…",
+   "correcta": "Consumibles y pertrechos.",
+   "incorrectas": [
+    "Repuestos reparables.",
+    "Repuestos críticos por misión.",
+    "Equipos de apoyo y prueba."
+   ],
+   "explicacion": "No son propiamente repuestos reparables: se consumen durante la operación o el mantenimiento. B3 p.49."
+  },
+  {
+   "tema": 3,
+   "pregunta": "«Un analizador para 20 sistemas» es un problema de tasa de utilización porque puede crear…",
+   "correcta": "Cuellos de botella.",
+   "incorrectas": [
+    "Exceso de repuestos.",
+    "Fallos sistemáticos.",
+    "Daños secundarios."
+   ],
+   "explicacion": "Equipos de prueba y apoyo: cantidad, tipo, tasa de utilización y requisitos de uso. B3 p.48."
+  },
+  {
+   "tema": 3,
+   "pregunta": "¿Qué es un IPB?",
+   "correcta": "Un catálogo ilustrado de piezas.",
+   "incorrectas": [
+    "Un indicador de disponibilidad.",
+    "Un plan de mantenimiento preventivo.",
+    "Un tipo de redundancia activa."
+   ],
+   "explicacion": "Illustrated Parts Breakdown, dentro de manuales y datos técnicos. B3 p.51."
+  },
+  {
+   "tema": 3,
+   "pregunta": "Fragata desplegada: el repuesto existe y está en almacén, pero tarda 20 días en llegar. ¿Qué factor limita la disponibilidad?",
+   "correcta": "El transporte.",
+   "incorrectas": [
+    "La fiabilidad del repuesto.",
+    "La documentación técnica.",
+    "El nivel de inventario."
+   ],
+   "explicacion": "El mejor almacén no sirve si la cadena logística no lleva el recurso donde se necesita. B3 p.52."
+  },
+  {
+   "tema": 3,
+   "pregunta": "GMAO, SAP PM o IBM Maximo pertenecen al factor…",
+   "correcta": "Recursos informáticos.",
+   "incorrectas": [
+    "Instalaciones.",
+    "Equipos de prueba.",
+    "Transporte."
+   ],
+   "explicacion": "No reparan el equipo, pero permiten gestionar personas, repuestos y mantenimiento. B3 p.53."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué es el Life Cycle Cost (LCC)?",
+   "correcta": "El coste total de adquirir, operar, mantener, modernizar y retirar el sistema.",
+   "incorrectas": [
+    "El precio de compra más los impuestos y la instalación a bordo.",
+    "La suma de los costes de mantenimiento correctivo del primer año.",
+    "El coste de operación anual multiplicado por el número de buques."
+   ],
+   "explicacion": "Adquirir, operar, mantener, modernizar y retirar. B4 p.4."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Cuál NO es un término de LCC = C_acq + C_op + C_sup + C_mod + C_disp?",
+   "correcta": "Beneficio de explotación.",
+   "incorrectas": [
+    "Coste de retirada.",
+    "Coste de modernización.",
+    "Coste de apoyo."
+   ],
+   "explicacion": "B4 p.4."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En la descomposición del LCC, la «sustitución de electrónica obsoleta» es un coste de…",
+   "correcta": "Modernización.",
+   "incorrectas": [
+    "Operación.",
+    "Adquisición.",
+    "Retirada."
+   ],
+   "explicacion": "B4 p.4."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Bombas A y B (20 años): ¿cuánto cuesta la bomba A considerando todo su ciclo de vida?",
+   "correcta": "405.000 €",
+   "incorrectas": [
+    "50.000 €",
+    "320.000 €",
+    "280.000 €"
+   ],
+   "explicacion": "50.000 € es la adquisición; ≈320.000 € la operación y el soporte; 280.000 € el LCC de B. B4 pp.5 y 11."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En ese ejemplo, la bomba B cuesta 30.000 € más al comprarla. A lo largo de su ciclo de vida cuesta…",
+   "correcta": "125.000 € menos.",
+   "incorrectas": [
+    "30.000 € más.",
+    "Lo mismo que A.",
+    "95.000 € más."
+   ],
+   "explicacion": "B4 p.5."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué diferencia hay entre SWBS y CBS?",
+   "correcta": "SWBS indica dónde se genera el coste; CBS indica qué coste es.",
+   "incorrectas": [
+    "SWBS: qué coste es. CBS: dónde se genera el coste en el buque.",
+    "Son lo mismo con distinto nombre según el sector, militar o civil.",
+    "SWBS se usa en la retirada y CBS solo durante la fase de diseño."
+   ],
+   "explicacion": "SWBS descompone el buque; CBS descompone el coste. B4 pp.6–7."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En la SWBS, el grupo 200 corresponde a…",
+   "correcta": "Planta propulsora.",
+   "incorrectas": [
+    "Estructura del casco.",
+    "Planta eléctrica.",
+    "Mando y vigilancia."
+   ],
+   "explicacion": "100 casco, 200 propulsión, 300 eléctrica, 400 mando y vigilancia, 500 auxiliares, 600 habilitación. B4 p.6."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En la tabla SWBS × CBS del Bloque 4, ¿qué grupo tiene mayor coste de modernización?",
+   "correcta": "400 · Mando y vigilancia.",
+   "incorrectas": [
+    "200 · Propulsión.",
+    "100 · Estructura.",
+    "300 · Planta eléctrica."
+   ],
+   "explicacion": "80 M€, por la evolución tecnológica de sensores y sistemas. B4 p.7."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué costes se asocian a la fase de concepto y diseño en la CBS?",
+   "correcta": "Ingeniería, análisis RAMS y LSA.",
+   "incorrectas": [
+    "Personal, combustible y consumibles.",
+    "Desmilitarización y reciclaje.",
+    "Mano de obra, repuestos y herramientas."
+   ],
+   "explicacion": "Las otras corresponden a operación, retirada y mantenimiento. B4 p.8."
+  },
+  {
+   "tema": 4,
+   "pregunta": "MTBF, MTTR, tareas de mantenimiento o necesidades de personal acaban convirtiéndose en costes de…",
+   "correcta": "Operación y soporte (O&S).",
+   "incorrectas": [
+    "Adquisición.",
+    "Retirada.",
+    "Diseño."
+   ],
+   "explicacion": "B4 p.9."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿En qué se diferencia el TCO del LCC?",
+   "correcta": "Recoge todos los costes del propietario.",
+   "incorrectas": [
+    "Solo incluye el precio de adquisición del equipo.",
+    "Excluye la operación y el mantenimiento del sistema.",
+    "Solo se aplica a buques militares de la OTAN."
+   ],
+   "explicacion": "Incluye infraestructuras, gestión de contratos e inventario, sistemas de información, personal indirecto… B4 p.10."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué norma trata el Life Cycle Costing como metodología?",
+   "correcta": "IEC 60300-3-3",
+   "incorrectas": [
+    "IEC 60300-3-11",
+    "ISO 55001",
+    "S2000M"
+   ],
+   "explicacion": "IEC 60300-3-11 es RCM; ISO 55001, gestión de activos; S2000M, material. B4 pp.10 y 38."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué es un cost driver (inductor de coste)?",
+   "correcta": "Una variable que provoca o condiciona un coste.",
+   "incorrectas": [
+    "Una partida contable del presupuesto anual del buque.",
+    "El coste más alto de toda la estructura CBS.",
+    "El precio unitario del repuesto principal."
+   ],
+   "explicacion": "«Un cost driver no es necesariamente un coste». B4 pp.12–13."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Según «Not all costs are equally visible», un repuesto con long lead time provoca…",
+   "correcta": "Más demora logística e indisponibilidad.",
+   "incorrectas": [
+    "Más energía y combustible consumidos.",
+    "Mayor coste de modernización.",
+    "Menor nivel de inventario necesario."
+   ],
+   "explicacion": "Long lead time → mayor logistic delay → ↑ indisponibilidad. B4 p.13."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En el ejercicio de las bombas de refrigeración, ¿qué dato es un INDUCTOR de coste y no un coste?",
+   "correcta": "El MTBF.",
+   "incorrectas": [
+    "El coste de adquisición.",
+    "El precio del repuesto principal.",
+    "El coste de la gran revisión."
+   ],
+   "explicacion": "MTBF, MTTR, consumo, plazo de suministro y periodicidad de la gran revisión son inductores. B4 p.18."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Ejercicio (2.000 h/año, 20 años, MTBF de A = 5.000 h). ¿Cuántos fallos se esperan en la bomba A?",
+   "correcta": "8",
+   "incorrectas": [
+    "4",
+    "20",
+    "40"
+   ],
+   "explicacion": "40.000 h / 5.000 h. B4 p.19."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Ejercicio: bomba A de 20 kW, 2.000 h/año, 20 años, 0,20 €/kWh. ¿Coste energético?",
+   "correcta": "160.000 €",
+   "incorrectas": [
+    "120.000 €",
+    "800.000 €",
+    "8.000 €"
+   ],
+   "explicacion": "20 × 2.000 × 20 = 800.000 kWh × 0,20 €. B4 p.19."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Ejercicio: 8 fallos, MTTR = 10 h, mantenedor a 60 €/h. ¿Mano de obra correctiva de A?",
+   "correcta": "4.800 €",
+   "incorrectas": [
+    "600 €",
+    "960 €",
+    "48.000 €"
+   ],
+   "explicacion": "8 × 10 × 60. B4 p.20."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Ejercicio: la bomba B tiene gran revisión cada 10 años (40.000 €) y vida de 20 años. ¿Coste de grandes revisiones?",
+   "correcta": "80.000 €",
+   "incorrectas": [
+    "40.000 €",
+    "120.000 €",
+    "160.000 €"
+   ],
+   "explicacion": "Años 10 y 20: 2 × 40.000 €. B4 p.20."
+  },
+  {
+   "tema": 4,
+   "pregunta": "LCC simplificado (sin actualizar) de las bombas del ejercicio: ¿cuál es el resultado?",
+   "correcta": "A: 464.800 €; B: 370.960 €.",
+   "incorrectas": [
+    "A: 370.960 €; B: 464.800 €.",
+    "A: 355.922 €; B: 291.400 €.",
+    "A: 60.000 €; B: 90.000 €."
+   ],
+   "explicacion": "B cuesta 30.000 € más al comprarla, pero ≈94.000 € menos en 20 años. Los valores de 355.922 € y 291.400 € son actualizados al 3 %. B4 p.21."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Valor actual de 500.000 € dentro de 10 años con r = 3 %:",
+   "correcta": "≈ 372.000 €",
+   "incorrectas": [
+    "≈ 500.000 €",
+    "≈ 650.000 €",
+    "≈ 350.000 €"
+   ],
+   "explicacion": "PV = 500.000 / 1,03^10 = 500.000 / 1,3439. B4 p.15."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Ese valor actual de ≈372.000 € significa que…",
+   "correcta": "Que ese pago futuro de 500.000 € equivale hoy a unos 372.000 €.",
+   "incorrectas": [
+    "Dentro de 10 años pagaremos solo 372.000 €.",
+    "Hay que ahorrar 128.000 € al año para pagarlo.",
+    "La inflación ha reducido el coste real del equipo."
+   ],
+   "explicacion": "Seguimos pagando 500.000 € en el futuro: es su valor actual equivalente. B4 p.15."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En el ejercicio de las bombas, al actualizar los costes al 3 %, la diferencia A−B…",
+   "correcta": "Se reduce de 93.840 € a 64.523 €.",
+   "incorrectas": [
+    "Aumenta de 64.523 € a 93.840 €.",
+    "Se mantiene exactamente igual.",
+    "Se invierte y A pasa a ser más barata."
+   ],
+   "explicacion": "Actualizar puede cambiar la magnitud de las diferencias e incluso, a veces, la decisión. B4 p.22."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué diferencia hay entre análisis de escenarios y de sensibilidad?",
+   "correcta": "La sensibilidad varía una variable cada vez; los escenarios, varias.",
+   "incorrectas": [
+    "Escenarios: una variable cada vez. Sensibilidad: varias a la vez.",
+    "Son el mismo análisis aplicado a distintas fases del ciclo de vida.",
+    "La sensibilidad solo se usa en programas civiles y los escenarios en militares."
+   ],
+   "explicacion": "LCC optimista < más probable < pesimista. B4 p.24."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Para qué sirve el análisis de sensibilidad del LCC?",
+   "correcta": "Para ver qué hipótesis pesan más.",
+   "incorrectas": [
+    "Para eliminar toda la incertidumbre del cálculo.",
+    "Para calcular el valor actual con tasa de descuento.",
+    "Para fijar el precio de venta del sistema."
+   ],
+   "explicacion": "Identifica dónde centrar esfuerzos y reducir incertidumbre. También es elemento del análisis de LCC en los controles anteriores. B4 p.24."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Decide el LCC cuál es la mejor solución?",
+   "correcta": "No: hace visibles las consecuencias económicas de cada alternativa.",
+   "incorrectas": [
+    "Sí: siempre se elige la alternativa de menor LCC.",
+    "Sí, pero solo en programas civiles con ROI conocido.",
+    "No: el LCC solo sirve para justificar la compra más barata."
+   ],
+   "explicacion": "Apoya la decisión. B4 p.26."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué significa «No existe una norma ALI»?",
+   "correcta": "Que hay varias normas complementarias, cada una para un problema.",
+   "incorrectas": [
+    "Que el ALI no está normalizado en ningún sector industrial.",
+    "Que cada armada utiliza únicamente su propia norma interna.",
+    "Que la ISO 55000 sustituye a todas las normas anteriores."
+   ],
+   "explicacion": "SX000i organiza, S-Series estructuran procesos y datos, IEC 60300 aporta métodos de dependability, ISO 55000 gestiona el valor del activo. B4 pp.29–31 y 40."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Quién desarrolla SX000i?",
+   "correcta": "ASD y AIA.",
+   "incorrectas": [
+    "La OTAN.",
+    "IEC.",
+    "ISO."
+   ],
+   "explicacion": "Asociación Europea de Industrias Aeroespaciales y de Defensa y Asociación de Industrias Aeroespaciales de América. B4 p.29."
+  },
+  {
+   "tema": 4,
+   "pregunta": "SX000i es «el director de orquesta». ¿Cuáles son sus cuatro ideas?",
+   "correcta": "Define, tailor, coordinate, contract.",
+   "incorrectas": [
+    "Plan, do, check, act.",
+    "Detect, predict, optimize, assist.",
+    "Anticipate, protect, diversify, design."
+   ],
+   "explicacion": "Qué actividades IPS, cuáles aplican, cómo interactúan, qué entrega cada organización. B4 pp.33–34."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación normaliza el Logistic Support Analysis?",
+   "correcta": "S3000L",
+   "incorrectas": [
+    "S4000P",
+    "S2000M",
+    "S5000F"
+   ],
+   "explicacion": "¿Qué necesita el sistema para poder ser apoyado? B4 pp.35 y 42."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación se ocupa del mantenimiento preventivo?",
+   "correcta": "S4000P",
+   "incorrectas": [
+    "S3000L",
+    "S6000T",
+    "S1000D"
+   ],
+   "explicacion": "B4 pp.35 y 43."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación «habla el idioma» de los materiales y repuestos?",
+   "correcta": "S2000M",
+   "incorrectas": [
+    "S1000D",
+    "S5000F",
+    "S3000L"
+   ],
+   "explicacion": "Material Management. B4 pp.35 y 44."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación normaliza las publicaciones técnicas?",
+   "correcta": "S1000D",
+   "incorrectas": [
+    "S2000M",
+    "S6000T",
+    "S4000P"
+   ],
+   "explicacion": "Favorece la reutilización y el intercambio de información estructurada. B4 pp.35 y 45."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación normaliza el retorno de datos en servicio?",
+   "correcta": "S5000F",
+   "incorrectas": [
+    "S3000L",
+    "S1000D",
+    "S6000T"
+   ],
+   "explicacion": "In-Service Data Feedback: trae la realidad de vuelta al modelo de apoyo. B4 pp.35 y 47."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué especificación trata el análisis y diseño de la formación?",
+   "correcta": "S6000T",
+   "incorrectas": [
+    "S4000P",
+    "S2000M",
+    "S5000F"
+   ],
+   "explicacion": "Training Analysis & Design. B4 pp.35 y 46."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Hilo digital: S5000F detecta que una bomba falla cada 4.000 h en vez de 8.000 h. ¿Dónde se actualizan después los datos de fiabilidad y las necesidades de apoyo?",
+   "correcta": "S3000L",
+   "incorrectas": [
+    "S1000D",
+    "S6000T",
+    "S2000M"
+   ],
+   "explicacion": "Luego S4000P revisa la estrategia de mantenimiento, S2000M los repuestos y S1000D la información técnica. B4 p.37."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué parte de la IEC 60300 corresponde al RCM?",
+   "correcta": "IEC 60300-3-11",
+   "incorrectas": [
+    "IEC 60300-3-3",
+    "IEC 60300-3-12",
+    "IEC 60300-1"
+   ],
+   "explicacion": "-3-3 LCC, -3-10 mantenibilidad, -3-12 ILS, -3-14 soportabilidad, -1 dependability. B4 p.38."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué documento funciona como cabecera de la familia IEC 60300?",
+   "correcta": "IEC 60300-1:2024",
+   "incorrectas": [
+    "IEC 60300-3-12:2011",
+    "ISO 55001:2024",
+    "SX000i"
+   ],
+   "explicacion": "Conecta dependability con fiabilidad, disponibilidad, mantenibilidad, mantenimiento y supportability. B4 p.30."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué establece la ISO 55001:2024?",
+   "correcta": "Los requisitos del sistema de gestión de activos.",
+   "incorrectas": [
+    "El proceso normalizado de Logistic Support Analysis.",
+    "Los métodos de cálculo del coste del ciclo de vida.",
+    "El formato de las publicaciones técnicas modulares."
+   ],
+   "explicacion": "La ISO 55000 da principios y terminología; equilibra desempeño, riesgo y gasto. B4 pp.31 y 39."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué visión aporta la ISO 55000?",
+   "correcta": "La del propietario del activo.",
+   "incorrectas": [
+    "La del fabricante del equipo.",
+    "La del mantenedor a bordo.",
+    "La del autor de los manuales."
+   ],
+   "explicacion": "Activo → flota → organización. B4 p.39."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En el paso del documento al dato estructurado, el «manual completo» se convierte en…",
+   "correcta": "Módulos reutilizables.",
+   "incorrectas": [
+    "Un manual en papel más extenso.",
+    "Varias copias del mismo documento.",
+    "Una presentación para la dotación."
+   ],
+   "explicacion": "Y la información duplicada pasa a ser una fuente común. B4 p.36."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué diferencia al IPS del ILS?",
+   "correcta": "Integra producto, sistema de apoyo y ciclo de vida, además del apoyo en sí.",
+   "incorrectas": [
+    "Es solo un cambio de nombre sin otras consecuencias.",
+    "Elimina el mantenimiento y la gestión de repuestos.",
+    "Se limita a la logística de almacén y transporte."
+   ],
+   "explicacion": "«No es simplemente un cambio de nombre». B4 pp.32 y 50."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Según el Bloque 4, ¿basta con conectar aplicaciones para tener un hilo digital?",
+   "correcta": "No.",
+   "incorrectas": [
+    "Sí, si comparten la misma base de datos.",
+    "Sí, siempre que usen formatos propietarios.",
+    "Sí, si las conecta el propio fabricante."
+   ],
+   "explicacion": "Hacen falta identificadores comunes, configuración controlada, relaciones entre datos, calidad del dato, gobernanza… B4 p.52."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué es la «sombra digital»?",
+   "correcta": "Un modelo que se actualiza con datos reales.",
+   "incorrectas": [
+    "Un modelo para simular sin datos del sistema físico.",
+    "Datos reales, modelos y analítica para decidir.",
+    "Una copia de seguridad de la documentación."
+   ],
+   "explicacion": "Modelo digital → sombra digital → gemelo digital (que añade analítica para decidir). B4 p.53."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Es un dashboard con datos de sensores un gemelo digital?",
+   "correcta": "No necesariamente: le faltan modelos y analítica para decidir.",
+   "incorrectas": [
+    "Sí, siempre que muestre datos en tiempo real.",
+    "Sí, si los sensores están embarcados.",
+    "Solo si lo proporciona el fabricante."
+   ],
+   "explicacion": "El gemelo integra datos, modelos y analítica para diagnóstico, pronóstico y simulación. B4 p.54."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Estimar la vida útil remanente o la demanda de repuestos con IA corresponde a la función…",
+   "correcta": "Predecir.",
+   "incorrectas": [
+    "Detectar.",
+    "Optimizar.",
+    "Asistir."
+   ],
+   "explicacion": "Detectar: anomalías. Optimizar: inventarios, programación. Asistir: diagnóstico, documentación. B4 p.56."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Según el Bloque 4, una recomendación de IA no trazable…",
+   "correcta": "No debería ser una decisión automática.",
+   "incorrectas": [
+    "Debe aplicarse de inmediato si el modelo es preciso.",
+    "Sustituye al análisis RCM del sistema.",
+    "Es válida si los datos son abundantes."
+   ],
+   "explicacion": "La IA añade requisitos de datos, explicabilidad, trazabilidad y supervisión. B4 p.57."
+  },
+  {
+   "tema": 4,
+   "pregunta": "Compras de última oportunidad y stocks estratégicos frente a la obsolescencia son medidas para…",
+   "correcta": "Proteger.",
+   "incorrectas": [
+    "Anticipar.",
+    "Diversificar.",
+    "Diseñar."
+   ],
+   "explicacion": "Anticipar: monitorización y plan de obsolescencia; diversificar: second sourcing; diseñar: arquitecturas abiertas y modularidad. B4 p.59."
+  },
+  {
+   "tema": 4,
+   "pregunta": "El «second sourcing» frente a la obsolescencia es una medida de…",
+   "correcta": "Diversificar.",
+   "incorrectas": [
+    "Proteger.",
+    "Sustituir.",
+    "Anticipar."
+   ],
+   "explicacion": "Junto con proveedores alternativos. B4 p.59."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué significa «soberanía logística»?",
+   "correcta": "Saber qué dependencias son aceptables.",
+   "incorrectas": [
+    "Fabricarlo todo con medios nacionales.",
+    "Comprar siempre al proveedor más barato.",
+    "No depender nunca de ningún proveedor."
+   ],
+   "explicacion": "…y cuáles comprometen la autonomía operacional. ¿Somos autónomos si podemos comprar un equipo pero no repararlo? B4 p.60."
+  },
+  {
+   "tema": 4,
+   "pregunta": "«Just in time», stock mínimo y red centralizada caracterizan una logística…",
+   "correcta": "Eficiente.",
+   "incorrectas": [
+    "Resiliente.",
+    "Distribuida.",
+    "Soberana."
+   ],
+   "explicacion": "La resiliente usa stock estratégico, proveedores alternativos y capacidad de reserva. B4 p.61."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En un contrato PBL se paga por…",
+   "correcta": "Un resultado acordado, como una disponibilidad mínima.",
+   "incorrectas": [
+    "Las horas de técnico y los repuestos consumidos.",
+    "El número de intervenciones realizadas.",
+    "Cada reparación que hace el proveedor."
+   ],
+   "explicacion": "Por ejemplo, disponibilidad ≥ 95 % y respuesta en menos de 24 h. B4 p.62."
+  },
+  {
+   "tema": 4,
+   "pregunta": "¿Qué incentivo crea un PBL frente al contrato tradicional?",
+   "correcta": "Que la mayor fiabilidad y el menor downtime mejoran su resultado.",
+   "incorrectas": [
+    "Más intervenciones generan más facturación.",
+    "El proveedor gana más cuanto más falla el equipo.",
+    "Los repuestos consumidos se pagan siempre aparte."
+   ],
+   "explicacion": "En el tradicional, más intervención puede suponer más facturación. B4 p.62."
+  },
+  {
+   "tema": 4,
+   "pregunta": "PBL no consiste simplemente en…",
+   "correcta": "Transferir el riesgo al proveedor.",
+   "incorrectas": [
+    "Definir KPI claros.",
+    "Alinear incentivos y resultados.",
+    "Disponer de datos fiables."
+   ],
+   "explicacion": "Consiste en alinear incentivos con resultados operacionales medibles. B4 p.63."
+  },
+  {
+   "tema": 4,
+   "pregunta": "En la evolución del perfil del responsable ALI, «medir actividades» pasa a…",
+   "correcta": "Medir resultados.",
+   "incorrectas": [
+    "Medir horas de trabajo.",
+    "Gestionar entregables.",
+    "Recibir documentación."
+   ],
+   "explicacion": "Del ALI centrado en entregables a una capacidad integrada de decisión sobre disponibilidad, coste y riesgo. B4 p.65."
+  }
+ ]
+}
