@@ -1,14 +1,14 @@
 # Ampliación de matemáticas
 
-Apuntes y material de la asignatura (máster). Contenido:
+Apuntes y material de la asignatura (máster), organizado por temas de Moodle.
 
-- Control dic22 incidencias.pdf
-- Tema 7 - Roots/ (notebook y apuntes de raíces)
+| Carpeta | Tema | Estado |
+|---|---|---|
+| `Tema 7 - Roots/` | Root finding | Completo |
+| `Tema 8 - IVPs/` | Initial Value Problems for ODEs | Parcial (falta teoría, ejercicios 6, 8.5 y Fisheries) |
+| `Tema 9 - BVPs/` | Boundary Value Problems for ODEs | Completo |
+| `Tema 10 - Spectral Analysis/` | Spectral Analysis | Sin material |
 
-## Ejercicios adicionales
+Además: `Control dic22 incidencias.pdf`.
 
-- `Tema 7 - Roots/AE_05_Roots.ipynb`, `AE_05_Roots2.ipynb` y `7.Roots_b.ipynb`: ejercicios adicionales y otra versión del notebook de raíces.
-- `Ejercicios adicionales/ejemplos_de_EDOS_clase.ipynb`: ejemplos de EDOs vistos en clase.
-- `Ejercicios adicionales/AE_07_Boundary_Value_Problems_for_ODEs.ipynb`: problemas de valor de contorno para EDOs.
-- `Ejercicios adicionales/AE_09_Epidemics.ipynb`: ejercicios sobre modelos de epidemias (EDOs).
-- `Ejercicios adicionales/BVPs_for_ODEs.ipynb`: otra versión del notebook de problemas de valor de contorno (distinta de `AE_07_...`).
+Cada carpeta tiene su `README.md` con el contenido y lo que falta.
