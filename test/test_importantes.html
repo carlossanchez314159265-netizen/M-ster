@@ -1,0 +1,306 @@
+<title>Test ALI · Cosas importantes</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: una columna de estudio; barra de filtros arriba, una pregunta cada vez, resumen al terminar. Paleta de carta náutica: papel azulado, tinta marina, acento cobre. */
+:root{
+  --bg:#eef2f4; --surface:#ffffff; --ink:#14232f; --muted:#5a6b78; --line:#d3dce2;
+  --accent:#b4572a; --accent-ink:#ffffff; --sel:#e3eaef;
+  --ok:#1f7a4d; --ok-bg:#e1f2e8; --bad:#b3261e; --bad-bg:#fbe5e3;
+  --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body:"Instrument Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mono:"JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1820; --surface:#16222c; --ink:#e4ebf0; --muted:#93a4b1; --line:#2a3a47;
+  --accent:#e08a5c; --accent-ink:#1a0f08; --sel:#1f2f3b;
+  --ok:#5fcf93; --ok-bg:#15301f; --bad:#ff8a80; --bad-bg:#3a1a18; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1820; --surface:#16222c; --ink:#e4ebf0; --muted:#93a4b1; --line:#2a3a47;
+  --accent:#e08a5c; --accent-ink:#1a0f08; --sel:#1f2f3b;
+  --ok:#5fcf93; --ok-bg:#15301f; --bad:#ff8a80; --bad-bg:#3a1a18; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:720px;margin:0 auto;display:grid;gap:18px}
+header{display:grid;gap:4px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(26px,5vw,34px);line-height:1.1;margin:0;text-wrap:balance}
+.lede{color:var(--muted);margin:0;max-width:62ch}
+.controls{display:grid;gap:10px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.row-label{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);min-width:64px}
+.chip{font:500 14px/1 var(--body);color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:8px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip:focus-visible,.opt:focus-visible,.btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.toggle{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--ink);cursor:pointer}
+.toggle input{accent-color:var(--accent);width:16px;height:16px}
+.status{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between;font-size:14px;color:var(--muted)}
+.score{font-family:var(--mono);font-variant-numeric:tabular-nums;color:var(--ink)}
+.score .ok{color:var(--ok)} .score .bad{color:var(--bad)}
+.bar{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar>i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:14px;min-width:0}
+.qmeta{display:flex;gap:8px;flex-wrap:wrap;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.tag{border:1px solid var(--line);border-radius:4px;padding:2px 6px}
+.qtext{font-family:var(--display);font-weight:600;font-size:clamp(19px,3.6vw,22px);line-height:1.3;margin:0;text-wrap:balance}
+.opts{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.opt{width:100%;text-align:left;display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start;font:400 16px/1.45 var(--body);color:var(--ink);
+  background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:12px;cursor:pointer}
+.opt:hover:not(:disabled){background:var(--sel)}
+.opt:disabled{cursor:default}
+.letter{font-family:var(--mono);font-weight:500;width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font-size:13px}
+.opt.correct{background:var(--ok-bg);border-color:var(--ok)}
+.opt.correct .letter{background:var(--ok);border-color:var(--ok);color:var(--surface)}
+.opt.wrong{background:var(--bad-bg);border-color:var(--bad)}
+.opt.wrong .letter{background:var(--bad);border-color:var(--bad);color:var(--surface)}
+.opt.dim{opacity:.6}
+.feedback{border-left:3px solid var(--ok);padding:10px 12px;background:var(--ok-bg);border-radius:0 8px 8px 0}
+.feedback.bad{border-left-color:var(--bad);background:var(--bad-bg)}
+.feedback strong.v{display:block;margin-bottom:2px}
+.feedback .exp{margin:0}
+.nav{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
+.btn{font:600 15px/1 var(--body);border-radius:8px;padding:12px 16px;cursor:pointer;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:default}
+.hint{font-size:13px;color:var(--muted);margin:0}
+code{font-family:var(--mono);font-size:.9em}
+.summary h2{font-family:var(--display);font-size:24px;margin:0}
+.big{font-family:var(--display);font-weight:700;font-size:44px;line-height:1;font-variant-numeric:tabular-nums}
+.blocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.blk{border:1px solid var(--line);border-radius:8px;padding:10px;display:grid;gap:2px}
+.blk b{font-family:var(--mono);font-size:12px;color:var(--muted);font-weight:500}
+.blk span{font-variant-numeric:tabular-nums;font-weight:600}
+.fails{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.fails li{border-top:1px solid var(--line);padding-top:8px;font-size:15px}
+.fails .ans{color:var(--ok);font-weight:600}
+.empty{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.bar>i{transition:none}}
+
+.hist-row .btn{padding:8px 12px;font-size:14px}
+.tag.warn{color:var(--bad);border-color:var(--bad)}
+.hlist{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.hlist li{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:4px}
+.hlist .meta{font-family:var(--mono);font-size:12px;color:var(--muted)}
+.hlist .ans{color:var(--ok);font-weight:600}
+.hlist .exp{font-size:14px;color:var(--muted)}
+</style>
+
+<div class="wrap">
+  <header>
+    <span class="eyebrow">Apoyo Logístico Integrado · UPM Navales</span>
+    <h1>Test ALI · Cosas importantes</h1>
+    <p class="lede">81 preguntas nuevas sobre lo más importante de los cuatro temas (unas 20 por tema). No repiten las del primer test. Son preguntas originales sacadas de las presentaciones, no de exámenes anteriores.</p>
+  </header>
+
+  <section class="controls" aria-label="Opciones del test">
+    <div class="row" role="group" aria-label="Conjunto de preguntas">
+      <span class="row-label">Test</span>
+      <button class="chip" id="set-all" data-set="all" aria-pressed="true">Todas (81)</button>
+    </div>
+    <div class="row" role="group" aria-label="Tema">
+      <span class="row-label">Tema</span>
+      <button class="chip" id="b-0" data-b="0" aria-pressed="true">Todos</button>
+      <button class="chip" id="b-1" data-b="1" aria-pressed="false">Tema 1 (20)</button>
+      <button class="chip" id="b-2" data-b="2" aria-pressed="false">Tema 2 (20)</button>
+      <button class="chip" id="b-3" data-b="3" aria-pressed="false">Tema 3 (21)</button>
+      <button class="chip" id="b-4" data-b="4" aria-pressed="false">Tema 4 (20)</button>
+    </div>
+    <div class="row">
+      <span class="row-label">Orden</span>
+      <label class="toggle"><input type="checkbox" id="shuffle-q"> Barajar preguntas</label>
+      <label class="toggle"><input type="checkbox" id="shuffle-o"> Barajar opciones</label>
+    </div>
+    <div class="row hist-row" role="group" aria-label="Historial de fallos">
+      <span class="row-label">Repaso</span>
+      <button class="btn" id="h-pend">Repasar falladas (0)</button>
+      <button class="btn" id="h-list">Ver mis fallos</button>
+    </div>
+    <div class="status">
+      <span id="pos">Pregunta 1 de 81</span>
+      <span class="score" id="score">✓ <span class="ok">0</span> · ✗ <span class="bad">0</span></span>
+    </div>
+    <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+  </section>
+
+  <main id="main"></main>
+  <p class="hint">Teclado: <code>A</code>–<code>D</code> o <code>1</code>–<code>4</code> para responder, <code>Intro</code> o <code>→</code> para seguir.</p>
+</div>
+
+<script>
+const DATA = [{"id": "T1", "n": 1, "s": "T", "b": 1, "q": "¿Qué afirmación sobre el ALI es correcta?", "o": ["Empieza cuando el buque entra en servicio y termina en la retirada.", "Se encarga solo de los pedidos de material tras una avería.", "Integra soporte, ingeniería y operación desde el diseño.", "Es la gestión del almacén de repuestos de la base naval."], "a": 2, "e": "ALI/ILS no es logística de almacén: integra soporte, ingeniería y operación desde el diseño. B1 p.3."}, {"id": "T2", "n": 2, "s": "T", "b": 1, "q": "Si un programa consigue tener repuestos de todo, ¿ha cumplido el objetivo del ALI?", "o": ["Sí, porque el objetivo del ALI es asegurar el stock completo.", "No, porque el ALI no se ocupa de los repuestos.", "No necesariamente: el objetivo es la disponibilidad a coste aceptable.", "Sí, siempre que los repuestos estén almacenados a bordo."], "a": 2, "e": "El resultado esperado no es «tener repuestos», sino disponibilidad operacional con coste aceptable. B1 p.3."}, {"id": "T3", "n": 3, "s": "T", "b": 1, "q": "¿Qué expresa mejor la idea «Design for Support»?", "o": ["Diseñar el sistema y contratar después a un mantenedor externo.", "Dejar las decisiones de soporte para la fase de operación.", "Pensar el mantenimiento al diseñar.", "Añadir el apoyo logístico cuando el diseño ya está cerrado."], "a": 2, "e": "Diseñar para el sostenimiento en lugar de sostener un diseño ya hecho. B1 p.5."}, {"id": "T4", "n": 4, "s": "T", "b": 1, "q": "¿Cuál es el orden correcto de las fases del ciclo de vida según el Bloque 1?", "o": ["Concepto, diseño, producción, operación, modernización, retirada.", "Concepto, producción, diseño, operación, retirada, modernización.", "Producción, concepto, diseño, operación, modernización, retirada.", "Diseño, concepto, producción, modernización, operación, retirada."], "a": 0, "e": "B1 p.10."}, {"id": "T5", "n": 5, "s": "T", "b": 1, "q": "¿Qué papel tienen los datos en servicio (fallos reales, consumos, alarmas)?", "o": ["Solo sirven para facturar al cliente las reparaciones hechas.", "Se archivan al final de la vida del buque sin más uso.", "Cierran el ciclo: fallos reales, consumos y alarmas alimentan las mejoras.", "Sustituyen al análisis logístico hecho durante el diseño."], "a": 2, "e": "El dato en servicio cierra el ciclo: fallos, consumos, alarmas y mantenimiento alimentan mejoras. B1 p.10."}, {"id": "T6", "n": 6, "s": "T", "b": 1, "q": "Dos motores cumplen la potencia. Si eres responsable de operar el buque 30 años, ¿qué criterio debe pesar más?", "o": ["El plazo de entrega del astillero.", "El peso del motor, porque nada más importa en un buque.", "El precio de adquisición, porque es el único coste seguro.", "El coste del ciclo de vida, no solo el precio de adquisición."], "a": 3, "e": "Coste de adquisición frente a coste del ciclo de vida (LCC). B1 p.13."}, {"id": "T7", "n": 7, "s": "T", "b": 1, "q": "¿Cuál es el principal riesgo de elegir un equipo barato con pocos repuestos disponibles en el mercado?", "o": ["Que aumente el peso del buque.", "Paradas largas y más coste durante la vida del buque.", "Que suba el precio de compra.", "Que el buque no supere las pruebas de mar."], "a": 1, "e": "Elegir componentes con escasa disponibilidad de repuestos es una decisión barata en adquisición y cara en sostenimiento. B1 p.7."}, {"id": "T8", "n": 8, "s": "T", "b": 1, "q": "¿Qué diferencia la logística tradicional del ALI?", "o": ["El ALI solo se aplica a buques civiles y la tradicional a militares.", "La tradicional mide RAMS y LCC; el ALI solo mide stock y transporte.", "Son lo mismo con distinto nombre según el país y el sector.", "La tradicional actúa cuando falla; el ALI desde el diseño."], "a": 3, "e": "Tradicional: pedir el repuesto cuando falla. ALI: diseñar acceso, repuesto, manual, formación y mantenimiento antes de la entrega. B1 p.14."}, {"id": "T9", "n": 9, "s": "T", "b": 1, "q": "Según las tendencias del Bloque 1, ¿cómo se mide el éxito del mantenimiento moderno?", "o": ["Por las horas de técnico contratadas al proveedor.", "Por la disponibilidad que se garantiza al operador del buque.", "Por el volumen de documentación entregada.", "Por el número de averías reparadas al año."], "a": 1, "e": "De «mantener equipos» a «garantizar disponibilidad». B1 p.16."}, {"id": "T10", "n": 10, "s": "T", "b": 1, "q": "¿Qué afirmación sobre RAMS es correcta?", "o": ["Están relacionadas: mejorar una suele afectar a las demás.", "La seguridad no influye en el coste, en el peso ni en la complejidad.", "La disponibilidad solo depende de la fiabilidad del equipo.", "Son cuatro métricas independientes que se optimizan por separado."], "a": 0, "e": "Una decisión que mejora una métrica suele afectar al coste, peso, complejidad y disponibilidad. B1 p.19."}, {"id": "T11", "n": 11, "s": "T", "b": 1, "q": "¿De qué depende la disponibilidad (A) según el Bloque 1?", "o": ["Solo del precio de compra del equipo.", "Solo de la seguridad del sistema.", "Solo del número de tripulantes a bordo.", "Fiabilidad, mantenibilidad y apoyo logístico."], "a": 3, "e": "B1 p.19."}, {"id": "T12", "n": 12, "s": "T", "b": 1, "q": "Equipo X: muy fiable, pero cada reparación dura semanas. Equipo Y: falla más, pero se repara en horas. ¿Qué puede ocurrir?", "o": ["Que ambos tengan la misma disponibilidad, porque cumplen la misma función.", "Que Y no pueda usarse en ningún buque militar.", "Que X esté siempre más disponible, porque falla menos que Y.", "Que Y tenga más disponibilidad que X, porque se recupera mucho antes."], "a": 3, "e": "Un sistema muy fiable pero difícil de reparar puede ofrecer menos disponibilidad. B1 p.19."}, {"id": "T13", "n": 13, "s": "T", "b": 1, "q": "Mejorar la seguridad (S) de un sistema suele…", "o": ["Eliminar la necesidad de mantenimiento.", "Reducir siempre el coste y el peso.", "Aumentar automáticamente la fiabilidad.", "Reducir riesgos, aunque suba el coste o el peso."], "a": 3, "e": "Las medidas de seguridad pueden incrementar costes, peso o complejidad, pero reducen riesgos. B1 p.19."}, {"id": "T14", "n": 14, "s": "T", "b": 1, "q": "«Tiempo medio para sustituir una bomba o un módulo electrónico» es un indicador de…", "o": ["Fiabilidad.", "Disponibilidad.", "Mantenibilidad.", "Seguridad."], "a": 2, "e": "B1 p.20."}, {"id": "T15", "n": 15, "s": "T", "b": 1, "q": "«Porcentaje de tiempo que la fragata está lista para zarpar» es un indicador de…", "o": ["Mantenibilidad.", "Fiabilidad.", "Disponibilidad.", "Seguridad."], "a": 2, "e": "B1 p.20."}, {"id": "T16", "n": 16, "s": "T", "b": 1, "q": "«Horas de funcionamiento de la planta propulsora sin averías» es un indicador de…", "o": ["Seguridad.", "Mantenibilidad.", "Disponibilidad.", "Fiabilidad."], "a": 3, "e": "B1 p.20."}, {"id": "T17", "n": 17, "s": "T", "b": 1, "q": "¿Qué aporta el mantenimiento predictivo como tendencia del ALI?", "o": ["Sustituir al apoyo logístico durante la operación.", "Más disponibilidad y menos coste del ciclo de vida.", "Menos sensores y menos datos de operación a bordo.", "Más intervenciones programadas por calendario fijo."], "a": 1, "e": "El objetivo es aumentar disponibilidad y reducir costes de ciclo de vida. B1 p.15."}, {"id": "T18", "n": 18, "s": "T", "b": 1, "q": "¿Qué hace la IA aplicada al sostenimiento según el Bloque 1?", "o": ["Redactar los contratos de construcción.", "Eliminar la necesidad de repuestos.", "Diagnosticar, predecir y optimizar a partir de datos.", "Sustituir a toda la dotación del buque."], "a": 2, "e": "La IA amplía la capacidad del ILS para diagnosticar, predecir y optimizar el soporte. B1 p.16."}, {"id": "T19", "n": 19, "s": "T", "b": 1, "q": "En el caso del parque eólico, ¿quién defiende la opción A (la de menor coste de adquisición)?", "o": ["Compras.", "La Dirección, tras el análisis de ciclo de vida.", "Los técnicos de mantenimiento offshore.", "El equipo de Ingeniería y ALI."], "a": 0, "e": "Compras quiere reducir el presupuesto inicial; ALI considera el ciclo de vida. B1 p.9."}, {"id": "T20", "n": 20, "s": "T", "b": 1, "q": "¿Qué norma es la guía OTAN sobre ALI?", "o": ["ISO 55001", "IEC 60300-3-3", "S1000D", "ALP-10"], "a": 3, "e": "NATO Guidance on ILS for Multinational Armament Programmes. B1 p.4."}, {"id": "T21", "n": 21, "s": "T", "b": 2, "q": "¿Qué afirmación sobre el ALI militar y el civil es correcta?", "o": ["El objetivo es el mismo; cambian las prioridades de cada ámbito.", "En civil se busca la máxima disponibilidad posible a cualquier coste.", "El ALI solo existe en el ámbito militar y no se aplica al civil.", "En militar el coste es siempre el criterio que decide."], "a": 0, "e": "El objetivo es maximizar la disponibilidad optimizando recursos; cambian las prioridades (misión frente a rentabilidad). B2 p.3."}, {"id": "T22", "n": 22, "s": "T", "b": 2, "q": "En el ámbito militar, la indisponibilidad de un sistema crítico puede…", "o": ["Comprometer la misión y la seguridad nacional.", "Mejorar la disponibilidad del resto de la flota.", "Provocar solo pérdidas económicas al armador.", "Reducir el coste del ciclo de vida del buque."], "a": 0, "e": "El impacto no es únicamente económico. B2 p.4."}, {"id": "T23", "n": 23, "s": "T", "b": 2, "q": "¿Cuál es una consecuencia típica de la indisponibilidad en el ámbito civil?", "o": ["Pérdidas económicas y penalizaciones contractuales.", "Fallo de la misión de despliegue.", "Compromiso de la seguridad nacional.", "Pérdida de capacidad de combate."], "a": 0, "e": "Pérdidas económicas, penalizaciones, menos ingresos y pérdida de competitividad. B2 p.5."}, {"id": "T24", "n": 24, "s": "T", "b": 2, "q": "¿Por qué es importante identificar a los stakeholders?", "o": ["Porque la norma obliga a firmar un contrato con cada uno.", "Porque así el astillero puede cobrar más por el diseño del buque.", "Porque las decisiones de diseño afectan años después a otros.", "Porque solo el cliente final puede cambiar los requisitos."], "a": 2, "e": "Muchas decisiones de diseño generan consecuencias años después en otras organizaciones. B2 p.6."}, {"id": "T25", "n": 25, "s": "T", "b": 2, "q": "La tripulación y los operadores son stakeholders…", "o": ["Logísticos.", "Estratégicos.", "Operativos.", "Industriales."], "a": 2, "e": "Usuarios diarios del sistema. B2 p.7."}, {"id": "T26", "n": 26, "s": "T", "b": 2, "q": "Astilleros y fabricantes que buscan cumplir requisitos, controlar costes y entregar en plazo son stakeholders…", "o": ["Operativos.", "Industriales.", "De mantenimiento.", "Estratégicos."], "a": 1, "e": "B2 p.7."}, {"id": "T27", "n": 27, "s": "T", "b": 2, "q": "¿Cuál es la función del ALI ante stakeholders con opiniones distintas?", "o": ["Buscar el mejor resultado global en todo el ciclo de vida.", "Dar la razón al que paga el equipo.", "Imponer el criterio del jefe de mantenimiento.", "Elegir siempre la opción más potente."], "a": 0, "e": "Todos tienen razón desde su punto de vista; el ALI maximiza el rendimiento global durante todo el ciclo de vida. B2 p.9."}, {"id": "T28", "n": 28, "s": "T", "b": 2, "q": "¿Por qué las decisiones de diseño condicionan casi todo el coste?", "o": ["Porque la retirada del buque es la fase más cara de todas.", "Porque el diseño y la construcción suponen el 70-80 % del coste total.", "Porque operar y mantener supone el 70-80 % del total.", "Porque después del diseño ya no se puede gastar más dinero."], "a": 2, "e": "Diseño y construcción: 20-30 %; operación y mantenimiento: 70-80 %. B2 p.13."}, {"id": "T29", "n": 29, "s": "T", "b": 2, "q": "¿En qué fase participa el ILS identificando restricciones logísticas, necesidades de apoyo y costes estimados?", "o": ["Construcción e integración.", "Modernización.", "Concepto.", "Retirada del servicio."], "a": 2, "e": "B2 p.14."}, {"id": "T30", "n": 30, "s": "T", "b": 2, "q": "Según el Bloque 2, en la fase de diseño se decide…", "o": ["Repuestos, coste de mantenimiento y tamaño de la tripulación.", "Solo el color y la distribución de los espacios.", "Únicamente el calendario de pruebas de mar.", "El desguace y el reciclaje de los equipos."], "a": 0, "e": "Las decisiones del diseño determinan repuestos futuros, coste de mantenimiento y tamaño de la tripulación. B2 p.14."}, {"id": "T31", "n": 31, "s": "T", "b": 2, "q": "¿Qué frase resume el papel del ILS según el Bloque 2?", "o": ["Solo interviene en la modernización de media vida del buque.", "Se limita a gestionar los repuestos en la fase de operación.", "Acompaña al sistema del primer requisito hasta su retirada.", "Es una actividad de mantenimiento que empieza tras la entrega."], "a": 2, "e": "«ILS no es una actividad de mantenimiento. Es una disciplina que acompaña al sistema desde el primer requisito hasta su retirada». B2 p.14."}, {"id": "T32", "n": 32, "s": "T", "b": 2, "q": "¿Qué son los elementos TILS?", "o": ["Los tipos de stakeholders que participan en un programa.", "Los bloques que permiten mantener y operar el sistema.", "Los equipos de propulsión principal y auxiliar del buque.", "Las fases del ciclo de vida de un sistema naval."], "a": 1, "e": "Permiten que el sistema pueda mantenerse, repararse y operar de forma eficiente durante toda su vida. B2 p.15."}, {"id": "T33", "n": 33, "s": "T", "b": 2, "q": "¿Cuál de estos NO es un elemento del ALI?", "o": ["Apoyo a los recursos informáticos.", "Plan de marketing.", "Equipos de apoyo y ensayo.", "Formación y adiestramiento."], "a": 1, "e": "B2 p.15."}, {"id": "T34", "n": 34, "s": "T", "b": 2, "q": "La terminología civil moderna del ALI tiende a hablar de…", "o": ["ALP-10 y elementos TILS militares.", "Asset management y technical publications.", "MIL-STD-1388 y apoyo al abastecimiento.", "Desmilitarización y capacidad de combate."], "a": 1, "e": "La civil está más vinculada a negocio y gestión de activos; la militar mantiene la nomenclatura clásica. B2 p.15."}, {"id": "T35", "n": 35, "s": "T", "b": 2, "q": "¿Por qué el plan de mantenimiento es uno de los productos más importantes del ALI?", "o": ["Porque solo lo exige la normativa militar.", "Porque sustituye al FMECA y al RCM.", "Porque convierte los análisis en acciones concretas.", "Porque fija el precio de venta del buque al cliente."], "a": 2, "e": "Transforma los análisis de ingeniería de mantenimiento en acciones que garantizan la disponibilidad. B2 p.16."}, {"id": "T36", "n": 36, "s": "T", "b": 2, "q": "En un FMECA, «vibraciones elevadas» por desgaste de un rodamiento es…", "o": ["La criticidad.", "El efecto local.", "La causa del fallo.", "El modo de fallo."], "a": 1, "e": "Modo: desgaste excesivo; causa: lubricación insuficiente; efecto local: vibraciones; efecto en el sistema: parada de la bomba. B2 p.20."}, {"id": "T37", "n": 37, "s": "T", "b": 2, "q": "¿Con qué dos factores se valora la criticidad en el FMECA de ejemplo?", "o": ["Peso y volumen.", "MTTR y número de técnicos.", "Precio y plazo de entrega.", "Severidad y ocurrencia."], "a": 3, "e": "Rodamiento: severidad 8, ocurrencia 6 → alta. B2 p.20."}, {"id": "T38", "n": 38, "s": "T", "b": 2, "q": "¿Qué pregunta se hace el RCM?", "o": ["¿Cuánto cuesta el repuesto en el mercado?", "¿Hay una acción que prevenga o detecte el fallo?", "¿Qué ocurre si este elemento falla en servicio?", "¿Qué stakeholder decide la compra?"], "a": 1, "e": "La pregunta «¿qué ocurre si falla?» es la del FMECA. B2 pp.19 y 21."}, {"id": "T39", "n": 39, "s": "T", "b": 2, "q": "¿Qué afirmación sobre el run-to-failure es correcta?", "o": ["Es una decisión planificada que exige tener el repuesto en almacén.", "Solo se usa para equipos críticos para la misión.", "Es un error que el RCM intenta evitar siempre.", "Significa no hacer nada y no tener repuesto."], "a": 0, "e": "En el plan: mantener el repuesto en almacén y sustituir tras la avería. B2 pp.21–23."}, {"id": "T40", "n": 40, "s": "T", "b": 2, "q": "¿Qué incluye el plan de mantenimiento ejecutable (paso final)?", "o": ["Solo la lista de modos de fallo y sus causas.", "Las decisiones RCM sin fechas ni recursos.", "El precio de compra y la garantía de cada equipo.", "Frecuencia, mano de obra, repuestos y ventanas."], "a": 3, "e": "Frecuencia, recursos, mano de obra, repuestos y ventanas de mantenimiento. B2 p.23."}, {"id": "T41", "n": 41, "s": "T", "b": 3, "q": "¿Qué afirmación sobre el MTBF es correcta?", "o": ["Es el tiempo medio que se tarda en reparar un equipo averiado.", "Solo se aplica a equipos no reparables como fusibles y bombillas.", "Siempre es menor que el MTTR del mismo equipo.", "Es el tiempo medio que un equipo reparable funciona entre fallos."], "a": 3, "e": "B3 pp.5 y 20."}, {"id": "T42", "n": 42, "s": "T", "b": 3, "q": "Un cartucho filtrante que se tira al fallar se caracteriza con…", "o": ["El MTTF.", "El MDT.", "El MTBF.", "El MTTR."], "a": 0, "e": "MTTF: tiempo medio hasta fallo, para elementos no reparables. B3 p.20."}, {"id": "T43", "n": 43, "s": "T", "b": 3, "q": "¿Qué incluye el MDT que no incluye el MMT?", "o": ["El diagnóstico y las pruebas.", "El desmontaje y el montaje.", "Las esperas logísticas y administrativas.", "La reparación activa."], "a": 2, "e": "MDT = MMT + ADT + LDT. B3 p.25."}, {"id": "T44", "n": 44, "s": "T", "b": 3, "q": "Una avería: 2 h de diagnóstico, 4 h de reparación, 1 h de pruebas y 10 h esperando el repuesto. ¿MMT y MDT?", "o": ["MMT = 7 h; MDT = 17 h.", "MMT = 4 h; MDT = 14 h.", "MMT = 17 h; MDT = 7 h.", "MMT = 7 h; MDT = 10 h."], "a": 0, "e": "MMT = 2 + 4 + 1; MDT = 7 + 10. Mismo razonamiento que B3 p.26."}, {"id": "T45", "n": 45, "s": "T", "b": 3, "q": "Un buque pasa mucho tiempo parado esperando repuestos, aunque reparar es rápido. ¿Qué hay que mejorar sobre todo?", "o": ["El apoyo logístico.", "La curva de la bañera.", "La fiabilidad del diseño.", "La redundancia activa."], "a": 0, "e": "La mantenibilidad mejora el MMT; el apoyo logístico mejora el MDT. B3 p.26."}, {"id": "T46", "n": 46, "s": "T", "b": 3, "q": "Con λ = 0,0005 fallos/h, ¿cuál es el MTBF?", "o": ["2.000 h", "20.000 h", "5.000 h", "500 h"], "a": 0, "e": "MTBF = 1/λ = 1/0,0005. B3 p.20."}, {"id": "T47", "n": 47, "s": "T", "b": 3, "q": "Dos equipos en serie con R = 0,9 cada uno. ¿Fiabilidad del sistema?", "o": ["0,99", "1,80", "0,81", "0,90"], "a": 2, "e": "R = 0,9 × 0,9. En serie, menor que la de cada componente. B3 p.20."}, {"id": "T48", "n": 48, "s": "T", "b": 3, "q": "MTBF = 1.900 h y MDT = 100 h. ¿Disponibilidad?", "o": ["0,95", "0,05", "0,90", "0,99"], "a": 0, "e": "A = 1.900 / (1.900 + 100) = 0,95. B3 p.29."}, {"id": "T49", "n": 49, "s": "T", "b": 3, "q": "¿Qué disponibilidad tiene en cuenta las esperas de repuesto, de técnico y administrativas?", "o": ["Ninguna de ellas.", "La alcanzada.", "La operacional.", "La inherente."], "a": 2, "e": "La inherente solo cuenta el correctivo; la alcanzada, correctivo y preventivo; la operacional lo incluye todo. B3 pp.29–31."}, {"id": "T50", "n": 50, "s": "T", "b": 3, "q": "¿Qué afirmación sobre el mantenimiento predictivo es correcta?", "o": ["No necesita sensores ni análisis de datos.", "Cambia las piezas a intervalos fijos sin medir nada.", "Actúa según el estado real medido del equipo.", "Espera a que el equipo falle para intervenir."], "a": 2, "e": "Monitorización del estado real; se interviene cuando los parámetros indican degradación. B3 p.7."}, {"id": "T51", "n": 51, "s": "T", "b": 3, "q": "Se cambian las correas de un ventilador cada 2.000 horas, estén como estén. ¿Qué mantenimiento es?", "o": ["Predictivo.", "Preventivo.", "Por condición.", "Correctivo."], "a": 1, "e": "Intervalo fijo por horas de funcionamiento, sin medir el estado. B3 pp.6 y 9."}, {"id": "T52", "n": 52, "s": "T", "b": 3, "q": "¿Qué es propio del primer escalón?", "o": ["Modernizaciones completas del sistema de combate.", "Grandes reparaciones en el arsenal o el astillero.", "Reconstrucción de equipos en la fábrica del fabricante.", "Tareas sencillas, como limpiar o lubricar, que hace la dotación a bordo."], "a": 3, "e": "Inspecciones, limpieza, lubricación y sustitución de elementos simples. B3 pp.11 y 14."}, {"id": "T53", "n": 53, "s": "T", "b": 3, "q": "Grandes reparaciones, reconstrucción de equipos y modernizaciones corresponden al…", "o": ["Segundo escalón.", "Tercer escalón.", "Primer escalón.", "Mantenimiento a bordo."], "a": 1, "e": "Arsenales, astilleros o centros de los fabricantes. B3 p.14."}, {"id": "T54", "n": 54, "s": "T", "b": 3, "q": "¿Qué afirmación sobre la curva de la bañera es correcta?", "o": ["Al final de la vida la tasa de fallos crece por desgaste.", "La tasa de fallos solo depende del precio del equipo.", "La tasa de fallos es constante durante toda la vida del equipo.", "Al principio la tasa es mínima y no hay defectos de fabricación."], "a": 0, "e": "Desgaste, corrosión, fatiga y obsolescencia. B3 p.19."}, {"id": "T55", "n": 55, "s": "T", "b": 3, "q": "Un conector mal diseñado que provoca fallos en todas las unidades es un fallo…", "o": ["Aleatorio.", "Sistemático.", "Run to failure.", "Por desgaste."], "a": 1, "e": "Los sistemáticos provienen de errores de diseño, fabricación, software o procedimientos. B3 p.18."}, {"id": "T56", "n": 56, "s": "T", "b": 3, "q": "¿Qué mejora la mantenibilidad de un equipo?", "o": ["Usar muchos tipos de piezas distintas en la flota.", "Reducir la documentación técnica disponible a bordo.", "Colocarlo detrás de varias tuberías para protegerlo.", "Modularidad y autodiagnóstico."], "a": 3, "e": "Accesibilidad, modularidad, diagnóstico, estandarización, buena documentación y factores humanos. B3 p.27."}, {"id": "T57", "n": 57, "s": "T", "b": 3, "q": "¿Cuál es la principal enseñanza del caso «Misión en 48 h»?", "o": ["Que basta con saber reparar para recuperar la disponibilidad.", "Que la logística puede alargar mucho el tiempo que el buque está parado.", "Que los repuestos siempre están donde dice el sistema informático.", "Que la documentación técnica no afecta a la disponibilidad."], "a": 1, "e": "Una sustitución de 4 h se convierte en muchas más horas por repuestos, datos, transporte, equipos, personal, documentación e instalaciones. B3 pp.32–45."}, {"id": "T58", "n": 58, "s": "T", "b": 3, "q": "¿Qué afirmación sobre los repuestos es correcta?", "o": ["Cuantos más se almacenen, menor será siempre el coste.", "Las grasas y los lubricantes son repuestos reparables.", "Aumentan el MTBF del equipo en el que se montan.", "Reducen el tiempo que el sistema está parado, pero no evitan los fallos."], "a": 3, "e": "Su objetivo es disminuir el LDT. Demasiados repuestos elevan los costes; las grasas son consumibles. B3 p.49."}, {"id": "T59", "n": 59, "s": "T", "b": 3, "q": "¿Qué riesgo tiene almacenar muy pocos repuestos?", "o": ["Rotura de stock.", "Más espacio ocupado en el almacén.", "Más inmovilizado económico.", "Costes de almacenamiento elevados."], "a": 0, "e": "Pocos: riesgo de rotura de stock; demasiados: costes elevados. B3 p.49."}, {"id": "T60", "n": 60, "s": "T", "b": 3, "q": "¿Qué es un repuesto crítico por misión?", "o": ["Uno muy caro, como una turbina.", "Uno cuya falta impide operar.", "Uno que se consume a diario.", "Uno difícil de obtener en el mercado."], "a": 1, "e": "Críticos por misión: impiden la operación; por coste: muy caros; por logística: difíciles de obtener. B3 p.49."}, {"id": "T61", "n": 61, "s": "T", "b": 3, "q": "Redundancia activa frente a standby: ¿qué afirmación es correcta?", "o": ["La standby desgasta más porque los equipos trabajan a la vez.", "La activa necesita que el equipo de reserva arranque bien.", "Ninguna de las dos protege la función frente a un fallo.", "La activa responde al instante pero desgasta más."], "a": 3, "e": "Activa: respuesta inmediata, mayor desgaste. Standby: menor desgaste, necesita un arranque correcto. B3 p.21."}, {"id": "T62", "n": 62, "s": "T", "b": 4, "q": "¿Qué afirmación sobre el LCC es correcta?", "o": ["Incluye adquirir, operar, mantener, modernizar y retirar.", "Coincide con el precio de compra del equipo.", "No tiene en cuenta la retirada ni el desguace del sistema.", "Solo incluye los costes de mantenimiento correctivo."], "a": 0, "e": "B4 p.4."}, {"id": "T63", "n": 63, "s": "T", "b": 4, "q": "¿A qué componente del LCC pertenece la energía consumida durante 30 años?", "o": ["Retirada.", "Modernización.", "Adquisición.", "Operación."], "a": 3, "e": "Operation: personal, energía, combustible y consumibles. B4 p.4."}, {"id": "T64", "n": 64, "s": "T", "b": 4, "q": "¿Qué afirmación sobre un cost driver (inductor de coste) es correcta?", "o": ["Es el coste más alto de la estructura CBS.", "Es una partida contable del presupuesto anual.", "Es el precio del repuesto principal del equipo.", "Es una variable que provoca o condiciona costes."], "a": 3, "e": "«Un cost driver no es necesariamente un coste». B4 p.13."}, {"id": "T65", "n": 65, "s": "T", "b": 4, "q": "Si el MTTR de un equipo aumenta, ¿qué costes suben?", "o": ["Solo el coste de adquisición.", "Mano de obra e indisponibilidad.", "Solo el coste de retirada.", "Ninguno, el MTTR no afecta al coste."], "a": 1, "e": "↑ MTTR → reparaciones largas → ↑ mano de obra + indisponibilidad. B4 p.13."}, {"id": "T66", "n": 66, "s": "T", "b": 4, "q": "¿Qué pregunta responde la SWBS?", "o": ["¿Qué norma se aplica a cada equipo?", "¿Qué tipo de coste estamos considerando?", "¿Dónde se genera el coste en el buque?", "¿Cuánto vale hoy un coste futuro?"], "a": 2, "e": "SWBS descompone el buque; CBS descompone el coste. B4 p.6."}, {"id": "T67", "n": 67, "s": "T", "b": 4, "q": "Con r = 3 %, ¿cómo es el valor actual de un coste de 100.000 € dentro de 10 años?", "o": ["Menor de 100.000 €.", "Exactamente 100.000 €.", "Cero, porque es futuro.", "Mayor de 100.000 €."], "a": 0, "e": "PV = C/(1+r)^t: con r > 0, el valor actual es menor que el coste futuro (≈ 74.400 €). B4 p.14."}, {"id": "T68", "n": 68, "s": "T", "b": 4, "q": "¿Por qué se actualizan los costes al calcular el LCC?", "o": ["Porque así lo exige la ISO 55001.", "Para eliminar la inflación del contrato.", "Para comparar costes de años distintos.", "Para pagar menos a los proveedores."], "a": 2, "e": "Los costes que ocurren en años distintos deben expresarse en una misma referencia temporal. B4 p.16."}, {"id": "T69", "n": 69, "s": "T", "b": 4, "q": "Bomba con MTBF de 4.000 h que funciona 2.000 h/año durante 20 años. ¿Fallos esperados?", "o": ["40", "10", "4", "20"], "a": 1, "e": "40.000 h / 4.000 h. Mismo método que B4 p.19."}, {"id": "T70", "n": 70, "s": "T", "b": 4, "q": "¿Qué conclusión deja el ejercicio de las dos bombas?", "o": ["La más cara al comprarla puede salir más barata en su vida.", "El precio del repuesto decide por sí solo el coste de mantenimiento.", "Actualizar los costes nunca cambia la diferencia entre alternativas.", "La bomba más barata al comprarla es siempre la de menor LCC."], "a": 0, "e": "B: 30.000 € más al comprarla y ≈94.000 € menos en 20 años. B4 pp.20–22."}, {"id": "T71", "n": 71, "s": "T", "b": 4, "q": "¿Qué afirmación es correcta sobre análisis de sensibilidad y de escenarios?", "o": ["Los escenarios cambian una única hipótesis cada vez.", "La sensibilidad elimina toda la incertidumbre del LCC.", "Ninguno de los dos sirve en ciclos de vida largos.", "La sensibilidad varía una sola variable cada vez."], "a": 3, "e": "Escenarios: varias hipótesis a la vez. B4 p.24."}, {"id": "T72", "n": 72, "s": "T", "b": 4, "q": "¿Qué norma «organiza» el apoyo integrado (el «director de orquesta»)?", "o": ["S3000L", "ISO 55000", "IEC 60300-1", "SX000i"], "a": 3, "e": "Define, tailor, coordinate, contract. B4 pp.33–34."}, {"id": "T73", "n": 73, "s": "T", "b": 4, "q": "¿Qué aporta la familia IEC 60300 dentro de las normas del ALI?", "o": ["Métodos de dependabilidad.", "La organización contractual del apoyo integrado.", "El sistema de gestión de activos de la organización.", "El formato de intercambio de datos de repuestos."], "a": 0, "e": "Fiabilidad, disponibilidad, mantenibilidad, LCC, RCM… B4 pp.30 y 38."}, {"id": "T74", "n": 74, "s": "T", "b": 4, "q": "¿Qué especificación usarías para definir qué formación necesita el personal?", "o": ["S6000T", "S4000P", "S2000M", "S1000D"], "a": 0, "e": "Training Analysis and Design. B4 p.46."}, {"id": "T75", "n": 75, "s": "T", "b": 4, "q": "¿Qué especificación usarías para gestionar rodamientos, juntas y kits de mantenimiento?", "o": ["S3000L", "S5000F", "S6000T", "S2000M"], "a": 3, "e": "Material Management. B4 p.44."}, {"id": "T76", "n": 76, "s": "T", "b": 4, "q": "¿Qué afirmación sobre el IPS es correcta?", "o": ["Integra producto, apoyo y ciclo de vida.", "Excluye la obsolescencia y la información desde operación.", "Se limita a la logística de almacén y transporte.", "Es el mismo concepto que el ILS con otro nombre."], "a": 0, "e": "ILS integra el apoyo; IPS refuerza la integración del producto y su apoyo durante todo el ciclo de vida. B4 p.50."}, {"id": "T77", "n": 77, "s": "T", "b": 4, "q": "En un contrato tradicional de mantenimiento, ¿qué incentivo tiene el proveedor?", "o": ["Reducir el downtime del cliente al mínimo.", "Mantener la disponibilidad por encima del 95 %.", "Que el equipo falle lo menos posible.", "Que cuantas más intervenciones haga, más factura."], "a": 3, "e": "Con PBL, en cambio, mayor fiabilidad y menor downtime dan mejor resultado contractual. B4 p.62."}, {"id": "T78", "n": 78, "s": "T", "b": 4, "q": "¿Qué necesita un PBL para funcionar bien?", "o": ["Transferir todo el riesgo al proveedor sin más.", "Desconocer la configuración del sistema.", "KPI bien definidos, datos fiables y configuración conocida.", "Pagar por horas de técnico y repuestos."], "a": 2, "e": "También configuración conocida, responsabilidades claras, reparto correcto de riesgos e incentivos coherentes. B4 p.63."}, {"id": "T79", "n": 79, "s": "T", "b": 4, "q": "¿Qué diferencia a un gemelo digital de una sombra digital?", "o": ["El gemelo añade analítica para apoyar decisiones.", "La sombra no recibe ningún dato del sistema físico real.", "No hay diferencia: son dos nombres para lo mismo.", "El gemelo es solo un modelo 3D sin datos de operación."], "a": 0, "e": "Sombra: los datos reales actualizan el modelo. Gemelo: datos + modelos + analítica para apoyar decisiones. B4 p.53."}, {"id": "T80", "n": 80, "s": "T", "b": 4, "q": "¿Cuál es una medida de «diseñar» frente a la obsolescencia?", "o": ["Compras de última oportunidad.", "Monitorización y plan de obsolescencia.", "Arquitecturas abiertas y modularidad.", "Second sourcing y proveedores alternativos."], "a": 2, "e": "Las otras son proteger, diversificar y anticipar. B4 p.59."}, {"id": "T81", "n": 81, "s": "T", "b": 4, "q": "¿Qué caracteriza a una logística resiliente?", "o": ["Stock mínimo y just in time.", "Un único proveedor optimizado.", "Red centralizada y menor coste.", "Stock estratégico y proveedores alternativos."], "a": 3, "e": "La eficiente busca menor coste; la resiliente, robustez y capacidad de respuesta. B4 p.61."}];
+const LETTERS = "ABCD";
+const BNAMES = {"1": "T1 · Qué es el ALI y RAMS", "2": "T2 · Ciclo de vida y elementos ALI", "3": "T3 · Mantenimiento y disponibilidad", "4": "T4 · LCC, normas y tendencias"};
+const SETNAMES = {T:"Importantes"};
+const KEY = "ali-test-importantes";
+
+let state = {set:"all", b:0, shq:false, sho:false};
+try { Object.assign(state, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch(e) {}
+function save(){ try { localStorage.setItem(KEY, JSON.stringify({set:state.set,b:state.b,shq:state.shq,sho:state.sho})); } catch(e) {} }
+
+
+const HKEY = KEY + "-historial";
+let hist = {};
+try { hist = JSON.parse(localStorage.getItem(HKEY) || "{}"); } catch(e) {}
+function hsave(){ try { localStorage.setItem(HKEY, JSON.stringify(hist)); } catch(e) {} }
+function hrec(q, ok){
+  const h = hist[q.q] ??= {f:0, k:0, last:""};
+  if (ok) h.k++; else h.f++;
+  h.last = ok ? "ok" : "bad"; h.t = Date.now();
+  hsave(); hbuttons();
+}
+function pending(){ return DATA.filter(q => hist[q.q] && hist[q.q].last === "bad"); }
+function everFailed(){ return DATA.filter(q => hist[q.q] && hist[q.q].f > 0); }
+function hbuttons(){
+  const p = document.getElementById("h-pend"); if (!p) return;
+  const n = pending().length;
+  p.textContent = `Repasar falladas (${n})`; p.disabled = !n;
+  document.getElementById("h-list").textContent = `Ver mis fallos (${everFailed().length})`;
+}
+function renderHist(){
+  const main = document.getElementById("main");
+  const qs = everFailed().sort((a,b) => (hist[b.q].last==="bad") - (hist[a.q].last==="bad") || hist[b.q].f - hist[a.q].f);
+  const items = qs.map(q => { const h = hist[q.q];
+    return `<li><span class="meta">${BNAMES[q.b]} · fallada ${h.f} ${h.f===1?"vez":"veces"} · acertada ${h.k} · ${h.last==="bad"?"<b style='color:var(--bad)'>pendiente</b>":"última vez bien"}</span>
+      <b>${q.q}</b><span class="ans">✓ ${q.o[q.a]}</span><span class="exp">${q.e}</span></li>`; }).join("");
+  main.innerHTML = `<article class="card summary">
+    <h2>Mis fallos</h2>
+    <p class="empty">Se guardan en este navegador cada vez que respondes. Una pregunta deja de estar <b>pendiente</b> cuando la aciertas en un repaso, pero sigue en la lista con su contador.</p>
+    <div class="nav">
+      <button class="btn primary" id="hl-go" ${pending().length?"":"disabled"}>Repasar las ${pending().length} pendientes</button>
+      <button class="btn" id="hl-dl" ${qs.length?"":"disabled"}>Descargar lista</button>
+      <button class="btn" id="hl-clear" ${qs.length?"":"disabled"}>Borrar historial</button>
+      <button class="btn" id="hl-back">Volver al test</button>
+    </div>
+    ${qs.length?`<ul class="hlist">${items}</ul>`:`<p class="empty">Todavía no has fallado ninguna pregunta.</p>`}
+  </article>`;
+  document.getElementById("hl-go").onclick = () => build(pending().map(q=>q.id));
+  document.getElementById("hl-back").onclick = () => build();
+  document.getElementById("hl-clear").onclick = () => { if (confirm("¿Borrar todo el historial de fallos de este test?")) { hist = {}; hsave(); hbuttons(); renderHist(); } };
+  document.getElementById("hl-dl").onclick = () => {
+    const txt = "# Mis fallos · " + document.title + "\n\n" + qs.map((q,i) => { const h = hist[q.q];
+      return `## ${i+1}. ${q.q}\n\n- Tema: ${BNAMES[q.b]}\n- Fallada ${h.f} · acertada ${h.k}${h.last==="bad"?" · pendiente":""}\n- Respuesta: **${q.o[q.a]}**\n\n${q.e}\n`; }).join("\n");
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([txt], {type:"text/markdown"}));
+    a.download = "mis_fallos_" + KEY + ".md"; document.body.appendChild(a); a.click(); a.remove();
+  };
+}
+
+let deck = [], idx = 0, answers = {}, onlyIds = null;
+
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];} return a; }
+
+function build(ids){
+  onlyIds = ids || null;
+  let qs = DATA.filter(q => (state.set==="all"||q.s===state.set) && (!state.b||q.b===state.b));
+  if (onlyIds) qs = DATA.filter(q => onlyIds.includes(q.id));
+  if (state.shq) qs = shuffle(qs);
+  deck = qs.map(q => ({q, order: state.sho ? shuffle([0,1,2,3]) : [0,1,2,3]}));
+  idx = 0; answers = {};
+  syncControls(); render();
+}
+
+function syncControls(){
+  document.querySelectorAll("[data-set]").forEach(b => {
+    const n = b.dataset.set==="all" ? DATA.length : DATA.filter(q=>q.s===b.dataset.set).length;
+    b.setAttribute("aria-pressed", String(b.dataset.set===state.set && !onlyIds));
+  });
+  document.querySelectorAll("[data-b]").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.b===state.b && !onlyIds)));
+  document.getElementById("shuffle-q").checked = state.shq;
+  document.getElementById("shuffle-o").checked = state.sho;
+}
+
+function tally(){
+  let ok=0,bad=0; for (const id in answers){ answers[id].ok?ok++:bad++; } return {ok,bad};
+}
+function updateStatus(){
+  const t = tally(), done = t.ok+t.bad;
+  document.getElementById("score").innerHTML = `✓ <span class="ok">${t.ok}</span> · ✗ <span class="bad">${t.bad}</span>`;
+  document.getElementById("pos").textContent = idx < deck.length
+    ? `Pregunta ${idx+1} de ${deck.length}${onlyIds?" · repaso de falladas":""}`
+    : `Terminado · ${deck.length} preguntas`;
+  document.getElementById("bar").style.width = deck.length ? (100*done/deck.length)+"%" : "0";
+}
+
+function render(){
+  const main = document.getElementById("main");
+  updateStatus();
+  if (!deck.length){ main.innerHTML = `<div class="card"><p class="empty">No hay preguntas con este filtro. Prueba con otro tema o con «Todas».</p></div>`; return; }
+  if (idx >= deck.length) return renderSummary(main);
+  const {q, order} = deck[idx], ans = answers[q.id];
+  const opts = order.map((oi, pos) => {
+    let cls = "opt";
+    if (ans){ if (oi===q.a) cls+=" correct"; else if (oi===ans.pick) cls+=" wrong"; else cls+=" dim"; }
+    return `<li><button class="${cls}" data-oi="${oi}" ${ans?"disabled":""}><span class="letter">${LETTERS[pos]}</span><span>${q.o[oi]}</span></button></li>`;
+  }).join("");
+  const rightPos = LETTERS[order.indexOf(q.a)];
+  const fb = ans ? `<div class="feedback ${ans.ok?"":"bad"}" role="status"><strong class="v">${ans.ok?"Correcta.":"Incorrecta. La buena es la "+rightPos+"."}</strong><p class="exp">${q.e}</p></div>` : "";
+  main.innerHTML = `<article class="card">
+    <div class="qmeta"><span class="tag">${SETNAMES[q.s]} · nº ${q.n}</span><span class="tag">${BNAMES[q.b]}</span>${hist[q.q]&&hist[q.q].f?`<span class="tag warn">Fallada ${hist[q.q].f}×</span>`:""}</div>
+    <h2 class="qtext">${q.q}</h2>
+    <ul class="opts">${opts}</ul>
+    ${fb}
+    <div class="nav">
+      <button class="btn" id="prev" ${idx===0?"disabled":""}>← Anterior</button>
+      <button class="btn primary" id="next">${idx===deck.length-1?"Ver resultado":(ans?"Siguiente →":"Saltar →")}</button>
+    </div>
+  </article>`;
+  main.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => pick(+b.dataset.oi)));
+  document.getElementById("prev").onclick = () => { idx--; render(); };
+  document.getElementById("next").onclick = () => { idx++; render(); };
+}
+
+function pick(oi){
+  const {q} = deck[idx];
+  if (answers[q.id]) return;
+  answers[q.id] = {pick: oi, ok: oi===q.a};
+  hrec(q, oi===q.a);
+  render();
+  const n = document.getElementById("next"); if (n) n.focus();
+}
+
+function renderSummary(main){
+  const t = tally(), done = t.ok+t.bad, pct = done ? Math.round(100*t.ok/done) : 0;
+  const byB = {};
+  deck.forEach(({q}) => { const a = answers[q.id]; byB[q.b] ??= {ok:0,n:0,skip:0}; if (a){ byB[q.b].n++; if(a.ok) byB[q.b].ok++; } else byB[q.b].skip++; });
+  const blocks = Object.keys(byB).sort().map(b => `<div class="blk"><b>${BNAMES[b]}</b><span>${byB[b].ok} / ${byB[b].n}${byB[b].skip?` <small class="empty">(${byB[b].skip} sin responder)</small>`:""}</span></div>`).join("");
+  const failed = deck.filter(({q}) => answers[q.id] && !answers[q.id].ok).map(d => d.q);
+  const skipped = deck.filter(({q}) => !answers[q.id]).map(d => d.q);
+  const list = failed.map(q => `<li>${q.q}<br><span class="ans">${q.o[q.a]}</span> <span class="empty">· ${q.e.match(/B\d[^.]*p{1,2}\.[\d–, y]+/)?.[0] ?? ""}</span></li>`).join("");
+  main.innerHTML = `<article class="card summary">
+    <h2>Resultado</h2>
+    <div><span class="big">${t.ok}/${done}</span> <span class="empty">aciertos (${pct} %)${skipped.length?` · ${skipped.length} sin responder`:""}</span></div>
+    <div class="blocks">${blocks}</div>
+    <div class="nav">
+      <button class="btn primary" id="retry-fail" ${failed.length?"":"disabled"}>Repetir las ${failed.length} falladas</button>
+      <button class="btn" id="restart">Empezar de nuevo</button>
+    </div>
+    ${failed.length?`<h2 style="font-size:18px">Para repasar</h2><ul class="fails">${list}</ul>`:`<p class="empty">Sin fallos en las respondidas.</p>`}
+    <p class="hint">Es una puntuación diagnóstica: no predice la nota del examen.</p>
+  </article>`;
+  document.getElementById("retry-fail").onclick = () => build(failed.map(q=>q.id));
+  document.getElementById("restart").onclick = () => build();
+}
+
+document.querySelectorAll("[data-set]").forEach(b => b.onclick = () => { state.set=b.dataset.set; save(); build(); });
+document.querySelectorAll("[data-b]").forEach(b => b.onclick = () => { state.b=+b.dataset.b; save(); build(); });
+document.getElementById("shuffle-q").onchange = e => { state.shq=e.target.checked; save(); build(); };
+document.getElementById("shuffle-o").onchange = e => { state.sho=e.target.checked; save(); build(); };
+
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input") || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (idx >= deck.length || !deck.length) return;
+  const k = e.key.toUpperCase();
+  let pos = "ABCD".indexOf(k); if (pos<0) pos = "1234".indexOf(k);
+  if (pos>=0 && !answers[deck[idx].q.id]) { pick(deck[idx].order[pos]); e.preventDefault(); return; }
+  if ((e.key==="Enter" && !e.target.matches("button")) || e.key==="ArrowRight") { idx++; render(); e.preventDefault(); }
+  if (e.key==="ArrowLeft" && idx>0) { idx--; render(); e.preventDefault(); }
+});
+
+document.getElementById("h-pend").onclick = () => build(pending().map(q=>q.id));
+document.getElementById("h-list").onclick = () => renderHist();
+hbuttons();
+build();
+</script>
