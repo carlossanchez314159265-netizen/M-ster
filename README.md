@@ -3,4 +3,5 @@
 Apuntes y material de la asignatura (máster). Contenido:
 
 - PICB_Primera_Prueba_Respuestas.pdf
+- PICB/Parcial_02/PICB_Segunda_Prueba_Respuestas.pdf: las 14 preguntas de la Segunda Prueba (entran 3) respondidas con los apuntes T4-2 a T7-2
 - PREGUNTAS_DESARROLLO_PACO.pdf
