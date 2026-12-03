@@ -5,7 +5,7 @@ Apuntes y material de la asignatura (máster), organizado por temas de Moodle.
 | Carpeta | Tema | Estado |
 |---|---|---|
 | `Tema 7 - Roots/` | Root finding | Completo |
-| `Tema 8 - IVPs/` | Initial Value Problems for ODEs | Parcial (falta teoría, ejercicios 6, 8.5 y Fisheries) |
+| `Tema 8 - IVPs/` | Initial Value Problems for ODEs | Parcial (falta 8.5, Fisheries y las versiones con soluciones) |
 | `Tema 9 - BVPs/` | Boundary Value Problems for ODEs | Completo |
 | `Tema 10 - Spectral Analysis/` | Spectral Analysis | Sin material |
 
