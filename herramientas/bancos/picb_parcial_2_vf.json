@@ -1,0 +1,582 @@
+{
+ "titulo": "Test parcial 2 · Verdadero o falso",
+ "asignatura": "Proceso Integral de Construcción de Buques · UPM Navales",
+ "descripcion": "79 afirmaciones de verdadero o falso sobre los temas del segundo parcial (T4-2 a T7-2). La mayoría son verdaderas. Preguntas originales sacadas de los apuntes, no de exámenes anteriores.",
+ "etiqueta": "Parcial 2 V/F",
+ "clave": "picb-parcial-2-vf",
+ "temas": {
+  "1": "Fases comerciales (T4-2)",
+  "2": "Precio, costes y presupuesto (T4-3)",
+  "3": "Compras e inventarios (T5)",
+  "4": "Estrategia constructiva (T6-1)",
+  "5": "Planificación: Gantt, CPM y PERT (T6-2)",
+  "6": "Seguimiento: curvas S y valor ganado (T6-3)",
+  "7": "Pruebas, entrega y expediente (T7-1)",
+  "8": "Ciclo de vida: ACV, PBL y TRP (T7-2)"
+ },
+ "temas_cortos": {
+  "1": "Fases comerciales",
+  "2": "Precio y costes",
+  "3": "Compras e inventarios",
+  "4": "Estrategia constructiva",
+  "5": "Planificación",
+  "6": "Curvas S",
+  "7": "Entrega",
+  "8": "Ciclo de vida"
+ },
+ "preguntas": [
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "Las Fases Comerciales son las que se desarrollan durante la selección del contratista principal y la adjudicación del contrato de proyecto y construcción del buque.",
+   "verdadera": true,
+   "explicacion": "Así las definen los apuntes, y se corresponden con las habituales en licitaciones internacionales de infraestructuras o servicios."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "La RFI es el primer paso de un proceso estándar de adquisición y no supone compromiso de compra.",
+   "verdadera": true,
+   "explicacion": "La RFI solo recoge información general del mercado; no es vinculante."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "La información recogida con la RFI ayuda al Cliente sobre todo a definir y ajustar sus requisitos de partida.",
+   "verdadera": true,
+   "explicacion": "Le sirve para decidir los siguientes pasos y, sobre todo, para fijar sus requisitos."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "La respuesta a una RFP suele dar un precio orientativo ROM (Rough Order of Magnitude).",
+   "verdadera": true,
+   "explicacion": "En la RFP aún no hay especificación detallada, así que el precio es orientativo."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "Tras una RFP se puede pedir a algunos ofertantes su mejor oferta técnica y económica, la llamada BAFO.",
+   "verdadera": true,
+   "explicacion": "BAFO = Best and Final Offer."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "En la adquisición de material militar, las RFP responden a unos requisitos operativos (Operational Requirements, OR).",
+   "verdadera": true,
+   "explicacion": "Así aparece en los apuntes de T4-2."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "La RFQ se usa cuando los requisitos todavía no están definidos y el Cliente pide al Astillero que proponga soluciones.",
+   "verdadera": false,
+   "explicacion": "Eso describe la RFP. La RFQ se usa cuando el producto ya está definido y el precio es el criterio principal."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "En una RFT se oferta un precio firme y su estructura rígida facilita comparar ofertas con transparencia y objetividad.",
+   "verdadera": true,
+   "explicacion": "La RFT va dirigida a los mejores ofertantes preseleccionados y exige precio firme."
+  },
+  {
+   "tema": 1,
+   "tipo": "vf",
+   "pregunta": "La respuesta a una RFT equivale al nivel de definición de una Fase de Viabilidad.",
+   "verdadera": false,
+   "explicacion": "La de RFP/RFQ equivale a la Fase de Viabilidad; la de RFT, a la Fase de Definición."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Según los apuntes, el precio de un buque es lo que alguien está dispuesto a pagar por él.",
+   "verdadera": true,
+   "explicacion": "Es la definición con la que arranca T4-3; depende de la escasez y, sobre todo, de la utilidad para el comprador."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Si sube el flete, a los armadores les interesa ampliar flota y eso empuja al alza el precio de las nuevas construcciones.",
+   "verdadera": true,
+   "explicacion": "El flete es uno de los factores del lado de los armadores (demanda)."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Un precio alto en el mercado de segunda mano hace más atractiva la nueva construcción aunque la entrega no sea inmediata.",
+   "verdadera": true,
+   "explicacion": "Es otro factor del lado de los armadores."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Los costes de producción del astillero marcan un límite inferior del precio que se respeta siempre.",
+   "verdadera": false,
+   "explicacion": "Actúan de límite inferior, pero hay casos en que no se respeta: interés por entrar en un sector, necesidad de carga de trabajo, etc."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Con poca carga de trabajo en los astilleros el precio de las nuevas construcciones tiende a bajar.",
+   "verdadera": true,
+   "explicacion": "La inactividad empuja el precio a la baja y la saturación al alza."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Según el desglose de Stopford, materiales y equipos suponen entre el 50 y el 70 % del coste de construcción.",
+   "verdadera": true,
+   "explicacion": "El resto son costes laborales y costes propios del astillero."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "La productividad se mide en horas-hombre por unidad de trabajo, por ejemplo horas por tonelada de acero.",
+   "verdadera": true,
+   "explicacion": "A más productividad, menos horas y menos coste."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "El presupuesto abarca el periodo que va desde el diseño hasta el fin de la garantía.",
+   "verdadera": true,
+   "explicacion": "La actividad presupuestada incluye diseño, compras, construcción, pruebas y entrega."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "La mano de obra del presupuesto se estima en horas, a partir de buques similares o por cálculo directo con unidades paramétricas.",
+   "verdadera": true,
+   "explicacion": "Horas = n.º de unidades físicas × horas por unidad."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "Las incertidumbres y riesgos de una oferta se cubren incluyéndolos en la recuperación de gastos generales del astillero.",
+   "verdadera": false,
+   "explicacion": "Se recogen en el margen de contingencias; los gastos generales son la estructura no directa del astillero."
+  },
+  {
+   "tema": 2,
+   "tipo": "vf",
+   "pregunta": "El precio contractual puede ser fijo o revisable, y la revisión es frecuente en contratos de larga ejecución.",
+   "verdadera": true,
+   "explicacion": "La revisión depende de la variación de precios de materiales y mano de obra."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Las tres partes del ciclo de aprovisionamiento son compras, almacenamiento y gestión de inventarios.",
+   "verdadera": true,
+   "explicacion": "Así se estructura el Departamento de Aprovisionamientos en T5-1."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Aprovisionamientos es una de las tres claves de la ejecución del proyecto, junto con Ingeniería y Producción (IPA).",
+   "verdadera": true,
+   "explicacion": "Además de comprar, gestiona almacén, pruebas en origen, asistencias técnicas y subcontratos."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Los costes de ruptura de stock son los que provoca la falta de materias primas u otros productos necesarios para producir.",
+   "verdadera": true,
+   "explicacion": "Es uno de los costes de gestión de las existencias."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Los intereses pagados por financiar el capital invertido en existencias son un coste de mantenimiento de tipo financiero.",
+   "verdadera": true,
+   "explicacion": "Los costes de mantenimiento se dividen en operativos, de espacio físico, económicos, financieros y administrativos."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "La obsolescencia y la depreciación de las existencias se clasifican como costes de pedido.",
+   "verdadera": false,
+   "explicacion": "Son costes de mantenimiento de inventario de tipo económico. Los de pedido son los administrativos de gestionar los pedidos."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "El stock de seguridad es la menor cantidad que se puede mantener; por debajo de ella el riesgo de ruptura de stock es muy alto.",
+   "verdadera": true,
+   "explicacion": "Por eso el punto de pedido se fija para no bajar de él."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "El punto de pedido se calcula teniendo en cuenta el plazo de aprovisionamiento del proveedor.",
+   "verdadera": true,
+   "explicacion": "Punto de pedido = stock de seguridad + consumo durante el plazo de aprovisionamiento."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Conviene mantener un inventario grande cuando los costes de almacenamiento son altos y los de pedido son bajos.",
+   "verdadera": false,
+   "explicacion": "Es al revés: interesa inventario grande con almacenamiento barato y pedidos caros."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "Unos proveedores de confianza y una demanda estable permiten mantener bajos niveles de inventario.",
+   "verdadera": true,
+   "explicacion": "Disminuye el riesgo de ruptura de stock."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "En el modelo ABC, los artículos A son cerca del 20 % de los artículos pero suman del 60 al 80 % del valor.",
+   "verdadera": true,
+   "explicacion": "Requieren el control más estricto; los C son ~50 % de artículos y menos del 5-10 % del valor."
+  },
+  {
+   "tema": 3,
+   "tipo": "vf",
+   "pregunta": "El modelo de Wilson supone una demanda conocida y constante y precios de adquisición sin descuentos.",
+   "verdadera": true,
+   "explicacion": "Son algunas de sus hipótesis para obtener el pedido óptimo."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "La Estrategia Constructiva es el plan preestablecido con el que el astillero desarrolla la construcción del buque.",
+   "verdadera": true,
+   "explicacion": "Es la base para planificar y dirigir todas las actividades que afectan a la producción."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "Los documentos de la Estrategia Constructiva se elaboran en paralelo a las fases del proyecto, desde el diseño conceptual.",
+   "verdadera": true,
+   "explicacion": "Se van desarrollando según avanza el proyecto."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "La Estrategia Constructiva la desarrolla Ingeniería de Producción, enlace entre el diseño y la producción.",
+   "verdadera": true,
+   "explicacion": "Participan también Oficina Técnica, Planificación, Producción y Aprovisionamientos."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "El plan de despiece busca el menor tamaño de bloque posible para facilitar las maniobras en el astillero.",
+   "verdadera": false,
+   "explicacion": "Se analiza el despiece para el mayor tamaño de bloque que permitan los medios del astillero."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "La cuaderna maestra aporta información constructiva como espesores, tipos de refuerzos y calidad del material.",
+   "verdadera": true,
+   "explicacion": "Es uno de los documentos que necesita la Estrategia Constructiva."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "Incrementar la estandarización es uno de los objetivos de la Estrategia Constructiva.",
+   "verdadera": true,
+   "explicacion": "Los cuatro objetivos son minimizar el contenido de trabajo, simplificar los productos intermedios, estandarizar y especializar."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "La división modular busca llevar el máximo contenido de trabajo a las etapas iniciales y a los talleres.",
+   "verdadera": true,
+   "explicacion": "Es el armamento adelantado."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "El plan de montaje es el documento clave para desarrollar los planes de Ingeniería, Aprovisionamientos y Producción.",
+   "verdadera": true,
+   "explicacion": "Incluye bloques de acero y también los módulos de armamento y equipos principales."
+  },
+  {
+   "tema": 4,
+   "tipo": "vf",
+   "pregunta": "La paletización consiste en agrupar los equipos recibidos en palés para su almacenamiento en el astillero.",
+   "verdadera": false,
+   "explicacion": "Paletizar es preparar paquetes de trabajo que integran documentación técnica, calidad, planificación, materiales y proceso constructivo."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "En el diagrama de Gantt se planifica y se programa al mismo tiempo.",
+   "verdadera": true,
+   "explicacion": "PERT y CPM, en cambio, separan la planificación de la programación."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El principal inconveniente del diagrama de Gantt es que no muestra las interdependencias entre actividades.",
+   "verdadera": true,
+   "explicacion": "Su principal utilidad es el control visual del grado de ejecución."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El CPM fue desarrollado por Du Pont en 1957 para la planificación de plantas químicas.",
+   "verdadera": true,
+   "explicacion": "Usó el primer ordenador comercial, el UNIVAC I."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El PERT lo desarrolló la US Navy en 1958 para el programa del submarino Polaris.",
+   "verdadera": true,
+   "explicacion": "Coordinó 250 contratistas y más de 9.000 subcontratistas; se hizo en 3 años en vez de 5."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El CPM es un método probabilístico en el que la duración de cada actividad es una variable aleatoria.",
+   "verdadera": false,
+   "explicacion": "El CPM es determinista. El probabilístico es el PERT."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "En PERT la duración esperada de una actividad es te = (to + 4tm + tp)/6.",
+   "verdadera": true,
+   "explicacion": "Siguiendo la distribución beta con las estimaciones optimista, más probable y pesimista."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El camino crítico es el de mayor duración de la red y sus actividades no tienen holgura.",
+   "verdadera": true,
+   "explicacion": "Si se retrasa cualquiera de ellas, se retrasa todo el proyecto."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "Las actividades críticas suelen ser entre el 10 y el 20 % del total de actividades.",
+   "verdadera": true,
+   "explicacion": "Siempre hay al menos un camino crítico, y a menudo varios."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "Un índice de criticidad superior al 25 % indica una red muy flexible que permite adelantar la fecha de fin.",
+   "verdadera": false,
+   "explicacion": "Por encima del 25 % la red es muy rígida y conviene replanificar; la red flexible es la de menos del 5 %."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "El PERT es más adecuado para proyectos de I+D sin antecedentes y el CPM para proyectos de construcción.",
+   "verdadera": true,
+   "explicacion": "En construcción es más fácil estimar duraciones y costes."
+  },
+  {
+   "tema": 5,
+   "tipo": "vf",
+   "pregunta": "Las pruebas de mar son las de mayor coste para el buque y deben hacerse en el menor tiempo posible.",
+   "verdadera": true,
+   "explicacion": "Así se recoge en la planificación de proyectos de construcción naval (T6-2)."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "Las curvas S representan el avance acumulado del proyecto o de una actividad frente al tiempo.",
+   "verdadera": true,
+   "explicacion": "En el eje Y van las unidades acumuladas (horas, planos, toneladas...) y en el X el tiempo."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "Las curvas S tienen poca pendiente al principio y al final porque el ritmo de avance es menor al arrancar y al terminar.",
+   "verdadera": true,
+   "explicacion": "En las fases intermedias la pendiente es máxima."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "En las curvas S la desviación en plazo es el segmento horizontal entre el avance real y el planificado.",
+   "verdadera": true,
+   "explicacion": "Es la diferencia entre el presupuesto «realizado» y la curva de «presupuesto»."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "La desviación en coste es el segmento horizontal entre el avance real y la inversión real.",
+   "verdadera": false,
+   "explicacion": "Es el segmento vertical. El horizontal corresponde a la desviación en plazo."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "Las curvas S dan información cuantitativa y también cualitativa, si los recursos aplicados son los previstos en la Estrategia Constructiva.",
+   "verdadera": true,
+   "explicacion": "Ej.: no solo cuántos planos se han circulado, sino si son los que se necesitan."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "La línea base de una curva S puede replanificarse durante la obra, como en el ejemplo del Suezmax de los apuntes.",
+   "verdadera": true,
+   "explicacion": "En ese ejemplo hay líneas base de jul-17, sep-17, feb-18 y may-18."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "El sistema de gestión del Valor Ganado (EVMS) integra plazo y coste en una línea base monetaria.",
+   "verdadera": true,
+   "explicacion": "El presupuesto se distribuye en las fechas que marca la planificación."
+  },
+  {
+   "tema": 6,
+   "tipo": "vf",
+   "pregunta": "El seguimiento del Valor Ganado se empieza en la botadura, cuando ya hay suficiente avance medible.",
+   "verdadera": false,
+   "explicacion": "Se debe hacer desde la entrada en vigor del contrato, una vez definidos la WBS y la línea base."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "La entrega es el traspaso de la propiedad del buque del astillero al armador tras las pruebas a satisfacción de ambas partes.",
+   "verdadera": true,
+   "explicacion": "Además el astillero debe entregar la documentación necesaria."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "El plazo para realizar la entrega desde que el buque cumple los requisitos se suele cifrar entre 5 y 15 días.",
+   "verdadera": true,
+   "explicacion": "Lo determina el contrato de construcción."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "La decisión de iniciar las pruebas oficiales de mar es soberana del constructor.",
+   "verdadera": true,
+   "explicacion": "Su inicio desencadena el procedimiento de entrega o rechazo."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "La entrega de los certificados limpios de la sociedad de clasificación equivale a dar el buque por terminado.",
+   "verdadera": false,
+   "explicacion": "Ni esos certificados ni el protocolo de pruebas equivalen a buque terminado: el armador debe notificar por escrito su aceptación o rechazo."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "En el protocolo de entrega, la cancelación del seguro de construcción va después del cambio de bandera.",
+   "verdadera": true,
+   "explicacion": "Secuencia: documentación, cambio de bandera, cancelación del seguro y abono de pagos pendientes."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "Con las pruebas neumáticas de tanques se comprueba la estanqueidad y con las hidráulicas la validez estructural.",
+   "verdadera": true,
+   "explicacion": "Las neumáticas se hacen en grada/dique o muelle; las hidráulicas en muelle si es posible."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "El permiso de botadura se pide al Comandante de Marina con al menos 15 días de antelación.",
+   "verdadera": true,
+   "explicacion": "Requiere el informe de la Inspección de Buques."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "El Rol Provisional tiene una vigencia de un año.",
+   "verdadera": false,
+   "explicacion": "Tiene 3 meses de vigencia; a los dos meses el armador debe pedir la matrícula definitiva."
+  },
+  {
+   "tema": 7,
+   "tipo": "vf",
+   "pregunta": "Al firmarse el Protocolo de Entrega y Aceptación empieza el periodo de garantía, normalmente de 12 meses.",
+   "verdadera": true,
+   "explicacion": "Se cede la titularidad al armador y se inscribe el buque en el registro definitivo."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Los buques pierden prestaciones con los años por degradación natural y por obsolescencias tecnológicas y funcionales.",
+   "verdadera": true,
+   "explicacion": "Es el problema que aborda el Apoyo al Ciclo de Vida."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "El ciclo de vida de muchos componentes COTS es mucho más corto que la vida del buque en que se integran.",
+   "verdadera": true,
+   "explicacion": "Por eso hace falta una buena gestión de obsolescencias."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Maximizar la disponibilidad operativa es uno de los fines del Apoyo al Ciclo de Vida (ACV).",
+   "verdadera": true,
+   "explicacion": "También mantener y extender capacidades y optimizar la relación coste/eficacia."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "La Ingeniería de Apoyo al Ciclo de Vida aplica la ingeniería de sistemas desde el diseño conceptual hasta la retirada del servicio.",
+   "verdadera": true,
+   "explicacion": "Busca el equilibrio entre factores operativos, económicos y logísticos."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Seguir un mantenimiento estructurado como el RCM es un objetivo de la Ingeniería de ACV.",
+   "verdadera": true,
+   "explicacion": "RCM = Mantenimiento Centrado en Fiabilidad."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "En la logística basada en las prestaciones (PBL) el usuario paga por los recursos empleados en el mantenimiento.",
+   "verdadera": false,
+   "explicacion": "Es al revés: en PBL se paga por resultados, no por recursos."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Para introducir el PBL se proponen contratos de transición en los que la parte a riesgo se aplica de forma gradual.",
+   "verdadera": true,
+   "explicacion": "Porque el PBL tiene barreras técnicas, contractuales, de financiación y culturales."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Sustituir displays analógicos por displays digitales integrados es un ejemplo de mejora de tecnología.",
+   "verdadera": true,
+   "explicacion": "Las mejoras de tecnología incorporan la nueva generación de un producto y mejoran la efectividad."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Añadir un encriptador de datos a un sistema de comunicaciones es un ejemplo de actualización de tecnología.",
+   "verdadera": false,
+   "explicacion": "Es una inserción de tecnología: aporta una capacidad nueva. La actualización solo evita la obsolescencia sin aumentar prestaciones."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "Modificar las formas del buque para reducir la resistencia al avance es un ejemplo de mejora del diseño.",
+   "verdadera": true,
+   "explicacion": "Busca reducir el coste del ciclo de vida y mejorar la efectividad."
+  },
+  {
+   "tema": 8,
+   "tipo": "vf",
+   "pregunta": "El refresco tecnológico continuo puede evitar las costosas modernizaciones de media vida.",
+   "verdadera": true,
+   "explicacion": "Es una de las ventajas conjuntas de los procedimientos de ACV."
+  }
+ ]
+}

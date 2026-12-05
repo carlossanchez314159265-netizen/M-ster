@@ -122,7 +122,7 @@ code{font-family:var(--mono);font-size:.9em}
   </section>
 
   <main id="main"></main>
-  <p class="hint">Teclado: <code>A</code>–<code>D</code> o <code>1</code>–<code>4</code> para responder, <code>Intro</code> o <code>→</code> para seguir.</p>
+  <p class="hint">Teclado: <code>A</code>–<code>D</code> o <code>1</code>–<code>4</code> (o <code>V</code>/<code>F</code>) para responder, <code>Intro</code> o <code>→</code> para seguir.</p>
 </div>
 
 <script>
@@ -193,7 +193,7 @@ function build(ids){
   let qs = DATA.filter(q => (state.set==="all"||q.s===state.set) && (!state.b||q.b===state.b));
   if (onlyIds) qs = DATA.filter(q => onlyIds.includes(q.id));
   if (state.shq) qs = shuffle(qs);
-  deck = qs.map(q => ({q, order: state.sho ? shuffle([0,1,2,3]) : [0,1,2,3]}));
+  deck = qs.map(q => { const base = q.o.map((_,i)=>i); return {q, order: (state.sho && !q.vf) ? shuffle(base) : base}; });
   idx = 0; answers = {};
   syncControls(); render();
 }
@@ -229,12 +229,12 @@ function render(){
   const opts = order.map((oi, pos) => {
     let cls = "opt";
     if (ans){ if (oi===q.a) cls+=" correct"; else if (oi===ans.pick) cls+=" wrong"; else cls+=" dim"; }
-    return `<li><button class="${cls}" data-oi="${oi}" ${ans?"disabled":""}><span class="letter">${LETTERS[pos]}</span><span>${q.o[oi]}</span></button></li>`;
+    return `<li><button class="${cls}" data-oi="${oi}" ${ans?"disabled":""}><span class="letter">${q.vf?"VF"[pos]:LETTERS[pos]}</span><span>${q.o[oi]}</span></button></li>`;
   }).join("");
   const rightPos = LETTERS[order.indexOf(q.a)];
-  const fb = ans ? `<div class="feedback ${ans.ok?"":"bad"}" role="status"><strong class="v">${ans.ok?"Correcta.":"Incorrecta. La buena es la "+rightPos+"."}</strong><p class="exp">${q.e}</p></div>` : "";
+  const fb = ans ? `<div class="feedback ${ans.ok?"":"bad"}" role="status"><strong class="v">${ans.ok?"Correcta.":(q.vf?"Incorrecta. Es "+q.o[q.a].toLowerCase()+".":"Incorrecta. La buena es la "+rightPos+".")}</strong><p class="exp">${q.e}</p></div>` : "";
   main.innerHTML = `<article class="card">
-    <div class="qmeta"><span class="tag">${SETNAMES[q.s]} · nº ${q.n}</span><span class="tag">${BNAMES[q.b]}</span>${hist[q.q]&&hist[q.q].f?`<span class="tag warn">Fallada ${hist[q.q].f}×</span>`:""}</div>
+    <div class="qmeta"><span class="tag">${SETNAMES[q.s]} · nº ${q.n}</span><span class="tag">${BNAMES[q.b]}</span>${q.vf?'<span class="tag">Verdadero o falso</span>':""}${hist[q.q]&&hist[q.q].f?`<span class="tag warn">Fallada ${hist[q.q].f}×</span>`:""}</div>
     <h2 class="qtext">${q.q}</h2>
     <ul class="opts">${opts}</ul>
     ${fb}
@@ -290,6 +290,8 @@ document.addEventListener("keydown", e => {
   if (idx >= deck.length || !deck.length) return;
   const k = e.key.toUpperCase();
   let pos = "ABCD".indexOf(k); if (pos<0) pos = "1234".indexOf(k);
+  if (deck[idx].q.vf && pos<0) pos = "VF".indexOf(k);
+  if (pos >= deck[idx].order.length) pos = -1;
   if (pos>=0 && !answers[deck[idx].q.id]) { pick(deck[idx].order[pos]); e.preventDefault(); return; }
   if ((e.key==="Enter" && !e.target.matches("button")) || e.key==="ArrowRight") { idx++; render(); e.preventDefault(); }
   if (e.key==="ArrowLeft" && idx>0) { idx--; render(); e.preventDefault(); }
