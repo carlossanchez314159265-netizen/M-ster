@@ -1,6 +1,6 @@
 # Chuleta para el examen (Sección 2)
 
-Cubre solo el **2.º parcial** (raíces, IVPs, BVPs y espectral). No incluye interpolación, integración numérica ni ajuste de datos (primer parcial).
+Cubre solo el **2.º parcial** (raíces, IVPs, BVPs y espectral). No incluye interpolación, cuadratura ni ajuste de datos (primer parcial); única excepción: Simpson en 2.8, que necesita el AE06 Ej. 2.
 
 Explicación paso a paso de los cuatro tipos de ejercicio de la Sección 2 del control, a partir del ejemplo `Controles/Control2.ipynb`:
 
@@ -8,7 +8,7 @@ Explicación paso a paso de los cuatro tipos de ejercicio de la Sección 2 del c
    - Ampliado con: `f(x)=0` a partir del enunciado y variantes de `bisect` (1.5), punto fijo (1.6), orden de convergencia (1.7), máximos con `minimize_scalar` y sistemas con `root` (1.8).
 2. **EDOs con valor inicial**: `solve_ivp`, paso a sistema de primer orden, equilibrio y escala de tiempo, eventos. Ejemplo: ejercicio 2.2 (dron).
    - **2.5 Varias condiciones iniciales**: bucle con `y0 = [pos, 0]`, diagrama de fase (posición frente a velocidad), función de amplitud `A(pos)` y ajuste con polinomios de grado 1, 2 y 3 (`np.polyfit`/`np.polyval`). Es el tipo de apartado del ejercicio 1 del AE_06 (flotador cónico); el ejemplo resuelto usa otra ecuación, $\ddot y = -y + y^2$.
-   - También: Euler mejorado y métodos implícitos (2.6); campo de direcciones, `args`, puntos del método adaptativo, fuerzas a trozos y parámetro con valor objetivo (2.7).
+   - También: Euler mejorado y métodos implícitos (2.6); campo de direcciones, `args`, puntos del método adaptativo, fuerzas a trozos y parámetro con valor objetivo (2.7); posición a partir de la velocidad con Simpson, trayectoria y comparación con el sistema ampliado (2.8).
 3. **Problemas de contorno**: `solve_bvp`, condiciones de contorno como residuos, método del disparo. Ejemplo: ejercicio 2.3 (aleta).
    - Ampliado con: EDOs de orden 3 y 4, condiciones mixtas y no lineales (3.5) y qué hacer con la solución (3.6).
 4. **Análisis espectral**: periodograma, Welch, FFT, Parseval. Ejemplo: ejercicio 2.4.
