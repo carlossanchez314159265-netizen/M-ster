@@ -1,3 +1,4 @@
 # Estudio · Proceso Integral de Construcción de Buques
 
 - [test parcial 2.html](test%20parcial%202.html): 79 afirmaciones de verdadero o falso sobre los temas del segundo parcial (T4-2 a T7-2), con más verdaderas (63) que falsas (16). Filtro por temas, corrección al momento con explicación e historial de fallos guardado en el navegador. Versión en texto: [test parcial 2.md](test%20parcial%202.md). Preguntas originales sacadas de los apuntes, no de exámenes anteriores.
+- [Respuestas parcial 2 media cara.pdf](Respuestas%20parcial%202%20media%20cara.pdf): las 14 preguntas de la Segunda Prueba respondidas en media cara cada una (dos por hoja), como pide el examen. Unas 160-215 palabras por respuesta. Se genera con `python3 estudio/generar_respuestas_media_cara.py "estudio/Respuestas parcial 2 media cara.pdf"`, que falla si alguna respuesta no cabe en su media página.
