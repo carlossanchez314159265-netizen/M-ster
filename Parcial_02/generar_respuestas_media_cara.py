@@ -1,7 +1,7 @@
 """Respuestas de la Segunda Prueba de PICB en media cara cada una (dos por hoja A4).
 
 Uso:
-    python3 estudio/generar_respuestas_media_cara.py "estudio/Respuestas parcial 2 media cara.pdf"
+    python3 Parcial_02/generar_respuestas_media_cara.py "Parcial_02/Respuestas parcial 2 media cara.pdf"
 
 Cada respuesta va en su propio marco de media página. Si alguna no cabe, el script falla
 (el PDF tendría más de 7 páginas).
