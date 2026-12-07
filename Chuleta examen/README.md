@@ -24,6 +24,8 @@ Los ejemplos resueltos se han comprobado con las soluciones analíticas (r* = 2G
 
 Al final de la chuleta (sección 6) hay un **mapa de ejercicios**: qué secciones usar en cada ejercicio de los notebooks del repositorio. Incluye también `0.1 Python básico` (`if`, `for`, `while`).
 
+- **3.7**: BVP con parámetro: tabla de condiciones de contorno (enunciado → residuo → índice) y varios valores del parámetro en un bucle (viga del AE07 Ej. 1).
+
 ## Añadido de la chuleta de un compañero (`chuleta_ALZE.ipynb`)
 
 - `chuleta_ALZE.ipynb` es la chuleta que me pasó un compañero, tal cual (sin ejecutar de nuevo).
