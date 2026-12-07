@@ -5,6 +5,7 @@
 - Segunda_Prueba_Preguntas.jpg: las 14 preguntas de la Segunda Prueba (entran 3)
 - PICB_Segunda_Prueba_Respuestas.pdf: las 14 preguntas respondidas con detalle (se genera con `generar_segunda_prueba.py`)
 - [Respuestas parcial 2 media cara.pdf](Respuestas%20parcial%202%20media%20cara.pdf): las mismas 14 respuestas en media cara cada una (dos por hoja), como pide el examen. Se genera con `python3 Parcial_02/generar_respuestas_media_cara.py "Parcial_02/Respuestas parcial 2 media cara.pdf"`, que falla si alguna respuesta no cabe.
+- [Apuntes_Segundo_Parcial_PICB_Civil.pdf](Apuntes_Segundo_Parcial_PICB_Civil.pdf): las 14 preguntas en formato de apuntes de estudio (frase para examen, esquemas, reglas mnemotécnicas y repaso final), como los de la parte militar. El .html es la fuente del PDF.
 - [test parcial 2.html](test%20parcial%202.html): 79 afirmaciones de verdadero o falso (63 verdaderas y 16 falsas), con filtro por temas, corrección al momento e historial de fallos en el navegador. Versión en texto: [test parcial 2.md](test%20parcial%202.md). Preguntas originales sacadas de los apuntes, no de exámenes anteriores.
 
 ## Parte militar

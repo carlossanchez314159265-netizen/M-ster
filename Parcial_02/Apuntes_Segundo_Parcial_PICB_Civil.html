@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PICB - Segundo parcial - Las 14 preguntas (parte civil)</title>
+<style>
+  @page { size: Letter; margin: 2.2cm 2.2cm 2.2cm 2.2cm; }
+  body { font-family: "Caladea", "DejaVu Serif", serif; font-size: 10.5pt; line-height: 1.45; color: #111; }
+  h1, h2, h3 { font-family: "Carlito", "Liberation Sans", sans-serif; }
+  .portada { text-align: center; padding-top: 3.5cm; page-break-after: always; }
+  .portada .t { font-family: "Caladea", serif; font-size: 28pt; font-weight: bold; color: #1f3a5f; margin: 0; }
+  .portada .s { font-size: 15pt; color: #555; margin: 18px 0 30px; }
+  .portada p { font-weight: bold; margin: 4px 0; }
+  h1 { font-family: "Caladea", serif; font-size: 20pt; color: #1f3a5f; margin: 30px 0 10px; break-after: avoid; }
+  h1.salto { page-break-before: always; }
+  h2 { font-size: 14.5pt; color: #2e5b8a; margin: 18px 0 6px; page-break-after: avoid; }
+  h3 { font-size: 12pt; color: #2e5b8a; margin: 12px 0 4px; page-break-after: avoid; }
+  p { margin: 5px 0 7px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 24px; }
+  li { margin: 1px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 10pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th { background: #dbe8f5; text-align: left; font-weight: bold; }
+  th, td { border: 1px solid #222; padding: 2px 6px; vertical-align: top; }
+  .mem { background: #e8f1e1; color: #2f5d1c; font-weight: bold; padding: 3px 12px; margin: 8px 12px; }
+  .exam { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 3px 12px; margin: 6px 12px; font-size: 9.5pt; }
+  .frase { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 4px 12px; margin: 8px 12px; }
+  .info { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 4px 12px; margin: 8px 12px; }
+  .aviso { background: #fdf0d2; color: #7a4a06; font-weight: bold; padding: 4px 12px; margin: 8px 12px; }
+  .formula { text-align: center; font-family: "DejaVu Serif", serif; font-size: 12pt; margin: 8px 0; }
+  .pq { font-size: 9.5pt; color: #444; }
+  .mem, .exam, .aviso, .info, .frase, .junto { break-inside: avoid; }
+  .exam { break-after: avoid; }
+  thead { display: table-header-group; }
+  .repaso { font-size: 9.8pt; line-height: 1.35; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <p class="t">PICB - SEGUNDO PARCIAL</p>
+  <p class="s">Las 14 preguntas de la Segunda Prueba - apuntes de estudio</p>
+  <p>Parte civil: temas T4-2 a T7-2</p>
+  <p>Fases comerciales · Precio, coste y presupuesto · Existencias</p>
+  <p>Estrategia constructiva · Planificación · Entrega · Ciclo de vida</p>
+  <div class="info" style="margin-top:22px">Objetivo: poder reconstruir cualquiera de las 14 preguntas en media cara a partir de esquemas, listas cortas y frases de memoria.</div>
+  <div class="aviso" style="margin-top:14px">De las 14 preguntas entran 3. El contenido sale de las presentaciones T4-2 a T7-2 (las mismas respuestas que PICB_Segunda_Prueba_Respuestas.pdf, reorganizadas para estudiar).</div>
+</div>
+
+<h2>Cómo estudiar este documento</h2>
+<ul>
+  <li>Cada pregunta empieza con una <b>frase para examen</b> (la primera línea de tu respuesta) y sigue con el esquema que tienes que desarrollar.</li>
+  <li>Las líneas verdes son la <b>regla mnemotécnica</b>: si te acuerdas de ella, puedes reconstruir la lista entera.</li>
+  <li>Hay preguntas que van en pareja y conviene estudiar juntas: 2-3-4 (precio, coste, presupuesto), 5-6 (existencias), 7-8 (estrategia constructiva), 9-10 (planificación y curvas S), 11-12 (entrega y expediente) y 13-14 (ciclo de vida y TRP).</li>
+  <li>Al final tienes un repaso ultra-rápido y la lista de las 14 preguntas para comprobar que las sabes sin mirar.</li>
+</ul>
+
+<h2>Mapa rápido del parcial</h2>
+<table>
+  <tr><th>Tema</th><th>Preguntas</th><th>Idea clave</th></tr>
+  <tr><td>T4-2 Fases comerciales</td><td>1</td><td>RFI → RFP → RFQ → RFT: menos ofertantes y más compromiso.</td></tr>
+  <tr><td>T4-3 Ofertas, presupuesto y costes</td><td>2, 3, 4</td><td>Precio = oferta y demanda. Coste = materiales + mano de obra + productividad + divisas. Presupuesto: cliente, producto, plazo y riesgos.</td></tr>
+  <tr><td>T5 Compras</td><td>5, 6</td><td>Costes de existencias. Stock máximo, mínimo y punto de pedido.</td></tr>
+  <tr><td>T6-1 Estrategia</td><td>7, 8</td><td>Plan de cómo se construye el buque. 4 objetivos: minimizar, simplificar, estandarizar, especializar.</td></tr>
+  <tr><td>T6-2 / T6-3 Plazos y seguimiento</td><td>9, 10</td><td>Gantt, CPM (coste, determinista), PERT (tiempo, probabilista). Curvas S.</td></tr>
+  <tr><td>T7-1 Entrega</td><td>11, 12</td><td>Protocolo de entrega (4 pasos). Expediente de construcción (5 fases).</td></tr>
+  <tr><td>T7-2 Ciclo de vida</td><td>13, 14</td><td>Ingeniería de ACV, PBL y TRP. 4 tipos de refresco tecnológico.</td></tr>
+</table>
+<div class="mem">Idea global: VENDER (1) → PONER PRECIO (2-4) → COMPRAR (5-6) → PLANEAR CÓMO CONSTRUIR (7-8) → PLANIFICAR Y CONTROLAR (9-10) → ENTREGAR (11-12) → MANTENER VIVO EL BUQUE (13-14)</div>
+
+<!-- ===================================================== -->
+<h1 class="salto">T4 - COMERCIAL, PRECIO, COSTE Y PRESUPUESTO</h1>
+
+<h2>1. Fases comerciales: RFI, RFP, RFQ y RFT</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Las fases comerciales se desarrollan durante la selección del contratista principal y la adjudicación del contrato. La secuencia típica es RFI → RFP → RFQ → RFT: en cada paso se reduce el número de ofertantes y aumenta el compromiso.»</div>
+<table>
+  <tr><th>Fase</th><th>Qué es</th><th>Qué recordar</th></tr>
+  <tr><td><b>RFI</b><br><span class="pq">Request for Information</span></td><td>Primer paso: recopilar información del mercado y de los suministradores.</td><td>El cliente aún no puede detallar su petición; le sirve para definir y ajustar requisitos. Base amplia de suministradores, formato fijado para comparar. <b>No vinculante</b>, sin compromiso de compra. A veces va con EOI/ROI (Expression / Registration of Interest).</td></tr>
+  <tr><td><b>RFP</b><br><span class="pq">Request for Proposal</span></td><td>Invitación formal y competitiva a enviar ofertas preliminares.</td><td>El cliente pide <b>soluciones</b> sin especificación detallada; exige capacidad técnica y financiera. Lista de suministradores preseleccionados. Precio orientativo <b>ROM</b> (Rough Order of Magnitude); después puede pedir <b>BAFO</b> (Best and Final Offer). En defensa responde a unos Operational Requirements. Se evalúan calidad y precio. <b>Vinculante pero flexible</b>.</td></tr>
+  <tr><td><b>RFQ</b><br><span class="pq">Request for Quotation</span></td><td>Solicitud de precio.</td><td>Productos y servicios <b>ya definidos</b>: el precio es el criterio principal. Especificaciones detalladas para que los precios sean comparables. <b>Vinculante</b>.</td></tr>
+  <tr><td><b>RFT</b><br><span class="pq">Request for Tender</span></td><td>Oferta de <b>precio firme</b> para requisitos claramente definidos.</td><td>Especificación técnica detallada a los mejores preseleccionados. Estructura <b>rígida</b>: facilita comparar y da transparencia y objetividad.</td></tr>
+</table>
+<table>
+  <tr><th></th><th>RFI</th><th>RFP</th><th>RFQ</th><th>RFT</th></tr>
+  <tr><td>Finalidad</td><td>Información de mercado</td><td>Oferta preliminar / solución</td><td>Precio</td><td>Precio firme</td></tr>
+  <tr><td>Requisitos</td><td>Por definir</td><td>Sin especificación detallada</td><td>Definidos</td><td>Claramente definidos</td></tr>
+  <tr><td>Compromiso</td><td>No vinculante</td><td>Vinculante (flexible)</td><td>Vinculante</td><td>Precio firme, rígido</td></tr>
+</table>
+<p><b>Nivel de definición</b>: responder a una RFP/RFQ equivale a una <b>fase de viabilidad</b> (precio ROM y planificación preliminar, con incertidumbre). Responder a una RFT equivale a una <b>fase de definición</b>: lo mínimo para fijar coste y plazo con un riesgo conocido y controlado.</p>
+<div class="mem">INFORMACIÓN → PROPUESTA (ROM) → PRECIO → PRECIO FIRME</div>
+
+<h2>2. Factores que influyen en el precio de las nuevas construcciones</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «El precio de un buque es lo que alguien está dispuesto a pagar por él. Lo fija el equilibrio entre la oferta (astilleros) y la demanda (armadores): con mucha demanda y astilleros saturados sube, y con poca demanda y poca carga de trabajo baja.»</div>
+<table>
+  <tr><th>Lado de los armadores (demanda)</th><th>Lado de los astilleros (oferta)</th></tr>
+  <tr><td><b>Flete</b>: si sube, el armador gana más y quiere ampliar flota.</td><td><b>Costes de producción</b>: límite inferior del precio (a veces no se respeta para entrar en un sector o tener carga).</td></tr>
+  <tr><td><b>Precio de segunda mano</b>: si es alto, la nueva construcción resulta más atractiva.</td><td><b>Capacidad del astillero</b>: instalaciones, gradas y diques limitan la producción.</td></tr>
+  <tr><td><b>Crédito</b>: la facilidad de crédito y la liquidez facilitan la compra.</td><td><b>Divisas</b>: moneda local frente a la de contratación.</td></tr>
+  <tr><td><b>Previsión</b>: si el mercado es optimista, el precio es más alto.</td><td><b>Carga de trabajo</b>: inactividad → precio a la baja; saturación → al alza.</td></tr>
+</table>
+<p><b>Condiciones del contrato</b>: precio y divisa fijados en el contrato (con seguro de cambio), pagos por hitos, precio fijo o revisable (por materiales y mano de obra, directo en equipos caros o por fórmula ponderada) y primas o bonificaciones estatales.</p>
+<div class="mem">ARMADOR: Flete · Segunda mano · Crédito · Previsión | ASTILLERO: Costes · Capacidad · Divisas · Carga</div>
+
+<h2>3. Factores determinantes del coste</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Según Stopford (Maritime Economics), los materiales y equipos son el 50-70 % del coste de construcción; el resto son costes laborales y costes propios del astillero (financieros, seguros y otros directos).»</div>
+<table>
+  <tr><th>Factor</th><th>Qué recordar</th></tr>
+  <tr><td>Coste de los materiales</td><td>Según la complejidad del buque, hasta el <b>70 %</b> del coste total.</td></tr>
+  <tr><td>Costes laborales y competencia</td><td>La mano de obra puede llegar al <b>50 %</b>; el coste por hora de cada país marca la competitividad.</td></tr>
+  <tr><td>Productividad</td><td>Buena gestión y control del proceso. Se mide en <b>horas-hombre por unidad de trabajo</b> (h/t de acero). Más productividad → menos horas → menos coste.</td></tr>
+  <tr><td>Cambios de divisas</td><td>Los costes son proporcionales al tipo de cambio (equipos comprados en otra moneda).</td></tr>
+</table>
+<div class="mem">MATERIALES (≤ 70 %) · MANO DE OBRA (≤ 50 %) · PRODUCTIVIDAD (h/t) · DIVISAS</div>
+<p class="pq">No confundir con la pregunta 2: el <b>precio</b> depende del mercado; el <b>coste</b> depende de lo que le cuesta al astillero construir.</p>
+
+<h2>4. Factores que condicionan el presupuesto</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Presupuestar es calcular y negociar por anticipado los ingresos y gastos de una actividad (diseño, compras, construcción, pruebas y entrega) durante un periodo (del diseño al fin de la garantía).»</div>
+<p>Consta de <b>mano de obra</b> (en horas), <b>materiales</b> y <b>otros costes</b> (garantía, seguro de construcción, pruebas, gastos comerciales, resultado financiero, avales bancarios).</p>
+<table>
+  <tr><th>Del cliente y del mercado</th><th>Del producto y de la industria</th></tr>
+  <tr><td>Requisitos del cliente</td><td>Precios de equipos y materiales</td></tr>
+  <tr><td>Precios de mercado</td><td>Coste de producción</td></tr>
+  <tr><td>Tipo de oferta</td><td>Industria auxiliar / suministros llave en mano</td></tr>
+  <tr><td>Competencia específica de esa oferta</td><td>Necesidad de socios tecnológicos</td></tr>
+  <tr><td>Plazo disponible</td><td>Dependencia de sistemistas</td></tr>
+  <tr><td>Conocimiento del producto y diseño disponible</td><td>Influencias políticas</td></tr>
+</table>
+<ul>
+  <li><b>Planificación</b>: plazo requerido (duración, carga de trabajo, interferencias con otros proyectos), variación de precios durante el periodo y fecha de llegada de los equipos clave.</li>
+  <li><b>Incertidumbres y riesgos</b>: se valoran y se dota un <b>margen de contingencias</b> (estimación imprecisa, riesgo cliente, riesgo país, oferta poco analizada, producto nuevo, riesgo técnico).</li>
+</ul>
+<div class="formula">Precio = coste del presupuesto + gastos generales del astillero + contingencias</div>
+<div class="mem">CLIENTE/MERCADO + PRODUCTO/INDUSTRIA + PLANIFICACIÓN + RIESGOS. Primero precio ROM, después precio firme.</div>
+
+<!-- ===================================================== -->
+<h1>T5 - COMPRAS Y EXISTENCIAS</h1>
+
+<h2>5. Costes de gestión de las existencias</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Mantener existencias es necesario (evitar roturas de stock, aprovechar descuentos, protegerse de la inflación y de retrasos), pero genera costes que la gestión de inventarios debe minimizar sin reducir el servicio.»</div>
+<table>
+  <tr><th>Coste</th><th>Qué es</th></tr>
+  <tr><td>De adquisición</td><td>Precio de los productos comprados.</td></tr>
+  <tr><td>De pedido</td><td>Costes administrativos de gestionar y hacer los pedidos.</td></tr>
+  <tr><td>De ruptura de stock</td><td>Los que provoca que falte material para producir (paradas, retrasos).</td></tr>
+  <tr><td>De mantenimiento del inventario</td><td>Los de tener existencias almacenadas (ver tabla siguiente).</td></tr>
+</table>
+<table>
+  <tr><th>Mantenimiento del inventario</th><th>Incluye</th></tr>
+  <tr><td>Operativos</td><td>Personal de almacén, equipos de manipulación, seguros de las existencias.</td></tr>
+  <tr><td>De espacio físico</td><td>Alquiler, amortizaciones, impuestos, seguro del edificio, calefacción, ventilación, frío.</td></tr>
+  <tr><td>Económicos</td><td>Obsolescencia y depreciación.</td></tr>
+  <tr><td>Financieros</td><td>Intereses del capital inmovilizado en existencias.</td></tr>
+  <tr><td>Administrativos</td><td>Personal administrativo y sistema de gestión.</td></tr>
+</table>
+<div class="mem">ADQUISICIÓN · PEDIDO · RUPTURA · MANTENIMIENTO (Operativos, Espacio, Económicos, Financieros, Administrativos)</div>
+<p><b>Objetivo</b>: que no falte nada a producción, con la mínima inversión y el mínimo coste de almacén, y un buen sistema de información y control.</p>
+
+<h2>6. Indicadores de inventario: stock máximo, mínimo y punto de pedido</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «La gestión de inventarios fija el stock máximo, el de seguridad y el punto de pedido para decidir cuándo y cuánto pedir, acercándose al stock óptimo, el de mínimo coste de gestión.»</div>
+<table>
+  <tr><th>Indicador</th><th>Definición</th><th>Interesa cuando...</th></tr>
+  <tr><td><b>Stock máximo</b></td><td>Mayor cantidad que se puede tener en almacén en relación con los costes de almacén.</td><td>Inventario grande si: almacenar es barato, pedir es caro, hay descuentos por volumen (rappels), se espera más demanda o subida de precios.</td></tr>
+  <tr><td><b>Stock mínimo o de seguridad</b></td><td>Menor cantidad que se puede mantener; por debajo el riesgo de ruptura es muy alto.</td><td>Inventario bajo si: mantenerlo es caro, pedir es barato, la demanda es estable, los proveedores son fiables o se espera que bajen los precios.</td></tr>
+  <tr><td><b>Punto de pedido</b></td><td>Nivel de existencias al que se lanza el pedido.</td><td>Tiene en cuenta el plazo de aprovisionamiento para no bajar del stock de seguridad.</td></tr>
+</table>
+<div class="formula">Punto de pedido = stock de seguridad + consumo durante el plazo de aprovisionamiento</div>
+<p><b>Dibujo en «dientes de sierra»</b>: el stock baja desde el máximo; al llegar al punto de pedido se pide; durante el plazo de aprovisionamiento sigue bajando sin pasar del de seguridad; al recibir el pedido vuelve al máximo.</p>
+<table>
+  <tr><th>Modelo de gestión</th><th>Idea</th></tr>
+  <tr><td>Wilson</td><td>Pedido óptimo con demanda y costes conocidos y constantes.</td></tr>
+  <tr><td>ABC</td><td>A: ~20 % de artículos y 60-80 % del valor (control estricto); B: ~30 % y 10-20 %; C: ~50 % y menos del 5-10 %.</td></tr>
+  <tr><td>JIT</td><td>Existencias mínimas: no se procesa nada hasta que se necesita.</td></tr>
+</table>
+<div class="mem">MÁXIMO = límite por coste de almacén · MÍNIMO = límite por riesgo de ruptura · PUNTO DE PEDIDO = seguridad + consumo en el plazo</div>
+
+<!-- ===================================================== -->
+<h1>T6 - ESTRATEGIA, PLANIFICACIÓN Y SEGUIMIENTO</h1>
+
+<h2>7. Estrategia constructiva: qué es, en qué consiste y funciones</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «La Estrategia Constructiva es el plan preestablecido con el que el astillero desarrolla la construcción del buque. Es la base para planificar y dirigir de forma organizada todas las actividades de producción, e influye en el diseño, los materiales y equipos, la planificación y la calidad.»</div>
+<h3>En qué consiste</h3>
+<ul>
+  <li>Conjunto de actividades recogidas en documentos que definen <b>cómo se va a diseñar y construir</b> el buque.</li>
+  <li>Se hace <b>en paralelo a las fases del proyecto</b>: empieza en el diseño conceptual y evoluciona (EC básica → preliminar → definitiva). Se parte de un borrador basado en buques anteriores.</li>
+  <li>Define cuanto antes la división del buque en <b>productos intermedios</b> y la clasificación de los trabajos en <b>zonas y etapas</b>.</li>
+  <li>La desarrolla <b>Ingeniería de Producción</b> (enlace entre diseño y producción) con Oficina Técnica, Planificación, Producción y Aprovisionamientos (y Calidad, RR. HH., Económico-Financiero, Servicios Industriales).</li>
+  <li>Necesita: documentación contractual (contrato, especificación, disposición general, hitos, reglamentos), cuaderna maestra, disposición de cámara de máquinas y rutas principales.</li>
+</ul>
+<h3>Funciones principales (qué desarrolla)</h3>
+<table>
+  <tr><th>Función</th><th>Contenido</th></tr>
+  <tr><td>Despiece y montaje</td><td>Plan de despiece en bloques (lo más grandes que permitan los medios) y plan de montaje de bloques y módulos.</td></tr>
+  <tr><td>Armamento</td><td>División modular y estrategia de armamento: qué se monta en cada etapa (taller, prefabricación, bloque, grada, a flote) para adelantar trabajo.</td></tr>
+  <tr><td>Fabricación</td><td>Procedimientos de fabricación y soldadura, tolerancias y control dimensional, maniobras (grúas, pórticos), pesos y dimensiones de bloques.</td></tr>
+  <tr><td>Zonas</td><td>Zonas, subzonas y áreas; material por tipo y zona; familias de tubos, válvulas y módulos; prueba de tanques.</td></tr>
+  <tr><td>Otras estrategias</td><td>Pintura, andamiaje y acomodación.</td></tr>
+  <tr><td>Paletización</td><td>Paquetes de trabajo con documentación técnica, calidad, planificación y materiales.</td></tr>
+  <tr><td>Productos intermedios</td><td>Su asignación a unidades productivas; planificación, indicadores, calidad y órdenes de trabajo.</td></tr>
+</table>
+<div class="mem">BLOQUES · ARMAMENTO · FABRICACIÓN · ZONAS · PINTURA/ANDAMIOS · PALETS · PRODUCTOS INTERMEDIOS</div>
+
+<h2>8. Objetivos de la estrategia constructiva</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «La Estrategia Constructiva condiciona el trabajo de todos los departamentos (influye en el diseño y marca la construcción y las compras) y persigue cuatro objetivos.»</div>
+<table>
+  <tr><th>Objetivo</th><th>Cómo</th></tr>
+  <tr><td>1. Minimizar el contenido de trabajo</td><td>Reducir el número de elementos que hay que fabricar e instalar.</td></tr>
+  <tr><td>2. Simplificar los productos intermedios</td><td>Reducir su contenido de trabajo y sus procesos.</td></tr>
+  <tr><td>3. Incrementar la estandarización</td><td>Identificar productos intermedios, procesos y procedimientos de trabajo.</td></tr>
+  <tr><td>4. Especializar</td><td>Estaciones de trabajo especializadas en ciertos productos intermedios.</td></tr>
+</table>
+<p>Con ello se lleva el máximo trabajo a <b>etapas tempranas y a taller</b> (armamento adelantado), se simplifica fabricación y montaje, se reducen andamiaje y sobrantes de acero y, en definitiva, <b>se reducen el plazo y el coste</b>.</p>
+<div class="mem">M-S-E-E: MINIMIZAR · SIMPLIFICAR · ESTANDARIZAR · ESPECIALIZAR</div>
+
+<h2>9. Técnicas de planificación: Gantt, CPM y PERT</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Planificar es proyectar en el tiempo las actividades y recursos necesarios para un objetivo: lista de tareas, red de tareas y asignación de recursos y tiempos. El Gantt planifica y programa a la vez; PERT y CPM separan planificación y programación.»</div>
+<table>
+  <tr><th></th><th>Gantt</th><th>CPM</th><th>PERT</th></tr>
+  <tr><td>Qué es</td><td>Diagrama de barras: filas = actividades, columnas = tiempo.</td><td>Critical Path Method.</td><td>Program Evaluation and Review Technique.</td></tr>
+  <tr><td>Origen</td><td>-</td><td>Du Pont, 1957, plantas químicas (UNIVAC I).</td><td>US Navy, 1958, submarino Polaris (3 años en vez de 5).</td></tr>
+  <tr><td>Duraciones</td><td>Estimadas.</td><td><b>Deterministas</b>: conocidas; se cambian con recursos (tiempo normal y acelerado).</td><td><b>Probabilistas</b>: distribución beta con 3 estimaciones.</td></tr>
+  <tr><td>Red</td><td>No hay red.</td><td>Orientada a <b>actividades</b>.</td><td>Orientada a <b>sucesos</b>.</td></tr>
+  <tr><td>Parámetro clave</td><td>Control visual.</td><td><b>Coste</b>: óptimo duración-coste.</td><td><b>Tiempo</b>.</td></tr>
+  <tr><td>Uso</td><td>Control visual del avance; ajustar recursos.</td><td>Construcción (duraciones y costes fáciles de estimar).</td><td>I+D sin antecedentes.</td></tr>
+</table>
+<p><b>Inconvenientes del Gantt</b>: no muestra las dependencias entre actividades; si los tiempos están mal estimados no refleja la realidad; ante un retraso cuesta saber dónde actuar.</p>
+<div class="formula">t<sub>e</sub> = (t<sub>o</sub> + 4·t<sub>m</sub> + t<sub>p</sub>) / 6 &nbsp;&nbsp;&nbsp; σ² = ((t<sub>p</sub> − t<sub>o</sub>) / 6)²</div>
+<p class="pq">t<sub>o</sub> optimista, t<sub>m</sub> más probable, t<sub>p</sub> pesimista. La duración del proyecto es la suma de las t<sub>e</sub> del camino crítico y su varianza, la suma de las varianzas.</p>
+<ul>
+  <li><b>Pasos comunes</b> (CPM y PERT): definir actividades → precedencias → dibujar la red → duraciones y costes → <b>camino crítico</b> → programar y controlar.</li>
+  <li><b>Camino crítico</b>: el más largo, sin holguras; suele incluir el 10-20 % de las actividades. Con tiempos tempranos (ES, EF) y tardíos (LS, LF) se calculan las holguras.</li>
+  <li><b>Índice de criticidad</b> (actividades críticas / totales): normal entre el 5 y el 25 %; por encima la red es muy rígida y conviene replanificar.</li>
+</ul>
+<div class="mem">GANTT = barras, visual · CPM = Coste, determinista, actividades · PERT = tiempo, Probabilista, sucesos</div>
+
+<h2>10. Curvas de producción acumulada (curvas S)</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Las curvas S representan el avance acumulado del proyecto o de una actividad: en el eje Y los recursos o unidades acumulados (% horas, planos, metros de soldadura, toneladas de acero) y en el eje X el tiempo.»</div>
+<ul>
+  <li><b>Forma de S</b>: poca pendiente al principio y al final y mucha en medio, porque al arrancar y al terminar se avanza más despacio.</li>
+  <li>Se compara el <b>avance real</b> con el <b>planificado</b> (línea base) para detectar desviaciones y corregir.</li>
+</ul>
+<table>
+  <tr><th>Desviación</th><th>Cómo se lee</th></tr>
+  <tr><td>En <b>plazo</b></td><td>Segmento <b>horizontal</b> entre el avance real (presupuesto realizado) y el planificado.</td></tr>
+  <tr><td>En <b>coste</b></td><td>Segmento <b>vertical</b> entre el avance real (presupuesto realizado) y la inversión real (coste incurrido).</td></tr>
+</table>
+<ul>
+  <li>Dan información <b>cuantitativa</b> (cuántos recursos se han aplicado, p. ej. planos circulados) y <b>cualitativa</b> (si son los previstos en la Estrategia Constructiva, p. ej. si esos planos son los que se necesitan).</li>
+  <li>Se hacen curvas de acero, armamento, acomodación y electricidad; la línea base se puede replanificar (ejemplo del Suezmax de los apuntes).</li>
+  <li>Son la base del <b>Valor Ganado (EVMS)</b>, que integra plazo y coste en una línea base monetaria.</li>
+</ul>
+<div class="mem">HORIZONTAL = PLAZO · VERTICAL = COSTE · base del VALOR GANADO</div>
+
+<!-- ===================================================== -->
+<h1>T7 - ENTREGA Y CICLO DE VIDA</h1>
+
+<h2>11. Secuencia del protocolo de entrega</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «La entrega es el traspaso de la propiedad del buque del astillero al armador, tras las pruebas, inspecciones y comprobaciones a satisfacción de ambas partes y la entrega de la documentación. Normalmente se hace entre 5 y 15 días después de cumplir los requisitos.»</div>
+<p><b>Antecedentes</b>: el inicio de las <b>pruebas oficiales de mar</b> (decisión del constructor) desencadena la entrega o el rechazo. Después el astillero entrega el libro-protocolo de resultados y se reúnen los certificados de la sociedad de clasificación. Nada de eso es «buque terminado»: el armador debe notificar <b>por escrito</b> su aceptación o rechazo en el plazo del contrato.</p>
+<table>
+  <tr><th>Paso</th><th>Secuencia del protocolo</th></tr>
+  <tr><td>1</td><td>Traspaso y aceptación de toda la <b>documentación</b> legalizada.</td></tr>
+  <tr><td>2</td><td><b>Cambio de bandera</b> astillero/armador (o de país de abanderamiento).</td></tr>
+  <tr><td>3</td><td><b>Cancelación del seguro</b> de construcción del astillero.</td></tr>
+  <tr><td>4</td><td>Envío de la documentación avalada del <b>abono de los pagos pendientes</b>.</td></tr>
+</table>
+<p><b>Documentos principales</b>: protocolo de aceptación y entrega; certificados de la sociedad de clasificación y otros organismos; certificado de construcción; certificación registral de que el buque está libre de cargas; protocolo oficial de pruebas; inventario de repuestos; planos y documentos de la especificación; <b>bill of sale</b> y factura comercial; baja del registro de buques en construcción; documentos para el registro de bandera.</p>
+<p>Firmado el protocolo: se cede la titularidad, se inscribe en el registro definitivo y empieza la <b>garantía</b> (normalmente 12 meses).</p>
+<div class="mem">D-B-S-P: DOCUMENTACIÓN → BANDERA → SEGURO → PAGOS</div>
+
+<h2>12. Fases del expediente de construcción</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «El Expediente de Construcción es la tramitación administrativa que lleva el buque desde la solicitud de construcción hasta su matrícula definitiva en la Marina Mercante (DGMM). Tiene cinco fases.»</div>
+<table>
+  <tr><th>Fase</th><th>Qué ocurre</th><th>Plazo / dato clave</th></tr>
+  <tr><td>1. Tramitación</td><td>A solicitud del astillero. Admitido el anteproyecto, se clasifica según SOLAS (SEVIMAR) y se inscribe en el registro de buques en construcción.</td><td>-</td></tr>
+  <tr><td>2. Botadura</td><td>Permiso al Comandante de Marina con informe de la Inspección de Buques. A flote recibe su distintivo y la lista de inscripción.</td><td>≥ 15 días de antelación</td></tr>
+  <tr><td>3. Pruebas oficiales</td><td>Se piden por la Comandancia de Marina, tras aprobarse los cálculos de estabilidad para las condiciones de prueba.</td><td>≥ 10 días de antelación</td></tr>
+  <tr><td>4. Rol provisional</td><td>El armador lo pide con el acta notarial de inicio de matriculación, actas de pruebas y estabilidad y certificados (arqueo, francobordo, navegabilidad, medios de carga, SEVIMAR, sanidad, material náutico, radio).</td><td>Vigencia de 3 meses</td></tr>
+  <tr><td>5. Matrícula y rol definitivo</td><td>Con la escritura pública de entrega, el certificado de valoración y el asiento definitivo. Inscripción en el Registro Mercantil; se entregan el Rol Definitivo y la Patente de Navegación.</td><td>A los 2 meses del rol provisional</td></tr>
+</table>
+<div class="mem">T-B-P-R-M: TRAMITACIÓN → BOTADURA (15 d) → PRUEBAS (10 d) → ROL PROVISIONAL (3 meses) → MATRÍCULA (a los 2 meses)</div>
+<p class="pq">No confundir con la pregunta 11: el <b>protocolo de entrega</b> es el traspaso entre astillero y armador; el <b>expediente</b> es la tramitación con la Administración.</p>
+
+<h2>13. Procedimientos para reducir la pérdida de capacidades durante el ciclo de vida</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Los buques son sistemas caros y complejos con una vida muy larga (unos 30 años los militares) en la que pierden prestaciones por degradación y por obsolescencia tecnológica y funcional. El Apoyo al Ciclo de Vida (ACV) busca maximizar la disponibilidad, mantener y extender capacidades y optimizar el coste/eficacia.»</div>
+<p><b>Causas de la pérdida de capacidades</b>: componentes (sobre todo COTS) con vida mucho más corta que el buque, suministradores que abandonan líneas o desaparecen, requisitos que cambian, pérdida de personal con experiencia y modificaciones mal registradas.</p>
+<table>
+  <tr><th>Procedimiento</th><th>En qué consiste</th></tr>
+  <tr><td><b>1. Ingeniería de apoyo al ciclo de vida</b></td><td>Ingeniería de sistemas desde el diseño conceptual hasta la baja, equilibrando factores operativos, económicos y logísticos. En el diseño: fiabilidad, mantenibilidad, factores humanos, apoyo logístico, fabricabilidad, calidad, desechabilidad y coste del ciclo de vida. Objetivos: realimentar con datos reales, mantenimiento estructurado (<b>RCM</b>), gestionar obsolescencias, control de configuración y control del coste entre diseñador, constructor, operador y suministradores.</td></tr>
+  <tr><td><b>2. Logística basada en prestaciones (PBL)</b></td><td>Cambio de paradigma: el usuario <b>paga por resultados, no por recursos</b>. El contratista asume mantener los sistemas operativos al nivel exigido y cobra según la operatividad real. Barreras técnicas, contractuales, de financiación, culturales y organizativas; necesita confianza → contratos de transición con riesgo gradual.</td></tr>
+  <tr><td><b>3. Programas de refresco de tecnología (TRP)</b></td><td>Reemplazo continuo de elementos, sobre todo COTS, para mantener las prestaciones al día (ver pregunta 14).</td></tr>
+</table>
+<p><b>Ventajas conjuntas</b>: el ACV continuo estabiliza la carga del astillero, el refresco tecnológico puede evitar costosas modernizaciones de media vida, el PBL da financiación constante y los costes de actualización se reparten entre las unidades de la flota. Requiere legislación que lo permita (la Ley de Contratos del Sector Público ya admite contratos largos ligados a prestaciones).</p>
+<div class="formula">CCV = CI + N·(CO + CM + CP)</div>
+<p class="pq">CI: coste de inversión; CO: coste de operación; CM: coste de mantenimiento; CP: coste de parada (pérdidas por mal funcionamiento, CP = NP × TMP × CPP: frecuencia de paradas × tiempo medio de parada × coste perdido por hora); N: factor de valor actual.</p>
+<div class="mem">INGENIERÍA DE ACV (diseñar para mantener) · PBL (pagar por resultados) · TRP (refrescar tecnología)</div>
+
+<h2>14. Programas de refresco de tecnología (TRP) y ejemplos</h2>
+<div class="exam">PREGUNTA DE EXAMEN</div>
+<div class="frase">Frase para examen: «Los TRP (Technology Refreshment Programs) responden a la evolución de las necesidades y a las obsolescencias. El refresco de tecnología es el reemplazo continuo de elementos de un sistema, en especial los COTS, para asegurar una sostenibilidad eficaz y eficiente durante la vida operativa.»</div>
+<table>
+  <tr><th>Tipo de actuación</th><th>Qué hace</th><th>Ejemplo</th></tr>
+  <tr><td>1. Actualización de tecnología</td><td>Producto nuevo para mantener capacidades y evitar la obsolescencia, <b>sin aumento sensible de prestaciones</b>.</td><td>Nueva versión del software de un subsistema; sustituir un equipo descatalogado por el de la siguiente generación compatible.</td></tr>
+  <tr><td>2. Mejora de tecnología</td><td>Nueva generación de un producto que <b>mejora la efectividad</b>.</td><td>Cambiar displays analógicos por displays digitales integrados.</td></tr>
+  <tr><td>3. Inserción de tecnología</td><td>Producto nuevo que aporta una <b>nueva capacidad</b>.</td><td>Añadir un encriptador de datos a las comunicaciones; visión nocturna (luz residual o cámaras térmicas).</td></tr>
+  <tr><td>4. Mejora del diseño</td><td>Modificar un producto existente para <b>reducir su coste de ciclo de vida</b> y mejorar su efectividad.</td><td>Cambiar las formas del buque para reducir la resistencia y ahorrar combustible.</td></tr>
+</table>
+<ul>
+  <li>Necesitan mucha <b>visibilidad</b> sobre la evolución de prestaciones, requisitos y tecnologías.</li>
+  <li>Reducen ineficacias, ineficiencias y el coste del ciclo de vida, pero pueden ser caros si obligan a <b>recertificar</b> el sistema: hace falta una metodología para decidir, buscando cerrar la brecha de capacidades con la mejor relación efectividad/coste.</li>
+</ul>
+<div class="mem">ACTUALIZAR (igual) → MEJORAR (mejor) → INSERTAR (algo nuevo) → REDISEÑAR (más barato)</div>
+
+<!-- ===================================================== -->
+<div class="repaso">
+<h1 class="salto">Repaso final ultra-rápido</h1>
+<h2>Cadena mental</h2>
+<ul>
+  <li><b>1</b>. RFI (información, no vinculante) → RFP (soluciones, ROM, BAFO) → RFQ (precio, requisitos definidos) → RFT (precio firme, rígido).</li>
+  <li><b>2</b>. Precio = oferta y demanda. Armador: flete, segunda mano, crédito, previsión. Astillero: costes, capacidad, divisas, carga.</li>
+  <li><b>3</b>. Coste: materiales (50-70 %), mano de obra (hasta 50 %), productividad (h/t), divisas.</li>
+  <li><b>4</b>. Presupuesto: cliente/mercado + producto/industria + planificación + riesgos (contingencias).</li>
+  <li><b>5</b>. Existencias: adquisición, pedido, ruptura y mantenimiento (operativos, espacio, económicos, financieros, administrativos).</li>
+  <li><b>6</b>. Máximo (coste de almacén), mínimo (riesgo de ruptura), punto de pedido = seguridad + consumo en el plazo.</li>
+  <li><b>7</b>. Estrategia constructiva = plan de cómo se construye; bloques, armamento, zonas, palets, productos intermedios.</li>
+  <li><b>8</b>. Minimizar, simplificar, estandarizar, especializar.</li>
+  <li><b>9</b>. Gantt visual; CPM determinista y coste (Du Pont 1957); PERT probabilista y tiempo (Polaris 1958); t<sub>e</sub> = (t<sub>o</sub> + 4t<sub>m</sub> + t<sub>p</sub>)/6.</li>
+  <li><b>10</b>. Curva S: horizontal = plazo, vertical = coste; base del valor ganado.</li>
+  <li><b>11</b>. Documentación → bandera → seguro → pagos; garantía de 12 meses.</li>
+  <li><b>12</b>. Tramitación → botadura (15 d) → pruebas (10 d) → rol provisional (3 meses) → matrícula definitiva.</li>
+  <li><b>13</b>. Ingeniería de ACV, PBL y TRP; CCV = CI + N·(CO + CM + CP).</li>
+  <li><b>14</b>. Actualización, mejora, inserción y mejora del diseño (con un ejemplo de cada).</li>
+</ul>
+
+<h2>Las 14 preguntas: contéstalas sin mirar</h2>
+<ol>
+  <li>Describe las Fases Comerciales: RFI, RFP, RFQ y RFT.</li>
+  <li>Indica y describe los factores que influyen en el precio de las Nuevas Construcciones.</li>
+  <li>Indica y describe los factores determinantes del Coste.</li>
+  <li>Citar qué factores condicionan el presupuesto.</li>
+  <li>Describir los Costes de Gestión de las Existencias.</li>
+  <li>Explicar los Indicadores de Inventario: Stock máximo, Mínimo y punto de pedido.</li>
+  <li>Explicar qué es, en qué consiste y cuáles son las funciones principales de la Estrategia Constructiva.</li>
+  <li>Indicar cuáles son los objetivos que se persiguen con la Estrategia Constructiva.</li>
+  <li>Exponer las Técnicas de Planificación: Gantt, CPM y Pert.</li>
+  <li>Explicar en qué consisten las Curvas de Producción Acumulada, Curvas «S».</li>
+  <li>Exponer la secuencia que se sigue en el Protocolo de la Entrega.</li>
+  <li>Describir las fases del Expediente de Construcción de un buque.</li>
+  <li>Explica cuáles son y en qué consisten los Procedimientos y Metodologías para reducir la pérdida de capacidades durante el ciclo de vida de los buques.</li>
+  <li>Explica en qué consisten los Programas de Refresco de Tecnología (TRP) e indica ejemplos de posibles acciones.</li>
+</ol>
+<div class="aviso">Documento elaborado a partir de las presentaciones T4-2 a T7-2 de la parte civil. Para la respuesta desarrollada de cada pregunta: PICB_Segunda_Prueba_Respuestas.pdf; en formato de examen (media cara): Respuestas parcial 2 media cara.pdf.</div>
+</div>
+
+<script>
+document.querySelectorAll('table').forEach(t=>{const r=t.rows[0]; if(r && r.cells[0].tagName==='TH'){const h=t.createTHead(); h.appendChild(r);}});
+</script>
+</body>
+</html>
