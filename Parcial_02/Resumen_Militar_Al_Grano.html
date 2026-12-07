@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PICB - Militar al grano</title>
+<style>
+  @page { size: Letter; margin: 1.6cm 1.9cm; }
+  body { font-family: "Caladea", "DejaVu Serif", serif; font-size: 10.5pt; line-height: 1.4; color: #111; }
+  h1 { font-family: "Caladea", serif; font-size: 19pt; color: #1f3a5f; margin: 0 0 4px; }
+  h2 { font-family: "Carlito", sans-serif; font-size: 14pt; color: #fff; background: #2e5b8a; padding: 2px 10px; margin: 16px 0 6px; break-after: avoid; }
+  h2 .p { float: right; font-size: 10pt; font-weight: normal; }
+  .q { font-family: "Carlito", sans-serif; font-weight: bold; color: #2e5b8a; font-size: 11pt; margin: 9px 0 1px; break-after: avoid; }
+  p { margin: 2px 0 5px; }
+  ul { margin: 2px 0 6px; padding-left: 20px; }
+  li { margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-size: 9.8pt; }
+  tr { break-inside: avoid; }
+  th { background: #dbe8f5; text-align: left; }
+  th, td { border: 1px solid #333; padding: 1px 5px; vertical-align: top; }
+  .mem { background: #e8f1e1; color: #2f5d1c; font-weight: bold; padding: 3px 10px; margin: 5px 0; break-inside: avoid; }
+  .sub { color: #555; margin-bottom: 8px; }
+  .aviso { background: #fdf0d2; color: #7a4a06; font-weight: bold; padding: 4px 10px; margin: 6px 0; }
+  .formula { text-align: center; font-size: 13pt; font-weight: bold; margin: 6px 0; }
+  .bloque { break-inside: avoid; }
+  thead { display: table-header-group; }
+</style>
+</head>
+<body>
+
+<h1>PICB · Militar AL GRANO</h1>
+<p class="sub">Lo mínimo para el examen. Orden de prioridad: <b>1 Supervivencia → 2 Industria → 3 Modularidad → 4 Buques → 5 Misiones</b>. Si vas justo de tiempo, aprende solo las líneas verdes. Para consultar algo: Apuntes_Segundo_Parcial_PICB_Militar.pdf.</p>
+<div class="aviso">La prioridad sale del peso de cada tema en las presentaciones y de las preguntas de desarrollo de Paco (todas de supervivencia). No son preguntas de exámenes anteriores.</div>
+
+<!-- ============================================ -->
+<h2>1. SUPERVIVENCIA <span class="p">lo más importante</span></h2>
+
+<div class="formula">P<sub>S</sub> = 1 − P<sub>K</sub> = 1 − P<sub>H</sub> × P<sub>K/H</sub> &nbsp;&nbsp;(con recuperabilidad: × (1 − P<sub>R</sub>))</div>
+
+<div class="bloque">
+<p class="q">Definiciones</p>
+<table>
+  <tr><th>Concepto</th><th>Definición corta</th></tr>
+  <tr><td><b>Supervivencia</b> P<sub>S</sub></td><td>Capacidad del buque de <b>evitar o soportar</b> la acción hostil del enemigo.</td></tr>
+  <tr><td><b>Susceptibilidad</b> P<sub>H</sub></td><td>Probabilidad de <b>recibir un impacto</b> (ser detectado, localizado, identificado, seguido y alcanzado). Depende de las firmas.</td></tr>
+  <tr><td><b>Vulnerabilidad</b> P<sub>K/H</sub></td><td>Probabilidad de ser <b>destruido una vez recibido</b> el impacto.</td></tr>
+  <tr><td><b>Recuperabilidad</b> P<sub>R</sub></td><td>Probabilidad de <b>restaurar capacidades</b> tras el daño (control de daños). Si no, abandono.</td></tr>
+</table>
+<div class="mem">EVITAR = susceptibilidad · SOPORTAR = vulnerabilidad · RECUPERAR = recuperabilidad</div>
+</div>
+
+<p class="q">¿Por qué en probabilidades? ¿Por qué simular?</p>
+<p>Porque depende de muchas variables inciertas (amenaza, punto de impacto...). Se simula con <b>Montecarlo</b>. No existe el buque invisible (P<sub>H</sub> = 0) ni el invulnerable (P<sub>K/H</sub> = 0). «Sobrevivir siempre» (P<sub>S</sub> = 1) no es un requisito válido: hay que asumir desde el principio que te van a dar.</p>
+
+<p class="q">¿Cómo se define la amenaza?</p>
+<p>Fijando un <b>arma o proyectil de referencia</b> con el que se diseña. Ejemplo: <b>12,7 mm NATO ball a 200 m, 771 m/s</b> para el blindaje. Los requisitos se escriben así: «ante el impacto de [amenaza definida], la probabilidad de perder el buque será como mínimo A, deseable B».</p>
+
+<div class="bloque">
+<p class="q">Las 7 firmas y cómo reducirlas</p>
+<table>
+  <tr><th>Firma</th><th>Origen</th><th>Cómo se reduce</th></tr>
+  <tr><td>Visual</td><td>Silueta, contraste</td><td>-</td></tr>
+  <tr><td>Radar (RCS)</td><td>Energía reflejada al radar: geometría, materiales, frecuencia</td><td><b>Shaping</b>, <b>RAM</b>, cancelación activa y pasiva</td></tr>
+  <tr><td>Infrarroja</td><td><b>Exhaustaciones 300-400 °C</b>, casco (+10 °C pero mucha superficie), penacho, sol</td><td><b>IRSS</b> (enfriar gases), aislamiento, ventilación, <b>Active Hull Cooling</b></td></tr>
+  <tr><td>Magnética</td><td>Acero del casco magnetizado en el astillero; equipos eléctricos. La usan las <b>minas</b></td><td><b>Deperming</b> (global, cable alrededor), <b>wiping</b> (bobina que barre), <b>degaussing</b> (bobinas a bordo V, L, T)</td></tr>
+  <tr><td>Acústica</td><td>Maquinaria, hélice (paso de pala, <b>cavitación</b>), flujo</td><td>Soportado elástico, conexiones flexibles, evitar cavitación</td></tr>
+  <tr><td>Eléctrica</td><td>Protección catódica, generación, propulsión eléctrica, corrientes galvánicas</td><td>Apantallamiento capacitivo e inductivo, puesta a masa</td></tr>
+  <tr><td>Presión</td><td>Variación de presión en el agua al pasar el buque. La usan las <b>minas</b></td><td>Se evalúa con CFD</td></tr>
+</table>
+<div class="mem">VISUAL · RADAR · IR · MAGNÉTICA · ACÚSTICA · ELÉCTRICA · PRESIÓN — idea general: menos contraste con el fondo</div>
+</div>
+
+<p class="q">¿Cómo mejorarías la vulnerabilidad?</p>
+<p>Haciendo que el buque <b>aguante el golpe</b> (no que no lo vean). Consecuencias de un impacto: <b>fuego, inundación y daño estructural</b>.</p>
+<ul>
+  <li><b>Redundancia</b>: duplicar funciones críticas (dos radares, dos líneas de energía). Se analiza <b>pronto y a nivel funcional</b>.</li>
+  <li><b>Separación</b>: alejar los equipos redundantes para que un impacto no se lleve los dos. Ej.: <b>PMR*</b> = con un fallo conserva ≥ 50 % de propulsión y en cámaras separadas.</li>
+  <li><b>Subdivisión</b> y estanqueidad, <b>blindaje</b> en espacios vitales (acero balístico, cerámicos), control de daños.</li>
+  <li><b>Choque</b>: equipos grado A (esenciales) y B (peligrosos si se rompen); clase I (sin soporte elástico), II (con soporte elástico), III (ambos).</li>
+</ul>
+<div class="mem">REDUNDANCIA = tener dos · SEPARACIÓN = que un impacto no se lleve los dos</div>
+
+<p class="q">Otros conceptos de una línea</p>
+<ul>
+  <li><b>NSC (Naval Ship Code, ANEP-77)</b>: el «SOLAS» de los buques militares, con seguridad equivalente sin perder capacidad militar.</li>
+  <li><b>Whipping</b>: respuesta vibratoria transitoria del casco a slamming, green water o una explosión submarina. Produce fatiga.</li>
+  <li><b>Las reglas de clase NO certifican firmas.</b></li>
+</ul>
+
+<!-- ============================================ -->
+<h2>2. INDUSTRIA NAVAL MILITAR</h2>
+<p><b>Producto</b>: buque de guerra · <b>Cliente</b>: una Armada · <b>Industria</b>: astilleros militares.</p>
+
+<p class="q">Características (7)</p>
+<div class="mem">SÍNTESIS · SISTEMA DE SISTEMAS · SERIES CORTAS (5-6 máx.) · ALTO VALOR (LHD 360 M€) · LARGO PLAZO (3-7 años) · DEMANDA CÍCLICA · SOBRECAPACIDAD ESTRATÉGICA</div>
+<p>Comparado con la construcción civil, lo nuevo es <b>sistema de sistemas</b> (el buque es parte de una red mayor) y que la sobrecapacidad es <b>estratégica</b>. Los ciclos militares <b>no coinciden</b> con los económicos.</p>
+
+<p class="q">¿Por qué son difíciles las series cortas?</p>
+<p>Sin economías de escala el coste se dispara; los retrasos y cambios de diseño pesan más con pocos buques; no da tiempo a la <b>curva de aprendizaje</b>; los proveedores no invierten para pedidos pequeños; se pierde mano de obra cualificada; un fallo afecta a toda la clase.</p>
+
+<p class="q">Industria auxiliar</p>
+<p>Red de proveedores y servicios especializados (≈ <b>85 % PYMES</b>, muchas de doble uso civil-militar). Da el <b>apoyo logístico integrado (ILS)</b> durante toda la vida y garantiza la <b>soberanía tecnológica</b>. Sin ella el astillero no puede construir ni modernizar.</p>
+
+<p class="q">España, en una línea</p>
+<p>De comprar (Blas de Lezo, ex USS Cabot) → construir con licencia (Baleares, clase Knox; Santa María, clase Perry) → diseño propio y exportación (<b>F-100</b> → Hobart para Australia, F-110, S-80).</p>
+
+<!-- ============================================ -->
+<h2>3. MODULARIDAD</h2>
+
+<p class="q">¿Qué es la modularidad?</p>
+<p>Dividir el buque en <b>módulos</b> independientes con funciones definidas, conectados por <b>interfaces estables y estándar</b>, que se pueden cambiar o actualizar sin rehacer el resto.</p>
+<div class="mem">Doerry: «Las INTERFACES, no los módulos, determinan si un buque puede adaptarse.»</div>
+
+<p class="q">Márgenes de crecimiento: ¿dónde hay que dejar margen?</p>
+<div class="mem">PESO Y ESTABILIDAD · ESPACIO · POTENCIA ELÉCTRICA · REFRIGERACIÓN · CAPACIDAD DIGITAL</div>
+<p>Las modernizaciones de media vida que salieron bien (F-100, Arleigh Burke) fueron posibles porque se reservó margen desde el diseño: ≈ 5-15 % del desplazamiento y 20-40 % de generación eléctrica. La medida más rentable es la <b>arquitectura abierta</b> del sistema de combate. Filosofía <b>«remove and replace»</b>.</p>
+
+<p class="q">Módulo de misión y paquete de misión</p>
+<p><b>Paquete de misión</b>: conjunto intercambiable de equipos, sensores, software y a veces personal que da una capacidad concreta; se monta o se quita en horas o días sin astillero (ej.: LCS).</p>
+<table>
+  <tr><th>Funciona bien como módulo</th><th>Funciona regular</th><th>No es un módulo</th></tr>
+  <tr><td>Minas (MCM), ISR, drones (UxV), fuerzas especiales, ayuda humanitaria, superficie</td><td>ASW y AAW (necesitan integrarse con el casco y los sensores)</td><td>Propulsión, sonar de casco, sistema de combate central, generación eléctrica</td></tr>
+</table>
+<div class="mem">Cuanto MENOS integrado con el buque (en contenedor, fuera de borda), MEJOR funciona como módulo</div>
+<p><b>Ejemplos</b>: StanFlex danés (Flyvefisken, Absalon), LCS (EE. UU.), MEKO (alemán), Type 31 (bahía de misión), <b>BAM</b> (plataforma común con variantes), LHD <i>Juan Carlos I</i> (multimisión).</p>
+<p><b>Pega</b>: no es una solución universal; complica la estructura, la integración y el coste.</p>
+
+<!-- ============================================ -->
+<div class="bloque">
+<h2>4. TIPOS DE BUQUES DE GUERRA</h2>
+
+<table>
+  <tr><th>Tipo</th><th>Rol</th><th>Ejemplo</th></tr>
+  <tr><td>Portaaviones</td><td>Base aérea flotante, proyección de poder («100 000 t de diplomacia»)</td><td>Nimitz</td></tr>
+  <tr><td>Anfibio (LHD)</td><td>Desembarcar tropas, vehículos y aeronaves</td><td>Wasp, Juan Carlos I</td></tr>
+  <tr><td>Crucero</td><td>Polivalente y mando, muchos misiles</td><td>Ticonderoga</td></tr>
+  <tr><td>Destructor</td><td>Escolta rápida, antiaérea/antisubmarina</td><td>Arleigh Burke</td></tr>
+  <tr><td>Fragata</td><td>Escolta (ASW/AAW), más pequeña que el destructor</td><td>FREMM, F-100</td></tr>
+  <tr><td>Corbeta</td><td>Patrulla costera; sin autonomía para viajes largos</td><td>Avante</td></tr>
+  <tr><td>LCS / OPV</td><td>Cerca de costa, paquetes modulares</td><td>Freedom, BAM</td></tr>
+  <tr><td>Submarino</td><td>SSN ataque / SSBN disuasión nuclear</td><td>Virginia / Ohio</td></tr>
+</table>
+<div class="mem">Tamaño: PORTAAVIONES > ANFIBIO > CRUCERO > DESTRUCTOR > FRAGATA > CORBETA</div>
+</div>
+
+<p class="q">Tratado de Washington (1922)</p>
+<p>5 potencias (EE. UU., RU, Japón, Francia, Italia) limitan el tonelaje de sus flotas para evitar una carrera naval; «vacaciones navales» sin construir acorazados; portaaviones ≤ 27 000 t. Termina en 1936.</p>
+
+<p class="q">Despegue y aterrizaje en portaaviones</p>
+<div class="mem">CATOBAR = catapulta + cable (el más caro) · STOBAR = ski jump + cable · STOVL = despegue corto + aterrizaje vertical (Harrier, F-35B) · VTOL = todo vertical</div>
+
+<p class="q">Tendencias futuras (ya entró en el 1er parcial)</p>
+<p>Drones (el buque como nodo), IA y gemelo digital, armas láser y misiles hipersónicos (más energía eléctrica), multimisión, Ártico y descarbonización.</p>
+
+<!-- ============================================ -->
+<h2>5. TIPOS DE MISIONES</h2>
+<div class="mem">MISIONES → CAPACIDADES (ROC) → SISTEMAS Y EQUIPOS → BUQUE &nbsp;|&nbsp; Requisitos de alto nivel → de usuario → técnicos</div>
+<ul>
+  <li><b>Combate</b>: antisuperficie (ASUW), antiaérea (AAW), antisubmarina (ASW), electrónica (EW), anfibia, asimétrica, contraminas (MCM), antimisil balístico (BMD).</li>
+  <li><b>Apoyo</b>: logística, ayuda humanitaria, búsqueda y rescate (SAR), inteligencia (ISR), operaciones especiales, inspección de buques (VBSS).</li>
+  <li><b>ROC</b>: desglose de una capacidad hasta el equipo. Ej.: AAW → AAW 6 detectar y seguir un avión → AAW 6.4 medir su altura con el radar.</li>
+  <li><b>Efectivo</b> = conseguir el objetivo · <b>Eficiente</b> = conseguirlo con pocos recursos.</li>
+</ul>
+
+<!-- ============================================ -->
+<h2>Chuleta final</h2>
+<div class="mem">P<sub>S</sub> = 1 − P<sub>H</sub>·P<sub>K/H</sub> · 7 firmas · redundancia + separación · 12,7 mm a 200 m</div>
+<div class="mem">Industria: síntesis, sistema de sistemas, series cortas, alto valor, largo plazo, cíclica, sobrecapacidad</div>
+<div class="mem">Modularidad: interfaces estables · 5 márgenes · MCM/ISR/UxV sí, combate principal no</div>
+<div class="mem">Buques: rol + ejemplo · Washington 1922 · CATOBAR/STOBAR/STOVL/VTOL</div>
+<div class="mem">Misiones → capacidades (ROC) → sistemas → buque</div>
+
+<script>
+document.querySelectorAll('table').forEach(t=>{const r=t.rows[0]; if(r && r.cells[0].tagName==='TH'){const h=t.createTHead(); h.appendChild(r);}});
+</script>
+</body>
+</html>
