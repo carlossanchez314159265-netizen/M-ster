@@ -22,12 +22,18 @@ Formato del banco JSON:
   "temas_cortos": {"1": "Nombre corto", ...},  # texto de los botones de filtro
   "preguntas": [
     {"tema": 1, "pregunta": "...", "correcta": "...",
-     "incorrectas": ["...", "...", "..."], "explicacion": "..."}
+     "incorrectas": ["...", "...", "..."], "explicacion": "..."},
+    {"tema": 1, "tipo": "vf", "pregunta": "Afirmación ...", "verdadera": true,
+     "explicacion": "..."}                # pregunta de verdadero/falso
   ]
 }
 
+Las preguntas "tipo": "vf" muestran solo las opciones Verdadero y Falso (en ese orden,
+sin barajar; teclas V/F o A/B) y no cuentan para el sesgo de longitud.
+
 Comprobaciones (el script falla si no se cumplen, salvo --forzar):
-- 4 opciones distintas por pregunta, tema existente, textos no vacíos.
+- 4 opciones distintas por pregunta (o "verdadera": true/false en las de V/F),
+  tema existente, textos no vacíos.
 - Sesgo de longitud: la correcta no puede ser la opción más larga en más del 35 %
   de las preguntas (por azar sería ~25 %). Lista las preguntas que lo provocan.
 """
@@ -53,9 +59,16 @@ def cargar(ruta):
 def validar(b, forzar):
     errores, largas = [], []
     vistos = set()
+    n_test = 0
     for i, p in enumerate(b["preguntas"], 1):
-        ops = [p.get("correcta", "")] + list(p.get("incorrectas", []))
-        if len(ops) != 4 or len(set(ops)) != 4 or not all(o.strip() for o in ops):
+        if p.get("tipo") == "vf":
+            if not isinstance(p.get("verdadera"), bool):
+                errores.append(f"#{i}: en V/F hace falta \"verdadera\": true o false")
+            ops = []
+        else:
+            n_test += 1
+            ops = [p.get("correcta", "")] + list(p.get("incorrectas", []))
+        if p.get("tipo") != "vf" and (len(ops) != 4 or len(set(ops)) != 4 or not all(o.strip() for o in ops)):
             errores.append(f"#{i}: hacen falta 1 correcta y 3 incorrectas distintas")
         if str(p.get("tema")) not in b["temas"]:
             errores.append(f"#{i}: tema {p.get('tema')} no definido")
@@ -66,9 +79,14 @@ def validar(b, forzar):
         vistos.add(p.get("pregunta"))
         if len(ops) == 4 and len(ops[0]) > max(len(o) for o in ops[1:]):
             largas.append(i)
-    n = len(b["preguntas"])
+    n = n_test
+    nvf = len(b["preguntas"]) - n
+    if nvf:
+        nv = sum(1 for p in b["preguntas"] if p.get("tipo") == "vf" and p.get("verdadera") is True)
+        print(f"{nvf} preguntas de verdadero/falso · {nv} verdaderas y {nvf - nv} falsas")
     sesgo = len(largas) / n if n else 0
-    print(f"{n} preguntas · la correcta es la más larga en {len(largas)} ({sesgo:.0%}; límite {MAX_SESGO:.0%})")
+    if n:
+        print(f"{n} preguntas tipo test · la correcta es la más larga en {len(largas)} ({sesgo:.0%}; límite {MAX_SESGO:.0%})")
     if sesgo > MAX_SESGO:
         errores.append("Demasiadas preguntas con la correcta como opción más larga. "
                        "Alarga alguna incorrecta o acorta la correcta en: " + ", ".join(f"#{i}" for i in largas))
@@ -83,6 +101,10 @@ def construir(b):
     orden = sorted(b["preguntas"], key=lambda p: int(p["tema"]))
     data = []
     for n, p in enumerate(orden, 1):
+        if p.get("tipo") == "vf":
+            data.append(dict(id=f"T{n}", n=n, s="T", b=int(p["tema"]), q=p["pregunta"], vf=1,
+                             o=["Verdadero", "Falso"], a=0 if p["verdadera"] else 1, e=p["explicacion"]))
+            continue
         ops = [p["correcta"]] + p["incorrectas"]
         idx = list(range(4)); rnd.shuffle(idx)
         data.append(dict(id=f"T{n}", n=n, s="T", b=int(p["tema"]), q=p["pregunta"],
@@ -125,6 +147,10 @@ def markdown(b, data, nombre_html):
     for d in data:
         if d["b"] != cur:
             cur = d["b"]; L += ["", "---", "", f"## {b['temas'][str(cur)]}", ""]
+        if d.get("vf"):
+            L += [f"### {d['n']}. {d['q']}", "", "Verdadero / Falso"]
+            L += ["", "<details><summary>Solución</summary>", "", f"**{d['o'][d['a']]}.** {d['e']}", "", "</details>", ""]
+            continue
         L += [f"### {d['n']}. {d['q']}", ""] + [f"- **{l}.** {o}" for l, o in zip("ABCD", d["o"])]
         L += ["", "<details><summary>Solución</summary>", "", f"**{'ABCD'[d['a']]}.** {d['e']}", "", "</details>", ""]
     return "\n".join(L)
