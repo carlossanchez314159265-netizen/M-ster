@@ -8,7 +8,7 @@ Explicación paso a paso de los cuatro tipos de ejercicio de la Sección 2 del c
    - Ampliado con: `f(x)=0` a partir del enunciado y variantes de `bisect` (1.5), punto fijo (1.6), orden de convergencia (1.7), máximos con `minimize_scalar` y sistemas con `root` (1.8).
 2. **EDOs con valor inicial**: `solve_ivp`, paso a sistema de primer orden, equilibrio y escala de tiempo, eventos. Ejemplo: ejercicio 2.2 (dron).
    - **2.5 Varias condiciones iniciales**: bucle con `y0 = [pos, 0]`, diagrama de fase (posición frente a velocidad), función de amplitud `A(pos)` y ajuste con polinomios de grado 1, 2 y 3 (`np.polyfit`/`np.polyval`). Es el tipo de apartado del ejercicio 1 del AE_06 (flotador cónico); el ejemplo resuelto usa otra ecuación, $\ddot y = -y + y^2$.
-   - También: Euler mejorado y métodos implícitos (2.6); campo de direcciones, `args`, puntos del método adaptativo, fuerzas a trozos y parámetro con valor objetivo (2.7); posición a partir de la velocidad con Simpson, trayectoria y comparación con el sistema ampliado (2.8).
+   - También: Euler mejorado y métodos implícitos (2.6); campo de direcciones, `args`, puntos del método adaptativo, fuerzas a trozos y parámetro con valor objetivo (2.7); posición a partir de la velocidad con Simpson, trayectoria y comparación con el sistema ampliado (2.8); qué devuelve `solve_ivp` según el orden (2.9).
 3. **Problemas de contorno**: `solve_bvp`, condiciones de contorno como residuos, método del disparo. Ejemplo: ejercicio 2.3 (aleta).
    - Ampliado con: EDOs de orden 3 y 4, condiciones mixtas y no lineales (3.5) y qué hacer con la solución (3.6).
 4. **Análisis espectral**: periodograma, Welch, FFT, Parseval. Ejemplo: ejercicio 2.4.
@@ -23,3 +23,8 @@ Los ejemplos resueltos se han comprobado con las soluciones analíticas (r* = 2G
 
 
 Al final de la chuleta (sección 6) hay un **mapa de ejercicios**: qué secciones usar en cada ejercicio de los notebooks del repositorio. Incluye también `0.1 Python básico` (`if`, `for`, `while`).
+
+## Añadido de la chuleta de un compañero (`chuleta_ALZE.ipynb`)
+
+- `chuleta_ALZE.ipynb` es la chuleta que me pasó un compañero, tal cual (sin ejecutar de nuevo).
+- Lo que le faltaba a la mía se ha incorporado como: 1.9 (secante y Newton con todas las aproximaciones, iteraciones y error estimado; `newton` de SciPy como secante), 2.9 (qué devuelve `solve_ivp` según el orden y errores típicos), 4.10 (amplitud de un lado, `irfft` con `n=N`, ruido blanco) y 4.11 (ejercicios 8–14: exponencial, oscilación amortiguada, gaussiana, onda cuadrada, suavidad, fuga espectral con Hann y chirp). Todo el código nuevo está ejecutado y comprobado.
