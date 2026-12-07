@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PICB - Segundo parcial - Construcción naval militar</title>
+<style>
+  @page { size: Letter; margin: 2.2cm 2.2cm 2.2cm 2.2cm; }
+  body { font-family: "Caladea", "DejaVu Serif", serif; font-size: 10.5pt; line-height: 1.45; color: #111; }
+  h1, h2, h3 { font-family: "Carlito", "Liberation Sans", sans-serif; }
+  .portada { text-align: center; padding-top: 3.5cm; page-break-after: always; }
+  .portada .t { font-family: "Caladea", serif; font-size: 28pt; font-weight: bold; color: #1f3a5f; margin: 0; }
+  .portada .s { font-size: 15pt; color: #555; margin: 18px 0 30px; }
+  .portada p { font-weight: bold; margin: 4px 0; }
+  h1 { font-family: "Caladea", serif; font-size: 20pt; color: #1f3a5f; margin: 30px 0 10px; break-after: avoid; }
+  h1.salto { page-break-before: always; }
+  h1.prof2 { color: #8a4b14; }
+  h1.nobreak { page-break-before: auto; }
+  h2 { font-size: 14.5pt; color: #2e5b8a; margin: 18px 0 6px; page-break-after: avoid; }
+  h3 { font-size: 12pt; color: #2e5b8a; margin: 12px 0 4px; page-break-after: avoid; }
+  p { margin: 5px 0 7px; }
+  ul, ol { margin: 4px 0 8px; padding-left: 24px; }
+  li { margin: 1px 0; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 10px; font-size: 10pt; page-break-inside: auto; }
+  tr { page-break-inside: avoid; }
+  th { background: #dbe8f5; text-align: left; font-weight: bold; }
+  th, td { border: 1px solid #222; padding: 2px 6px; vertical-align: top; }
+  .mem { background: #e8f1e1; color: #2f5d1c; font-weight: bold; padding: 3px 12px; margin: 8px 12px; }
+  .exam { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 3px 12px; margin: 6px 12px; font-size: 9.5pt; }
+  .info { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 4px 12px; margin: 8px 12px; }
+  .aviso { background: #fdf0d2; color: #7a4a06; font-weight: bold; padding: 4px 12px; margin: 8px 12px; }
+  .formula { text-align: center; font-family: "DejaVu Serif", serif; font-size: 12pt; margin: 8px 0; }
+  .pq { font-size: 9.5pt; color: #444; }
+  .mem, .exam, .aviso, .info, .junto { break-inside: avoid; }
+  .exam { break-after: avoid; }
+  thead { display: table-header-group; }
+  .repaso { font-size: 9.8pt; line-height: 1.35; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <p class="t">PICB - SEGUNDO PARCIAL</p>
+  <p class="s">Construcción Naval Militar - apuntes de estudio</p>
+  <p>Hechos a partir de las presentaciones del profesor:</p>
+  <p>Tipos de misiones · Tipos de buques de guerra · La industria naval militar</p>
+  <p>Modularidad · Supervivencia</p>
+  <div class="info" style="margin-top:22px">Objetivo: estudiar directamente lo que aparece en las presentaciones, con esquemas, frases cortas y ayudas de memoria.</div>
+  <div class="aviso" style="margin-top:14px">Las marcas «PROBABLE PREGUNTA» son una estimación hecha por el peso que tiene cada tema en las diapositivas, no preguntas de exámenes anteriores.</div>
+</div>
+
+<h2>Cómo estudiar este documento</h2>
+<ul>
+  <li>Primero aprende las fórmulas y definiciones de <b>Supervivencia</b>: es la presentación más larga y la más «de examen».</li>
+  <li>Después, las <b>características de la industria naval militar</b> y por qué son difíciles las <b>series cortas</b>.</li>
+  <li>En <b>Modularidad</b>, sobre todo los márgenes de crecimiento, los paquetes/módulos de misión y qué módulos funcionan bien y cuáles no.</li>
+  <li>En <b>Tipos de buques</b> y <b>Tipos de misiones</b>, la tabla de tipos (rol, característica, ejemplo) y la cadena misiones → capacidades → sistemas.</li>
+  <li>Lo que ya entró en el primer parcial (evolución de los buques de guerra, tendencias futuras, tipo-clase-serie) aparece aquí también porque está en estas presentaciones; repásalo rápido.</li>
+</ul>
+
+<h2>Mapa rápido del parcial</h2>
+<table>
+  <tr><th>Bloque</th><th>Lo esencial</th></tr>
+  <tr><td>1. Tipos de misiones</td><td>Misión → capacidades (ROC) → sistemas y equipos → buque. Misiones de combate y de apoyo. Efectivo vs eficiente.</td></tr>
+  <tr><td>2. Tipos de buques de guerra</td><td>Tratado de Washington. Tipos modernos: rol, característica, ejemplo. Portaaviones (CATOBAR, STOBAR, STOVL, VTOL). Futuro.</td></tr>
+  <tr><td>3. La industria naval militar</td><td>Producto-cliente-industria. 7 características. Industria auxiliar. Series cortas (8 razones). Europa y España.</td></tr>
+  <tr><td>4. Modularidad</td><td>Nuevas tendencias. Márgenes de crecimiento (11 medidas). Módulos y paquetes de misión. Ejemplos: StanFlex, LCS, MEKO, Type 31, BAM.</td></tr>
+  <tr><td>5. Supervivencia</td><td>P<sub>S</sub> = 1 − P<sub>H</sub>·P<sub>K/H</sub>·(1 − P<sub>R</sub>). Firmas. Redundancia y separación. Blindaje, choque, whipping.</td></tr>
+</table>
+<div class="mem">Idea global: MISIÓN → TIPO DE BUQUE → INDUSTRIA QUE LO CONSTRUYE → DISEÑO ADAPTABLE (MODULARIDAD) → QUE SOBREVIVA (SUPERVIVENCIA)</div>
+
+<!-- ===================================================== -->
+<h1 class="salto">1. TIPOS DE MISIONES DE LOS BUQUES DE GUERRA</h1>
+<div class="mem">Idea global: MISIONES → CAPACIDADES → SISTEMAS Y EQUIPOS → BUQUE (frente a unas AMENAZAS)</div>
+
+<h2>1.1 Misión y objetivo del tema</h2>
+<p><b>Misión</b>: función, asignación o propósito que una persona (un buque) debe cumplir. Ejemplo de la presentación: <i>Operación Aspides</i>, proteger a los buques mercantes de los ataques hutíes. La pregunta que plantea el profesor es «¿qué buque envías?» o, mejor, «¿qué buque diseñas para cumplir estas misiones?».</p>
+<ul>
+  <li>Estudiar las misiones es <b>fundamental en la fase de diseño</b> del buque.</li>
+  <li>Hay que saber pasar de <b>Requisitos de Alto Nivel (HLR)</b> → <b>requisitos de usuario</b> → <b>requisitos técnicos o especificaciones</b>.</li>
+</ul>
+<div class="mem">HLR → Requisitos de usuario → Requisitos técnicos (especificación)</div>
+
+<h2>1.2 Las cuatro grandes misiones de la Armada</h2>
+<table>
+  <tr><th>Misión</th><th>Ejemplos en el esquema de la presentación</th></tr>
+  <tr><td>1. Protección de la fuerza naval</td><td>Contribución a la defensa de área, protección de unidades valiosas.</td></tr>
+  <tr><td>2. Proyección del poder naval</td><td>Operaciones precursoras, fuego naval de apoyo.</td></tr>
+  <tr><td>3. Seguridad marítima</td><td>Maritime Safety, protección de las SLOC (líneas de comunicación marítima).</td></tr>
+  <tr><td>4. Apoyo a la población civil</td><td>Apoyo a autoridades civiles, búsqueda y rescate.</td></tr>
+</table>
+<div class="mem">PROTEGER - PROYECTAR - SEGURIDAD - APOYO CIVIL</div>
+
+<h2>1.3 Misiones de combate</h2>
+<div class="exam">PROBABLE PREGUNTA</div>
+<table>
+  <tr><th>Sigla</th><th>Misión</th><th>En qué consiste</th></tr>
+  <tr><td>ASUW</td><td>Guerra antisuperficie</td><td>Combate contra otros barcos de superficie.</td></tr>
+  <tr><td>AAW</td><td>Guerra antiaérea</td><td>Combate contra aviones y misiles.</td></tr>
+  <tr><td>ASW</td><td>Guerra antisubmarina</td><td>Detectar, rastrear y neutralizar submarinos enemigos.</td></tr>
+  <tr><td>EW</td><td>Guerra electrónica</td><td>Controlar o alterar el espectro electromagnético.</td></tr>
+  <tr><td>AMW</td><td>Guerra anfibia</td><td>Operaciones de desembarco.</td></tr>
+  <tr><td>ASYM</td><td>Guerra asimétrica</td><td>Contra amenazas no convencionales.</td></tr>
+  <tr><td>MCM</td><td>Guerra contraminas</td><td>Detectar y neutralizar minas.</td></tr>
+  <tr><td>BMD</td><td>Defensa contra misiles balísticos</td><td>Interceptar misiles balísticos.</td></tr>
+</table>
+
+<h2>1.4 Misiones de apoyo y no combatientes</h2>
+<table>
+  <tr><th>Misión</th><th>En qué consiste</th></tr>
+  <tr><td>Logística y reabastecimiento</td><td>Repostar y reabastecer a otros barcos en el mar.</td></tr>
+  <tr><td>Asistencia humanitaria y ayuda ante desastres</td><td>Responder a crisis y proporcionar ayuda.</td></tr>
+  <tr><td>Búsqueda y rescate (SAR)</td><td>Recuperar personal en apuros en el mar.</td></tr>
+  <tr><td>Inteligencia, vigilancia y reconocimiento (ISR)</td><td>Recopilar información vital.</td></tr>
+  <tr><td>Operaciones especiales</td><td>Misiones encubiertas.</td></tr>
+  <tr><td>VBSS (visita, abordaje, registro e incautación)</td><td>Inspeccionar embarcaciones en busca de contrabando o amenazas.</td></tr>
+</table>
+
+<h2>1.5 Capacidades y ROC</h2>
+<p><b>Capacidad</b>: recursos o aptitudes que tiene un individuo, entidad o institución (un buque de guerra) para realizar una determinada tarea.</p>
+<p><b>ROC (Required Operational Capabilities)</b>: desglose de cada área de guerra en capacidades cada vez más concretas hasta llegar al sistema o equipo que las cumple. Ejemplo:</p>
+<table>
+  <tr><th>Nivel</th><th>Contenido</th></tr>
+  <tr><td>AAW</td><td>Guerra antiaérea.</td></tr>
+  <tr><td>AAW 6</td><td>Detectar, identificar y seguir un blanco aéreo.</td></tr>
+  <tr><td>AAW 6.4</td><td>Medir la altura del avión con el radar → <b>sistema y equipo</b>.</td></tr>
+</table>
+<p>Al final del proceso de diseño se obtiene un <b>conjunto de equipos y sistemas</b> que conforman el buque de guerra.</p>
+
+<h2>1.6 El buque de guerra adecuado: efectivo y eficiente</h2>
+<table>
+  <tr><th>Efectivo (eficacia)</th><th>Eficiente (eficiencia)</th></tr>
+  <tr><td>Lograr el resultado o meta deseada: «hacer las cosas correctas».</td><td>Producir resultados con el mínimo desperdicio de recursos (tiempo, dinero, esfuerzo).</td></tr>
+</table>
+<div class="mem">La eficacia asegura que se alcanza el objetivo; la eficiencia, que el proceso está optimizado.</div>
+<p>Ejemplo de la presentación: la fragata <i>Victoria</i> captura el buque nodriza de los piratas somalíes (un pesquero iraní). Un buque muy caro cumpliendo una misión que podría hacer uno más sencillo: efectivo, pero ¿eficiente?</p>
+
+<div class="junto">
+<h2>1.7 ¿Muchas misiones = muchos barcos?</h2>
+<p>No necesariamente. Ante escenarios cambiantes la respuesta son conceptos que enlazan con el tema de Modularidad:</p>
+<div class="mem">MODERNIZACIÓN · ESPACIOS · MULTIMISIÓN · ADAPTABILIDAD · MODULARIDAD</div>
+</div>
+
+<!-- ===================================================== -->
+<h1>2. TIPOS DE BUQUES DE GUERRA</h1>
+<div class="mem">Idea global: el tipo depende del TIEMPO y del PAÍS. Para cada tipo: ROL + CARACTERÍSTICA + EJEMPLO</div>
+
+<h2>2.1 Periodos relevantes</h2>
+<p>El significado de un tipo cambia con la época y el país. Ejemplo: «destructor» en 1887, el <i>Lepanto</i> (1957) y el <i>Arleigh Burke</i> actual son barcos muy distintos.</p>
+<table>
+  <tr><th>Periodo</th><th>Qué marca</th></tr>
+  <tr><td>Antes de 1922</td><td>Acorazados (línea de fila en Jutlandia, 1916).</td></tr>
+  <tr><td>1922 - 1936</td><td>Tratado Naval de Washington: límites a las flotas.</td></tr>
+  <tr><td>1936 - 1945</td><td>Fin del tratado y Segunda Guerra Mundial.</td></tr>
+  <tr><td>Desde 1945</td><td>Tipos modernos.</td></tr>
+</table>
+
+<h2>2.2 Tratado Naval de Washington (1922)</h2>
+<div class="exam">PROBABLE PREGUNTA</div>
+<ul>
+  <li>Firmado el <b>6 de febrero de 1922</b> para evitar una carrera armamentística naval y estabilizar las tensiones tras la Primera Guerra Mundial.</li>
+  <li>Lo firman las <b>cinco potencias vencedoras</b>: EE. UU., Imperio Británico, Japón, Francia e Italia.</li>
+  <li>Impuso <b>límites al tamaño, tonelaje y armamento</b> de las flotas durante más de una década.</li>
+</ul>
+<table>
+  <tr><th>País</th><th>Acorazados</th><th>Tonelaje</th></tr>
+  <tr><td>Imperio Británico</td><td>22</td><td>580 000 t</td></tr>
+  <tr><td>Estados Unidos</td><td>18</td><td>500 000 t</td></tr>
+  <tr><td>Japón</td><td>10</td><td>301 000 t</td></tr>
+  <tr><td>Francia</td><td>10</td><td>221 000 t</td></tr>
+  <tr><td>Italia</td><td>10</td><td>183 000 t</td></tr>
+</table>
+<ul>
+  <li><b>Vacaciones navales</b>: no se podían construir nuevos acorazados hasta 1927 (Francia e Italia, flotas más débiles) y hasta 1931 (resto).</li>
+  <li><b>Portaaviones</b>: desplazamiento no superior a <b>27 000 t</b> y cañones de calibre inferior a <b>8" (203 mm)</b>. Ejemplo: USS <i>Lexington</i> (CV-2), reconversión de un crucero de batalla de 1916.</li>
+  <li>Aparece el <b>crucero tipo Washington</b> (ejemplo español: crucero <i>Canarias</i>).</li>
+  <li><b>1936</b>: termina el tratado y los acorazados rompen la barrera de las <b>35 000 t</b> (clase King George V).</li>
+</ul>
+<div class="mem">1922 · 5 potencias · límites de tonelaje · vacaciones navales · portaaviones ≤ 27 000 t · fin en 1936</div>
+
+<h2>2.3 Tipos de buques de guerra</h2>
+<p>En la Segunda Guerra Mundial: portaaviones, acorazados, cruceros, destructores, fragatas, corbetas, submarinos, anfibios, patrulleros, logísticos y otros. Los <b>modernos</b>: portaaviones, destructores, fragatas, corbetas, cruceros, submarinos, buques de asalto anfibio y Littoral Combat Ships.</p>
+<div class="exam">PROBABLE PREGUNTA: rol, característica y ejemplo de cada tipo</div>
+<table>
+  <tr><th>Tipo</th><th>Rol</th><th>Característica</th><th>Ejemplo</th></tr>
+  <tr><td>Portaaviones</td><td>Base aérea flotante: lanzar y recuperar aeronaves.</td><td>Gran cubierta de vuelo, hangares, radares avanzados.</td><td>Clase Nimitz</td></tr>
+  <tr><td>Anfibio</td><td>Desplegar tropas, vehículos y aeronaves en tierra.</td><td>Diques para embarcaciones de desembarco, cubierta para helicópteros.</td><td>Clase Wasp</td></tr>
+  <tr><td>Acorazado</td><td>Combate de superficie.</td><td>Blindaje grueso, cañones de gran calibre.</td><td>USS Iowa</td></tr>
+  <tr><td>Crucero</td><td>Polivalente: defensa aérea, ataque de superficie, escolta y mando.</td><td>Sistemas avanzados de misiles; tamaño medio-grande.</td><td>USS Ticonderoga</td></tr>
+  <tr><td>Destructor</td><td>Rápido y maniobrable para escolta y guerra antisubmarina.</td><td>Misiles guiados, torpedos y radar.</td><td>USS Arleigh Burke</td></tr>
+  <tr><td>Fragata</td><td>Escolta, sobre todo antisubmarina y antiaérea.</td><td>Más pequeña que el destructor, versátil.</td><td>FREMM</td></tr>
+  <tr><td>Corbeta</td><td>Patrulla costera y escolta ligera.</td><td>Pequeña, ágil, con misiles y cañones.</td><td>Avante</td></tr>
+  <tr><td>LCS / OPV</td><td>Operaciones cerca de la costa (minas, ASW, superficie).</td><td>Alta velocidad, paquetes modulares de misión.</td><td>Clase Freedom</td></tr>
+  <tr><td>Submarino</td><td>SSN: ataque a barcos/submarinos. SSBN: disuasión nuclear.</td><td>Sigilo, torpedos, misiles.</td><td>Virginia (SSN), Ohio (SSBN)</td></tr>
+</table>
+
+<h3>Órdenes de magnitud (tabla de la presentación)</h3>
+<table>
+  <tr><th>Tipo</th><th>Desplazamiento (t)</th><th>Eslora (m)</th><th>Velocidad (kn)</th><th>Dotación</th><th>Rol principal</th></tr>
+  <tr><td>Portaaviones</td><td>90 000 - 100 000</td><td>300+</td><td>30+</td><td>4500 - 5000</td><td>Proyección del poder aéreo</td></tr>
+  <tr><td>Acorazado (histórico)</td><td>30 000 - 70 000</td><td>200 - 270</td><td>27 - 33</td><td>1500 - 2800</td><td>Dominio de superficie</td></tr>
+  <tr><td>Crucero</td><td>9000 - 15 000</td><td>180 - 200</td><td>30+</td><td>300 - 400</td><td>Combate multirrol</td></tr>
+  <tr><td>Destructor</td><td>7000 - 10 000</td><td>150 - 160</td><td>30+</td><td>250 - 350</td><td>Escolta, antiaérea/antisubmarina</td></tr>
+  <tr><td>Fragata</td><td>3000 - 6000</td><td>130 - 150</td><td>28 - 30</td><td>150 - 200</td><td>Escolta, antisubmarina</td></tr>
+  <tr><td>Corbeta</td><td>500 - 3000</td><td>55 - 100</td><td>25 - 30</td><td>50 - 100</td><td>Patrulla costera, escolta ligera</td></tr>
+  <tr><td>Submarino SSN</td><td>7000 - 10 000</td><td>100 - 115</td><td>25+ (inmerso)</td><td>100 - 130</td><td>Ataque sigiloso</td></tr>
+  <tr><td>Submarino SSBN</td><td>15 000 - 20 000</td><td>140 - 170</td><td>25+ (inmerso)</td><td>130 - 160</td><td>Disuasión nuclear</td></tr>
+  <tr><td>Asalto anfibio</td><td>40 000 - 45 000</td><td>250+</td><td>20+</td><td>1000 - 1500</td><td>Despliegue de tropas</td></tr>
+  <tr><td>LCS</td><td>3000 - 3500</td><td>115 - 120</td><td>40+</td><td>40 - 75</td><td>Operaciones costeras</td></tr>
+</table>
+<div class="mem">De mayor a menor: PORTAAVIONES > ANFIBIO > CRUCERO > DESTRUCTOR > FRAGATA > CORBETA</div>
+
+<h2>2.4 Portaaviones</h2>
+<p>Buque de guerra que sirve como <b>base aérea marítima</b>, con cubierta de vuelo corrida y hangares para apoyar, armar, desplegar y recuperar aeronaves embarcadas. Suele ser el buque principal de la flota (<b>grupo de batalla de portaaviones</b>) porque permite proyectar poder aéreo lejos del territorio propio sin depender de aeródromos locales.</p>
+<ul>
+  <li>«Un portaaviones son <b>100 000 toneladas de diplomacia</b>» (Henry Kissinger).</li>
+  <li>«Los países que aspiran a una influencia internacional estratégica tienen portaaviones» (almirante Sir Mark Stanhope).</li>
+  <li>Enero de 2026: <b>50 portaaviones activos</b> operados por <b>15 marinas</b>.</li>
+  <li><b>Portaaviones + submarinos = disuasión naval</b> (sea deterrence).</li>
+  <li><b>Aviación embarcada</b>: aeronaves diseñadas para operar desde portaaviones o buques de asalto anfibio. En España su futuro es incierto: no hay sustituto definido para los AV-8B Harrier II del LHD <i>Juan Carlos I</i>.</li>
+  <li>Clasificación: <b>anfibios</b> (LHD Anadolu, Juan Carlos I), <b>portaaeronaves</b> (Cavour, Chakri Naruebet R-11) y <b>portaaviones</b> (USS Ford).</li>
+</ul>
+
+<h3>Historia del portaaviones</h3>
+<table>
+  <tr><th>Fecha</th><th>Hito</th></tr>
+  <tr><td>1903</td><td>Primer vuelo de los hermanos Wright (Kitty Hawk).</td></tr>
+  <tr><td>14-11-1910</td><td>Primer despegue desde un barco: Eugene Ely, desde el crucero USS <i>Birmingham</i>.</td></tr>
+  <tr><td>6-9-1914</td><td>Primer ataque aéreo lanzado desde un buque: el japonés <i>Wakamiya</i> bajaba hidroaviones al agua con su grúa.</td></tr>
+  <tr><td>1922 - 1934</td><td><i>Dédalo</i> (España): carguero alemán incautado en 1918 y convertido en nodriza de hidroaviones y portadirigibles. Participó en el desembarco de Alhucemas (1925).</td></tr>
+  <tr><td>1919 - 1942</td><td>HMS <i>Hermes</i>: primer portaaviones construido expresamente como tal.</td></tr>
+  <tr><td>Nov. 1940</td><td>HMS <i>Illustrious</i> ataca la flota italiana en Tarento.</td></tr>
+  <tr><td>7-12-1941</td><td>Pearl Harbor: muestra la capacidad de proyección de poder de una fuerza de portaaviones.</td></tr>
+  <tr><td>2ª G. M.</td><td>Portaaviones ligeros clase Independence, convertidos de cruceros Cleveland (insatisfactorios: cubiertas estrechas y cortas).</td></tr>
+</table>
+<h3>Cambios tras 1945</h3>
+<ul>
+  <li><b>Cubierta de vuelo inclinada</b> (capitán Dennis Cambell, Royal Navy): por la mayor velocidad de los reactores; permite lanzar y recuperar a la vez.</li>
+  <li><b>Deflectores de chorro</b> para proteger aviones y personal (primero en la clase Essex; después refrigerados por agua).</li>
+  <li><b>Sistemas ópticos de aterrizaje</b> (primero en HMS Illustrious, 1952).</li>
+  <li><b>Superportaaviones</b> (años 50, EE. UU.): más tamaño; con velocidad &gt; 30 kn y largas estancias en el mar, suelen usar <b>propulsión nuclear</b>.</li>
+</ul>
+
+<h3>Sistemas de despegue y aterrizaje</h3>
+<div class="exam">PROBABLE PREGUNTA</div>
+<table>
+  <tr><th>Sistema</th><th>Cómo funciona</th><th>Ventaja / inconveniente</th></tr>
+  <tr><td>CATOBAR<br><span class="pq">Catapult Assisted Take-Off Barrier Arrested Recovery</span></td><td>Catapulta de vapor o eléctrica para despegar; cables de frenado para aterrizar.</td><td>El más caro (maquinaria compleja bajo cubierta), pero despegan incluso aviones muy cargados.</td></tr>
+  <tr><td>STOBAR<br><span class="pq">Short Take-Off But Arrested Recovery</span></td><td>Despegue con el propio motor, a menudo con «ski jump» en proa; aterrizaje con cables de frenado.</td><td>Aviones navalizados normales; más sencillo y barato que CATOBAR.</td></tr>
+  <tr><td>STOVL<br><span class="pq">Short Take-Off Vertical Landing</span></td><td>Despegue corto con vectorización de empuje (y ski jump); aterrizaje vertical.</td><td>Más carga útil que VTOL. Harrier, Sea Harrier, F-35B.</td></tr>
+  <tr><td>VTOL<br><span class="pq">Vertical Take-Off and Landing</span></td><td>Despegue y aterrizaje verticales (empuje/peso &gt; 1).</td><td>Más lentos por el peso de los sistemas asociados.</td></tr>
+</table>
+<div class="mem">CATOBAR = catapulta + cable · STOBAR = ski jump + cable · STOVL = corto + vertical · VTOL = todo vertical</div>
+<p><b>Portaaeronaves ligero</b>: años 70, Royal Navy, clase <i>Invincible</i> (3 buques, «through-deck cruisers») para el Harrier V/STOL; el HMS Invincible fue clave en las Malvinas. Dependencia del avión V/STOL.</p>
+
+<h2>2.5 Buques anfibios y portadrones</h2>
+<ul>
+  <li><b>Buque de asalto anfibio</b>: lidera incursiones anfibias de infantería de marina en territorio enemigo mediante desembarcos o asaltos aéreos, y da apoyo aéreo cercano y logística a las fuerzas desembarcadas.</li>
+  <li>Evolucionaron de portaaviones convertidos en portahelicópteros: <b>LPH</b> (Landing Platform Helicopter), <b>LHA</b> (Landing Helicopter Assault), <b>LHD</b> (Landing Helicopter Dock). Ejemplos: Wasp, San Antonio, Juan Carlos I, Adelaide.</li>
+  <li><b>Portadrones</b>: buque tripulado o no con cubierta de vuelo para drones; también puede lanzar vehículos submarinos y de superficie no tripulados (ej.: drones Bayraktar en el TCG <i>Anadolu</i>).</li>
+</ul>
+
+<h2>2.6 Cruceros y destructores</h2>
+<ul>
+  <li><b>Cruceros</b>: los mayores de la flota tras portaaviones y anfibios. Funciones múltiples: búsqueda y destrucción, escolta oceánica, negación del mar. <b>Crucero lanzamisiles</b>: muchos misiles antibuque (ASCM) y antiaéreos; la doctrina soviética de <b>ataque por saturación</b> les hacía llevar muchos más ASCM que los de la OTAN (ej.: <i>Moskva</i>).</li>
+  <li><b>Destructor</b>: rápido, maniobrable y de larga autonomía, para escoltar buques mayores y defenderlos de amenazas variadas. Nació a finales del s. XIX como <b>defensa contra los torpederos</b>; a <b>Fernando Villaamil</b> se le atribuye el concepto (murió en Santiago de Cuba, 1898).</li>
+  <li>Programa <b>FRAM</b> (EE. UU.): alargó la vida de los destructores de la 2ª G. M. pasando su misión de ataque de superficie a <b>cazasubmarinos</b>.</li>
+  <li>Clase <b>Arleigh Burke</b> (DDG): sistema de combate <b>Aegis</b> y radar SPY-1D. 74 activos en enero de 2025 y 25 más previstos: la clase más numerosa de la US Navy. Clase <b>Zumwalt</b>: el límite destructor/fragata se difumina.</li>
+</ul>
+
+<h2>2.7 Fragatas</h2>
+<ul>
+  <li>Etimología: de <i>aphractus</i> (latín), embarcación abierta sin cubierta inferior; del griego <i>aphraktos naus</i>, «barco indefenso». Nace en el Mediterráneo a finales del s. XV como galera ligera rápida.</li>
+  <li>Evolución del término: s. XVII-XVIII, cualquier velero rápido para reconocimiento, escolta o patrulla → s. XIX, primeros acorazados con una cubierta de cañones → cae en desuso → <b>2ª G. M.</b>: escolta intermedio entre corbeta y destructor → hoy, desde grandes buques ASW hasta cruceros nucleares.</li>
+  <li><b>Construida según los requisitos</b>: la marina holandesa construyó las primeras fragatas oceánicas para tres tareas contra España (proteger mercantes, bloquear Flandes, combatir la flota). Las dos primeras pedían velocidad, poco calado y autonomía; la tercera, armamento pesado. <i>El buque sale de las misiones.</i></li>
+  <li>Requisitos de diseño: How? (rules), Where? (environment), When? (scenarios), Who? (complement), threats → disposición general.</li>
+  <li><b>Oliver Hazard Perry</b> (FFG-7): años 70, escolta de propósito general, barata para comprar en gran número. En España, clase Santa María.</li>
+  <li><b>FREMM</b>: familia franco-italiana (Naval Group y Fincantieri). Francia: clase Aquitaine; Italia: clase Bergamini.</li>
+  <li><b>NFR-90</b>: fragata común OTAN abandonada a principios de los 90 por requisitos distintos de cada país → Francia e Italia hacen la FREMM; España la <b>F-100</b>.</li>
+</ul>
+
+<h2>2.8 Corbetas, patrulleros y LCS</h2>
+<ul>
+  <li><b>Corbeta</b>: tradicionalmente el buque más pequeño considerado «buque de guerra». Del neerlandés <i>corf</i>, «cesta». Hoy: patrulleras costeras, lanchas lanzamisiles, ataque rápido. 500 - 2000 t (las recientes hasta ~3000 t y hangar). A diferencia de la fragata, <b>no tiene autonomía ni navegabilidad para viajes largos</b>.</li>
+  <li><b>Patrullero (OPV)</b>: relativamente pequeño, para defensa costera, seguridad fronteriza o aplicación de la ley. Lo pueden operar marina, guardacostas, policía o aduanas. Aguas azules (mar), verdes (estuarios) o marrones (ríos). Ej.: BAM (Buque de Acción Marítima).</li>
+  <li><b>LCS (Littoral Combat Ship)</b>: optimizado para despliegue a alta velocidad y combate contra embarcaciones pequeñas cerca de costa, con <b>paquetes modulares de misión</b> (clase Freedom). Concepto multimisión.</li>
+  <li><b>Submarinos</b>: convencionales, nucleares y AIP.</li>
+  <li>Otros: logísticos, minadores/cazaminas, auxiliares, científicos...</li>
+</ul>
+
+<h2>2.9 Futuros tipos de buques de guerra</h2>
+<div class="aviso">Ya entró en el primer parcial («tendencias futuras, está en la presentación»). Es esta parte.</div>
+<table>
+  <tr><th>Tendencia</th><th>Qué recordar</th></tr>
+  <tr><td>Sistemas autónomos y drones</td><td>El buque es un «nodo» que lanza y controla UAV, USV y UUV (F-110, Arleigh Burke). Naves nodriza que coordinan flotas autónomas sin exponer a la dotación.</td></tr>
+  <tr><td>Digitalización e IA</td><td>Mantenimiento predictivo con sensores y gemelos digitales. IA en el sistema de combate para ataques de saturación o misiles hipersónicos.</td></tr>
+  <tr><td>Nuevas propulsiones y armas</td><td>Láseres y energía dirigida: mucha generación eléctrica, plantas totalmente eléctricas. Misiles hipersónicos: nuevos VLS y radares de largo alcance. La potencia a bordo condiciona el tamaño del casco.</td></tr>
+  <tr><td>Geopolítica y adaptabilidad</td><td>Multimisión (presupuestos ajustados, amenazas híbridas). Entornos extremos (Ártico). Carrera naval (China) que acelera la renovación.</td></tr>
+  <tr><td>Sostenibilidad</td><td>La normativa medioambiental empuja hacia motores más limpios y materiales con menos huella de carbono.</td></tr>
+</table>
+<div class="mem">DRONES · IA/DIGITAL · ENERGÍA (LÁSER, HIPERSÓNICOS) · MULTIMISIÓN/ÁRTICO · DESCARBONIZACIÓN</div>
+<p>Pregunta final del profesor: <b>¿encaja la clasificación actual de buques de guerra con lo que serán los futuros buques?</b> (Los límites entre tipos se difuminan: multimisión y modularidad.)</p>
+
+<!-- ===================================================== -->
+<h1>3. LA INDUSTRIA NAVAL MILITAR</h1>
+<div class="mem">Idea global: PRODUCTO (buque de guerra) + CLIENTE (una Armada) + INDUSTRIA (astilleros militares) + TIEMPO (ciclo de vida)</div>
+
+<h2>3.1 ¿Por qué es difícil de estudiar?</h2>
+<ul>
+  <li>No hay <b>información estadística agregada</b> del sector.</li>
+  <li>Los astilleros militares forman parte de <b>conglomerados industriales</b>.</li>
+  <li>Los astilleros que hacen buques de guerra también hacen <b>buques civiles</b>.</li>
+  <li>Depende mucho de <b>industrias complementarias</b>.</li>
+</ul>
+
+<h2>3.2 Características de la industria naval militar</h2>
+<div class="exam">PROBABLE PREGUNTA</div>
+<table>
+  <tr><th>Característica</th><th>Qué recordar</th></tr>
+  <tr><td>Industria de síntesis</td><td>El astillero construye un casco en grada o dique al que incorpora sistemas muy diversos: propulsión, habitabilidad, armamento, sensores, mando y control, supervivencia...</td></tr>
+  <tr><td>Sistema de sistemas</td><td>El buque es un sistema dentro de otro mayor (grupos de combate, aviones, UUV, submarinos, enlaces RF, ópticos y acústicos). Se apoya en MBSE (Model-Based Systems Engineering).</td></tr>
+  <tr><td>Productos únicos, series cortas</td><td>No hay producción en masa: series de 5 o 6 buques como máximo.</td></tr>
+  <tr><td>Unidades de alto valor</td><td>LHD Juan Carlos I: 360 M€. El valor también está en la exportación (Adelaide y Canberra para Australia).</td></tr>
+  <tr><td>Largo periodo de obtención</td><td>Realista: 3 - 7 años de diseño a entrega; hasta 10 en los más complejos.</td></tr>
+  <tr><td>Demanda cíclica</td><td>Los ciclos militares no coinciden con los económicos: difícil dimensionar y mantener la transmisión del conocimiento.</td></tr>
+  <tr><td>Sobrecapacidad permanente</td><td>Pero estratégica. Con dificultades para exportar, industria polarizada rodeada de industria auxiliar y de alta intensidad tecnológica.</td></tr>
+</table>
+<div class="mem">SÍNTESIS · SISTEMA DE SISTEMAS · SERIES CORTAS · ALTO VALOR · LARGO PLAZO · CÍCLICA · SOBRECAPACIDAD</div>
+<p class="pq">Compara con el primer parcial: la construcción naval civil también es «síntesis, producto singular, alto valor, largo plazo, cíclica y con exceso de capacidad». Lo que añade la militar es <b>sistema de sistemas</b> y que la sobrecapacidad es <b>estratégica</b>.</p>
+
+<h2>3.3 Industria auxiliar de un astillero militar</h2>
+<p>Ecosistema amplio, diversificado y muy especializado, esencial para diseñar, construir, mantener y modernizar buques, submarinos y otras plataformas.</p>
+<table>
+  <tr><th>Aspecto</th><th>Contenido</th></tr>
+  <tr><td>Red de proveedores y servicios</td><td><b>Servicios</b>: soldadura, electrónica naval, pintura, carpintería, tubería, calderería, instalación y pruebas. <b>Sistemas y equipos</b>: motores, propulsión, equipos eléctricos, electrónica de misión, sensores, comunicaciones, habitabilidad, protección NBQ, recubrimientos.</td></tr>
+  <tr><td>PYMES de alta tecnología y doble uso</td><td>≈ <b>85 %</b> del tejido industrial de defensa son PYMES, en nichos: materiales avanzados, drones, robótica, electrónica, textiles técnicos, protección, software, certificación. Combinar demanda civil y militar les da resiliencia.</td></tr>
+  <tr><td>Cadena de suministro y ciclo de vida</td><td>El apoyo no acaba en la botadura. <b>ILS/ALI (Apoyo Logístico Integrado)</b>: repuestos, herramientas, documentación técnica, mantenimiento en puerto y en la mar. Mantenimiento y modernización (retrofit).</td></tr>
+  <tr><td>Innovación e I+D</td><td>Cooperación con centros de investigación, ingenierías, clústeres de innovación y programas de digitalización.</td></tr>
+</table>
+<p><b>Descripción general</b>: red densa de empresas, centros de investigación, laboratorios y proveedores que (1) suministran materiales, equipos, tecnología y mano de obra, (2) desarrollan e integran sistemas complejos, (3) mantienen y modernizan durante todo el ciclo de vida y (4) garantizan la <b>autonomía industrial y la soberanía tecnológica</b>.</p>
+<div class="mem">Sin este ecosistema, un astillero militar no podría construir, sostener ni modernizar buques de guerra.</div>
+
+<h2>3.4 Ciclo de vida del buque de guerra</h2>
+<table>
+  <tr><th>Fase</th><th>Contenido</th></tr>
+  <tr><td>Concepto</td><td>Requisitos y especificación; configuración y diseño (ingeniería).</td></tr>
+  <tr><td>Construcción</td><td>Producción (cadena de suministro), puesta en servicio (FAT/SAT/HAT), formación.</td></tr>
+  <tr><td>En servicio</td><td>Operación; apoyo (repuestos, formación, mantenimiento, reparación); servicios especiales (análisis de condición, grandes carenas, renovación, <b>modernización</b>, certificación).</td></tr>
+  <tr><td>Fin de vida</td><td>Baja: desmontaje o reacondicionamiento (refurbishing).</td></tr>
+</table>
+<p>Ejemplo: <b>modernización de media vida de las F-100</b>. Navantia invierte 3200 M€ para alargar su vida hasta 2045: 120 meses de trabajo, 3500 empleos, mantener el sistema AEGIS en vanguardia.</p>
+<p><b>La cebolla de la defensa</b>: capas de proveedores alrededor del buque (país propio, aliados OTAN, terceros países como China en equipos). Muestra la dependencia de la cadena de suministro y la soberanía tecnológica.</p>
+
+<h2>3.5 ¿Por qué es difícil construir series cortas?</h2>
+<div class="exam">PROBABLE PREGUNTA</div>
+<ol>
+  <li><b>Coste unitario muy alto</b>: sin economías de escala; diseño, ingeniería, prototipos y utillaje se amortizan entre pocas unidades.</li>
+  <li><b>Plazos largos e inestabilidad</b>: cada retraso pesa más en el programa y las lecciones aprendidas no se aplican a muchos cascos.</li>
+  <li><b>Los cambios de diseño pesan más</b>: no se pueden amortizar los rediseños.</li>
+  <li><b>Base industrial limitada y falta de mano de obra</b> cualificada, difícil de retener; infraestructura limitada.</li>
+  <li><b>No se forman curvas de aprendizaje</b>: si cada buque es casi único, la productividad sigue baja y los errores se repiten.</li>
+  <li><b>Cadena de suministro fragmentada</b>: los proveedores no invierten en utillaje para pedidos que no continúan.</li>
+  <li><b>Fragilidad industrial y demanda irregular</b>: sin carga de trabajo estable no se retiene el talento ni se justifican inversiones.</li>
+  <li><b>Alto riesgo de programa</b>: un fallo afecta a toda la clase (casos LCS o algunas fragatas).</li>
+</ol>
+<div class="mem">COSTE · PLAZO · CAMBIOS · MANO DE OBRA · APRENDIZAJE · SUMINISTRO · DEMANDA · RIESGO</div>
+
+<h2>3.6 ¿Cuánto se tarda en construir un buque de guerra?</h2>
+<ul>
+  <li>Entre <b>2 y 10 años</b> según tipo y complejidad.</li>
+  <li>Fases: viabilidad → diseño conceptual → definición (diseño contractual) → detalle (diseño funcional y de producción).</li>
+  <li>Comparación: mercante ≈ 2 años; buque de guerra tradicional (sin modularidad) &gt; 4 años; buque grande moderno ≈ 19 meses de construcción física + 6 - 10 meses de pruebas (&gt; 2 años). Liberty ships: 42 días de media (récord 4,5 días), casos de guerra no comparables.</li>
+</ul>
+<table>
+  <tr><th>Desglose típico</th><th>Duración</th></tr>
+  <tr><td>Diseño e ingeniería</td><td>1 - 3 años</td></tr>
+  <tr><td>Construcción física</td><td>1,5 - 4 años</td></tr>
+  <tr><td>Pruebas, armamento e integración de sistemas</td><td>0,5 - 2 años</td></tr>
+  <tr><td><b>Total realista</b></td><td><b>3 - 7 años</b> (hasta 10 en Aegis, submarinos y portaaviones)</td></tr>
+</table>
+
+<h2>3.7 Financiación</h2>
+<ul>
+  <li>Esquema de financiación <b>complejo</b>.</li>
+  <li><b>Programas Especiales de Armamento (PEA)</b>. Ejemplos de coste (M€): F-100 (4 unidades) 2006,91; submarino S-80 (4) 2135,54; F-105 (1) 822,99; BAM (4) 389,93; buque de aprovisionamiento BAC (1) 228,75; LLX/Juan Carlos I 374,55.</li>
+  <li><b>Método alemán</b>.</li>
+</ul>
+
+<h2>3.8 Situación del sector</h2>
+<ul>
+  <li><b>España</b>: segundo productor de buques de Europa por unidades contratadas o entregadas y décimo del mundo (53 buques, algo más de 2000 M€ y 11,5 millones de horas).</li>
+  <li><b>Auge de la construcción militar 2015 - 2021</b>: 3,47 Mt y 274 000 M$; 79 submarinos, 39 destructores, 80 fragatas, 106 corbetas, 6 portaaviones, 13 anfibios (LPD, LHD), 36 + 172 OPV.</li>
+  <li><b>China</b>: líder en tonelaje. Del Toro (secretario de la US Navy): un solo astillero chino tiene más capacidad que todos los de EE. UU. juntos.</li>
+</ul>
+
+<h2>3.9 Construcción naval militar en Europa</h2>
+<ul>
+  <li>Muy <b>fragmentada</b>: BAE, DCN, Navantia, Fincantieri, Thyssen, Blohm &amp; Voss.</li>
+  <li>Reducción de los presupuestos de defensa; situación difícil para los astilleros civiles que también hacen buques de guerra.</li>
+  <li>Fin de la Guerra Fría: predominio de la fuerza aérea, buques y sistemas más caros, más competencia (también de mercados emergentes).</li>
+</ul>
+<table>
+  <tr><th>Modalidad de colaboración</th><th>Ejemplos</th></tr>
+  <tr><td>Proyecto único desarrollado y construido por varios países para sus marinas</td><td>NFR-90 (abandonado), FFG Horizon (Francia, Italia, RU; RU se retira → FREMM).</td></tr>
+  <tr><td>Proyecto conjunto parcial con algunos sistemas comunes</td><td>LPD Galicia y AOR Patiño (con Países Bajos). Proyecto TFC (Alemania, España, Países Bajos): F-100, Zeven Provinciën, F124; retraso del sistema APAR.</td></tr>
+  <tr><td>Proyecto único para exportación</td><td>Submarino Scorpene (Izar y DCN) para Malasia y Chile.</td></tr>
+</table>
+<p>Proyecto actual: <b>European Patrol Corvette (EPC)</b>.</p>
+
+<h2>3.10 Construcción naval militar en España</h2>
+<ul>
+  <li><b>Siglo XVIII</b>: arsenales de La Habana (entre 1724 y 1796, 51 navíos de línea con 3642 cañones, más fragatas, corbetas, bergantines...), Ferrol, La Carraca y Cartagena.</li>
+  <li><b>Siglo XIX</b> (último tercio): unidades grandes o complejas en astilleros extranjeros (<i>Pelayo</i>); réplicas o barcos sencillos en arsenales obsoletos (<i>Alfonso XIII</i>, copia del <i>Reina Regente</i>); astilleros privados nacionales (Nervión...). Desastre de Cuba (1898).</li>
+  <li>Problemas del s. XIX: diseños anticuados o malos (protección, estabilidad), retrasos interminables en grada, pleitos con astilleros, costes altos, incumplimientos de contrato, unidades aisladas, buques mal calculados que no cumplían su función.</li>
+  <li><b>SECN</b> (Sociedad Española de Construcción Naval) → <b>E. N. Bazán</b> → Navantia.</li>
+  <li><b>Planes navales</b>: Ley Maura-Ferrándiz (1908), Miranda (1914), Dato-Miranda (1915), Primo de Rivera-Cornejo (1926), Segunda República (1935-36), Plan de 1943 (destructores clase Oquendo), Carrero Blanco (1965), 1971, Pita da Veiga (1973), PLANGENAR (1977), Alta Mar (1990), Armada 2025, Visión 2050.</li>
+</ul>
+<table>
+  <tr><th>Etapa</th><th>Buque</th><th>Origen</th></tr>
+  <tr><td>Ayuda americana</td><td>Blas de Lezo</td><td>Ex USS Cabot</td></tr>
+  <tr><td>Construcción con licencia</td><td>Baleares</td><td>Clase Knox. Primer buque lanzamisiles.</td></tr>
+  <tr><td>Construcción con licencia</td><td>Santa María</td><td>Clase Oliver H. Perry. Grupo aeronaval; exportación de un portaaviones (Chakri Naruebet).</td></tr>
+  <tr><td>Diseño propio</td><td>Álvaro de Bazán (F-100)</td><td>Diseño nacional → exportado como AWD clase Hobart (Australia). Después F-110 y submarino S-80.</td></tr>
+</table>
+<div class="mem">De COMPRAR (Blas de Lezo) → LICENCIA (Baleares, Santa María) → DISEÑO PROPIO Y EXPORTACIÓN (F-100, Hobart, F-110, S-80)</div>
+
+<!-- ===================================================== -->
+<h1>4. MODULARIDAD</h1>
+<div class="mem">Idea global: escenarios impredecibles → el buque debe ADAPTARSE → márgenes de crecimiento + módulos/paquetes de misión + interfaces estables</div>
+
+<h2>4.1 Nuevas tendencias navales</h2>
+<p>Transformación impulsada por la autonomía, la digitalización, la guerra multidominio y la necesidad de operar en entornos disputados. Preguntas: ¿nos sirven los tipos actuales?, ¿qué buques vamos a necesitar?</p>
+<ul>
+  <li>Buques y vehículos <b>no tripulados</b> (USV, UUV, UAV): vigilancia, ASW, minas y ataque.</li>
+  <li><b>Flotas híbridas</b>: plataformas tripuladas y no tripuladas en red.</li>
+  <li><b>Inteligencia artificial</b>: navegación autónoma, análisis de información, apoyo al mando, mantenimiento predictivo, reconocimiento de amenazas.</li>
+  <li><b>Operaciones multidominio</b>: medios navales, aéreos, espaciales y ciber en una única red de combate.</li>
+  <li><b>Protección de infraestructuras submarinas</b>: cables, gasoductos, eólica marina.</li>
+  <li><b>Modularidad y flotas distribuidas</b>: configuraciones de misión intercambiables, muchos sensores dispersos (más supervivencia).</li>
+  <li><b>Defensa frente a misiles hipersónicos</b>, <b>armas láser y energía dirigida</b> (contra enjambres de drones baratos).</li>
+  <li>Más interés por el <b>dominio submarino</b> (fondos marinos y Ártico).</li>
+</ul>
+<table>
+  <tr><th>El reto del ingeniero naval</th><th></th><th></th></tr>
+  <tr><th>Nuevos escenarios</th><th>Nuevas tecnologías</th><th>Impacto en el barco</th></tr>
+  <tr><td>Impredecibles, cambios rápidos</td><td>No tripulados, armas electromagnéticas, gran velocidad, explosión de información, IA</td><td>Generación eléctrica, refrigeración, comunicaciones, espacio, vida del personal, coste</td></tr>
+</table>
+
+<h2>4.2 Modernización y márgenes de crecimiento</h2>
+<div class="exam">PROBABLE PREGUNTA</div>
+<p>Un buque moderno debe proyectarse con un <b>margen de futuro crecimiento</b> en cinco dimensiones:</p>
+<div class="mem">PESO Y ESTABILIDAD · ESPACIO · POTENCIA ELÉCTRICA · REFRIGERACIÓN · CAPACIDAD DIGITAL</div>
+<p>Las modernizaciones de media vida que salieron bien (Arleigh Burke, F-100, ANZAC) fueron posibles porque <b>se reservaron márgenes desde el origen</b>. Sin ellos, la modernización es carísima o inviable y se acorta la vida útil.</p>
+<table>
+  <tr><th>Margen</th><th>Valor típico</th></tr>
+  <tr><td>Peso en rosca</td><td>5 - 10 %</td></tr>
+  <tr><td>Crecimiento durante la vida de servicio</td><td>3 - 7 %</td></tr>
+  <tr><td>KG (centro de gravedad vertical)</td><td>+0,10 a +0,30 m</td></tr>
+  <tr><td>Estabilidad</td><td>10 - 20 % sobre el criterio mínimo</td></tr>
+  <tr><td>Potencia propulsora</td><td>10 - 20 %</td></tr>
+  <tr><td>Potencia eléctrica instalada</td><td>15 - 25 %</td></tr>
+  <tr><td>Crecimiento eléctrico</td><td>10 - 20 %</td></tr>
+  <tr><td>Refrigeración / HVAC</td><td>≈ 15 %</td></tr>
+  <tr><td>Espacio / volumen</td><td>5 - 10 %</td></tr>
+  <tr><td>Estructural</td><td>10 - 20 %</td></tr>
+</table>
+
+<h3>Las 11 medidas para facilitar la modernización</h3>
+<table>
+  <tr><th>Medida</th><th>Qué prever</th></tr>
+  <tr><td>1. Reservas de peso y estabilidad</td><td>Llegarán radares nuevos, EW más pesada, lanzadores, mástiles integrados, satcom. Reserva de desplazamiento, de peso alto, de momento adrizante y de estabilidad intacta y en averías. Criterio: <b>5 - 15 % del desplazamiento</b>.</td></tr>
+  <tr><td>2. Reservas de espacio físico</td><td>Muchas modernizaciones fracasan por falta de volumen. Compartimentos técnicos vacíos, sitio para racks, centros de datos, refrigeración y repuestos. <b>Growth spaces, mission bays, flex spaces</b> (Type 26 británica, F-110).</td></tr>
+  <tr><td>3. Reservas de potencia eléctrica</td><td>Históricamente el principal limitador. Radar AESA varios MW, láser MW, railgun varios MW, IA cientos de kW. Potencia instalada mayor de la necesaria, cuadros, transformadores y convertidores sobredimensionados: <b>20 - 40 % de margen de generación</b>.</td></tr>
+  <tr><td>4. Capacidad de refrigeración</td><td>A menudo el límite real es disipar el calor. Plantas de agua fría sobredimensionadas, margen de caudal, sitio para chillers, reserva en intercambiadores. Un AESA puede multiplicar varias veces la carga térmica.</td></tr>
+  <tr><td>5. Arquitectura abierta del sistema de combate</td><td><b>Probablemente la medida más rentable</b>. Evitar arquitecturas cerradas y propietarias: open architecture, open mission systems, data centric warfare, software modular. Permite cambiar radares, integrar misiles, UAV/USV y actualizar algoritmos.</td></tr>
+  <tr><td>6. Infraestructura digital</td><td>El cableado original se queda obsoleto: redes de datos, Ethernet militar, fibra, backbone redundante, troncales sobredimensionadas, bandejas con hueco, penetraciones preparadas. Recablear es de lo más caro de una gran carena.</td></tr>
+  <tr><td>7. Modularidad y estandarización</td><td>Interfaces normalizadas, consolas intercambiables, armarios estándar, módulos LRU. Filosofía <b>«remove and replace»</b> en vez de modificar el buque.</td></tr>
+  <tr><td>8. Reservas estructurales</td><td>Para radares, mástiles, VLS o armas futuras: refuerzos prediseñados, puntos de fijación, estudios FEM de crecimiento. Se evitan grandes obras estructurales en la MLU.</td></tr>
+  <tr><td>9. Integración de armamento futuro</td><td>No se sabe qué misil se usará en 20 años: lanzadores estándar <b>Mk-41</b>, cubiertas reservadas, interfaces abiertas con el CMS.</td></tr>
+  <tr><td>10. Firma y supervivencia</td><td>La modernización altera firma radar e IR, EMC y antenas: reservar volumen en mástiles, sitio para antenas, márgenes EMC/EMI.</td></tr>
+  <tr><td>11. Tecnologías disruptivas</td><td>No tripulados, IA, láser, microondas, satcom, multidominio: reservar energía, procesamiento, ancho de banda y espacios de misión.</td></tr>
+</table>
+
+<h2>4.3 Conceptos</h2>
+<table>
+  <tr><th>Concepto</th><th>Definición</th></tr>
+  <tr><td>Adaptabilidad</td><td>Cualidad de poder adaptarse a nuevas condiciones. Engloba modularidad y flexibilidad.</td></tr>
+  <tr><td>Flexibilidad</td><td>Capacidad de modificarse para un nuevo uso o propósito. No está definida en documentos oficiales: adaptarse a futuras misiones mediante modernizaciones.</td></tr>
+  <tr><td>Modularidad</td><td>Dividir un sistema complejo en partes independientes (<b>módulos</b>) con funciones bien definidas, que se pueden diseñar, construir, integrar, sustituir, actualizar y probar de forma casi independiente, conectadas por <b>interfaces estables y estandarizadas</b>.</td></tr>
+  <tr><td>Módulo de misión</td><td>Instalación modular que da una nueva capacidad al barco y puede intercambiarse entre buques.</td></tr>
+  <tr><td>Paquete de misión</td><td>Paquete autónomo e intercambiable de equipos, sensores, sistemas y a veces personal que da una capacidad concreta. Incluye equipos, software e interfaces, herramientas, comunicaciones, repuestos y a veces UxV. Se instala o retira en <b>días u horas</b>, sin pasar por astillero.</td></tr>
+  <tr><td>Espacio multimisión</td><td>Espacio reconfigurable para distintos usos (Juan Carlos I, clase Absalon).</td></tr>
+  <tr><td>Comunalidad</td><td>Mismos equipos, hardware y software en varios buques (ej.: SICP, control de propulsión, y SCOMBA, sistema de combate).</td></tr>
+</table>
+<div class="exam">PROBABLE PREGUNTA: tesis del Dr. Doerry</div>
+<div class="mem">«La modularidad se habilita con INTERFACES ESTABLES. Las interfaces, no los módulos, determinan si un buque puede adaptarse.» (Dr. Norbert Doerry, Modular Adaptable Ship)</div>
+<p><b>Configuración</b>: el cliente elige la que mejor se adapta a sus necesidades. En proyectos internacionales un mismo diseño da varias versiones por país (geografía, doctrina, presupuesto, sistemas propios): FREMM Bergamini (IT) y Aquitaine (FR).</p>
+
+<h3>Ideas clave (ventajas)</h3>
+<ul>
+  <li><b>Adaptabilidad de la misión</b>: cambiar de rol (ASW, MCM, superficie) intercambiando módulos; bahías de misión flexibles.</li>
+  <li><b>Menor coste del ciclo de vida</b>: mejoras más simples, menos tiempo de inactividad, menores costes de instalación y prueba.</li>
+  <li><b>Facilita insertar tecnología futura</b>: espacio y energía reservados, interfaces estándar (no tripulados, EW, redes de gran ancho de banda).</li>
+  <li><b>Eficiencia constructiva</b>: grandes bloques prefabricados, cascos comunes para varias variantes.</li>
+</ul>
+
+<h2>4.4 Tipos de módulos de misión</h2>
+<div class="exam">PROBABLE PREGUNTA: qué módulos funcionan bien y por qué</div>
+<table>
+  <tr><th>Módulo</th><th>Propósito</th><th>Ejemplos</th><th>Madurez</th></tr>
+  <tr><td>SUW (superficie)</td><td>Blancos de superficie, seguridad, escolta. Lanzamisiles, cañones, EO/IR.</td><td>StanFlex Harpoon; LCS SUW</td><td>Alta (interfaces simples)</td></tr>
+  <tr><td>ASW</td><td>Submarinos: VDS, sonar remolcado, torpedos, UUV.</td><td>LCS ASW; StanFlex ASW</td><td>Media: muchas interfaces (acústica, casco)</td></tr>
+  <tr><td>MCM (minas)</td><td>Sonares cazaminas, UUV/USV, neutralizadores.</td><td>LCS MCM; StanFlex MCM</td><td>Alta: sistemas fuera del buque y en contenedor</td></tr>
+  <tr><td>AAW</td><td>Defensa aérea local o de punto.</td><td>StanFlex Sea Sparrow</td><td>Media-baja: necesita integración profunda con los sensores</td></tr>
+  <tr><td>ISR</td><td>Vigilancia: radares, EO/IR, SIGINT.</td><td>OPV, bahía del Type 31</td><td>Alta: en contenedor, pocas interfaces</td></tr>
+  <tr><td>UxV</td><td>Ampliar alcance con no tripulados.</td><td>LCS; Type 31</td><td>Alta y creciendo: principal motor de la modularidad</td></tr>
+  <tr><td>C2 (mando)</td><td>Consolas extra, comunicaciones seguras, alojamiento.</td><td>Absalon</td><td>Alta</td></tr>
+  <tr><td>SOF</td><td>Fuerzas especiales: planeamiento, armas, RHIB.</td><td>Absalon</td><td>Alta (espacio y logística)</td></tr>
+  <tr><td>HADR</td><td>Ayuda humanitaria: hospital, potabilizadora, suministros.</td><td>OPV europeas, Absalon</td><td>Muy alta: poca integración, mucho valor político</td></tr>
+  <tr><td>Entrenamiento y pruebas</td><td>Sensores y prototipos experimentales.</td><td>LCS</td><td>Alta (infravalorados)</td></tr>
+</table>
+<table>
+  <tr><th>Idoneidad para la modularidad (tabla condensada)</th><th></th></tr>
+  <tr><td>MCM, ISR, UxV, SOF/HADR</td><td>✓✓✓ muy buena</td></tr>
+  <tr><td>SUW</td><td>✓✓ buena</td></tr>
+  <tr><td>ASW, AAW</td><td>⚠ limitada</td></tr>
+  <tr><td>Sistemas de combate principales</td><td>✗ no</td></tr>
+</table>
+<p><b>Lo que normalmente NO es un módulo de misión</b>: propulsión principal, sonar de casco, sistema central de gestión de combate y generación de energía. Son <b>modularidad de plataforma</b>, no de misión.</p>
+<div class="mem">Cuanto MENOS integrado con el buque (fuera de borda, en contenedor), MEJOR funciona como módulo</div>
+
+<h2>4.5 Flexibilidad: ejemplos y espacios flexibles</h2>
+<ul>
+  <li>Los buques de finales de los 80, pensados para la Guerra Fría, acabaron en ataque a tierra (Irak, Balcanes, Afganistán).</li>
+  <li>Arleigh Burke: <b>VLS</b> adaptable a distintos misiles. Ohio: preparado para pasar del C4 al D5, más grande. Spruance: más grande de lo necesario, base de los cruceros Ticonderoga. LCS: casco base con espacio, servicios e interfaces para varios paquetes.</li>
+  <li><b>Espacio flexible</b> (USS Gerald R. Ford): mamparos no estructurales sobre guías, conexiones estándar de energía, ventilación y red, espacios que crecen o se reducen sin grandes obras.</li>
+</ul>
+
+<h2>4.6 Buques modulares de referencia</h2>
+<table>
+  <tr><th>Buque</th><th>Concepto</th><th>Qué recordar</th></tr>
+  <tr><td>Flyvefisken (Dinamarca)</td><td>Módulos <b>StanFlex</b> en contenedor (armas, sensores, minas, ASW, AAW).</td><td>Cambio en horas con grúa. Primeros combatientes modulares con éxito operativo: pocos cascos sustituyen muchos buques especializados.</td></tr>
+  <tr><td>Absalon e Iver Huitfeldt</td><td>StanFlex ampliado + grandes cubiertas de misión.</td><td>Sistemas de combate fijos + carga modular.</td></tr>
+  <tr><td>LCS Freedom / Independence (EE. UU.)</td><td>Paquetes de misión dedicados (MCM, SUW, ASW) sobre un casco común.</td><td>Técnicamente ambicioso, limitado en la operación.</td></tr>
+  <tr><td>MEKO (TKMS / Blohm+Voss)</td><td>«Mehrzweck-Kombination». Modularidad de sistema y plataforma.</td><td>Interfaces estructurales estándar: distintos sistemas de combate según el país en el mismo casco.</td></tr>
+  <tr><td>Type 31 / Arrowhead 140</td><td>Bahía de misión bajo la cubierta de vuelo.</td><td>Hasta 6 contenedores ISO de 20'. «Espacio flexible» más que plug-and-play.</td></tr>
+  <tr><td>Holland OPV</td><td>Cargas en contenedor.</td><td>Espacios reconfigurables, no modularidad de combate.</td></tr>
+  <tr><td>BAM (España)</td><td><b>Plataforma común</b> con variantes.</td><td>Patrullero, oceanográfico, hidrográfico, inteligencia, apoyo a buceo, BAM-SR, BAM-IS. Construcción modular, módulos de habitabilidad, comunalidad.</td></tr>
+  <tr><td>LHD Juan Carlos I</td><td>Buque multimisión.</td><td>Anfibio, proyección estratégica, portaaeronaves y ayuda humanitaria.</td></tr>
+</table>
+
+<h2>4.7 En resumen</h2>
+<p>El diseño modular mejora la flexibilidad, reduce el tiempo de modernización y permite actualizar la tecnología, pero tiene grandes retos: ingeniería estructural, complejidad de integración, restricciones <b>SWaP-C</b> (tamaño, peso, potencia y coste), costes, logística y doctrina.</p>
+<div class="mem">La modularidad NO es una solución universal: expectativas realistas y fuerte disciplina de arquitectura.</div>
+
+<!-- ===================================================== -->
+<h1>5. SUPERVIVENCIA</h1>
+<div class="mem">Idea global: un buque de guerra = LETALIDAD + SUPERVIVENCIA. Supervivencia = evitar (susceptibilidad) + soportar (vulnerabilidad) + recuperarse (recuperabilidad)</div>
+
+<h2>5.1 Definiciones y fórmulas</h2>
+<div class="exam">PROBABLE PREGUNTA (definiciones y fórmula)</div>
+<table>
+  <tr><th>Concepto</th><th>Definición</th><th>Símbolo</th></tr>
+  <tr><td>Supervivencia (survivability)</td><td>Capacidad de un buque de <b>evitar o soportar</b> la acción hostil del enemigo.</td><td>P<sub>S</sub></td></tr>
+  <tr><td>Destructibilidad (killability)</td><td>Facilidad con la que el buque puede ser destruido.</td><td>P<sub>K</sub></td></tr>
+  <tr><td>Susceptibilidad (susceptibility)</td><td>Incapacidad de evitar un impacto = probabilidad de <b>recibir un impacto</b> (ser detectado, localizado, identificado, seguido y alcanzado).</td><td>P<sub>H</sub></td></tr>
+  <tr><td>Vulnerabilidad (vulnerability)</td><td>Probabilidad de ser <b>destruido al recibir un impacto</b>.</td><td>P<sub>K/H</sub></td></tr>
+  <tr><td>Recuperabilidad (recoverability)</td><td>Probabilidad de que el buque y su dotación <b>restauren las capacidades</b> tras un impacto con daños.</td><td>P<sub>R</sub></td></tr>
+</table>
+<p class="formula">P<sub>S</sub> = 1 − P<sub>K</sub> &nbsp;&nbsp;&nbsp; P<sub>K</sub> = P<sub>H</sub> × P<sub>K/H</sub></p>
+<p class="formula"><b>P<sub>S</sub> = 1 − P<sub>H</sub> × P<sub>K/H</sub> × (1 − P<sub>R</sub>)</b></p>
+<ul>
+  <li>Objetivo: <b>aumentar P<sub>S</sub></b>, es decir, reducir P<sub>K</sub> bajando la susceptibilidad y/o la vulnerabilidad (y subiendo la recuperabilidad).</li>
+  <li>Se habla en <b>probabilidades</b> porque el resultado depende de muchas variables inciertas (amenaza, geometría, punto de impacto...). Por eso se <b>simula</b>: <b>método de Montecarlo</b>, método estadístico no determinista para aproximar expresiones complejas y costosas de evaluar con exactitud. Modelo → simulación de susceptibilidad, vulnerabilidad y recuperabilidad → P<sub>S</sub>.</li>
+  <li><b>No existe el buque invisible</b> (P<sub>H</sub> = 0; ej. Sea Shadow IX-529) <b>ni el invulnerable</b> (P<sub>K/H</sub> = 0; ej. Bismarck).</li>
+  <li>La supervivencia se entiende en un <b>entorno hostil</b>: ¿quién es el enemigo?, ¿cuál es la amenaza?</li>
+  <li><b>Objetivos contrapuestos</b>: supervivencia frente a movilidad y flotabilidad (requisitos → verificación).</li>
+</ul>
+<div class="mem">EVITAR = susceptibilidad (P<sub>H</sub>) · SOPORTAR = vulnerabilidad (P<sub>K/H</sub>) · RECUPERAR = recuperabilidad (P<sub>R</sub>) · si no → ABANDONO</div>
+
+<h3>Curva de capacidad operativa tras un ataque</h3>
+<p>100 % → <b>ataque</b> (susceptibilidad/detectabilidad) → caída por <b>efectos primarios</b> de las armas → más caída por <b>efectos secundarios</b> (vulnerabilidad) → <b>control de daños</b> → <b>restablecimiento</b> hasta, por ejemplo, el 85 % (recuperabilidad; degradación del sistema). Si no se recupera: <b>abandono</b>.</p>
+
+<h2>5.2 Requisitos de supervivencia</h2>
+<ul>
+  <li>«El buque deberá sobrevivir siempre» (P<sub>S</sub> = 1) <b>no es un requisito válido</b>: hay que asumir desde el inicio del proyecto que el buque puede ser alcanzado.</li>
+  <li>Se redactan con amenaza definida y valores mínimo (A) y deseable (B). Ejemplos:
+    <ul>
+      <li>Impacto de un misil antibuque (definido): probabilidad de perder el buque como mínimo A, deseable B.</li>
+      <li>Misil antibuque: probabilidad de mantener la capacidad AAW.</li>
+      <li>Detonación de una mina: sin degradación del casco con factor de choque SFI = X a A pies de profundidad.</li>
+      <li>Mina: probabilidad de mantener la capacidad ASW.</li>
+      <li>Misil: % de la dotación que sobrevive al daño primario.</li>
+    </ul>
+  </li>
+  <li><b>Definición de la amenaza</b> y normativa: <b>ANEP-77</b> (Naval Ship Code), <b>ANEP-43</b>, sociedades de clasificación.</li>
+  <li><b>Notación de clase</b> (ejemplo: 100 A1 NS2 Frigate SA1, AIR): tipo de buque (NS1, NS2, NS3...), servicio (SA1-4, SAR), casco, máquinas (LMC, PMR*, UMS...), militares (EB, IB, FP, SP, SH, WH) y otras (FIRE, STAB).</li>
+  <li>Las notaciones militares tratan sobre todo la vulnerabilidad (estructura). <b>Las reglas de clase NO certifican ninguna firma</b>, aunque la estructura ayuda a controlarlas.</li>
+</ul>
+
+<h2>5.3 Susceptibilidad: las firmas</h2>
+<p>Cuanto más fácil es detectar el buque, mayor es su susceptibilidad.</p>
+<div class="exam">PROBABLE PREGUNTA: tipos de firma</div>
+<div class="mem">VISUAL · RADAR (RCS) · INFRARROJA · ACÚSTICA · MAGNÉTICA · ELÉCTRICA/ELECTROMAGNÉTICA · PRESIÓN</div>
+
+<h3>Firma radar (RCS)</h3>
+<ul>
+  <li>Capacidad del buque de <b>reflejar energía radar hacia el emisor</b>: lo fácil que es detectarlo e identificarlo por radar.</li>
+  <li><b>RCS</b>: potencia reflejada hacia el radar dividida por la densidad de potencia que incide; equivale al área de la esfera que reflejaría la misma energía. σ = 4π·P<sub>s</sub>/P<sub>i</sub> (densidades de potencia reflejada e incidente).</li>
+  <li>Depende de: <b>geometría</b> (superficies perpendiculares al haz, elementos salientes), <b>materiales</b> (RAM, compuestos, pinturas absorbentes) y <b>frecuencia</b> del radar (bandas X, S, L).</li>
+  <li>Órdenes: insecto 0,00001 m²; persona 1 m²; avión de combate pequeño 2 - 3 m²; fragata de 103 m 5000 - 100 000 m²; reflector de esquina de 1,5 m ≈ 20 000 m².</li>
+  <li>Se determina por <b>simulación</b> (ANSYS, CADRCS, CARPET) y se mide en un <b>polígono de firma radar</b>.</li>
+  <li><b>Reducción</b>: cancelación pasiva, cancelación activa, <b>RAM</b> y <b>shaping</b> (formas).</li>
+</ul>
+
+<h3>Firma infrarroja (IR)</h3>
+<ul>
+  <li>Cómo se ve el buque ante sensores infrarrojos. Importa porque los <b>misiles antibuque usan buscadores IR</b>.</li>
+  <li><b>Fuentes externas</b>: sol sobre el casco, radiación reflejada por el agua y la atmósfera. Lo que cuenta es el <b>contraste</b> con el fondo: <b>CRI (Contrast Radiant Intensity)</b> = diferencia de temperatura media objeto-fondo × área.</li>
+  <li><b>Fuentes internas</b>: motores y generadores (el casco a solo +10 °C, pero su gran superficie multiplica la firma), <b>exhaustaciones a 300 - 400 °C</b> que además calientan los mástiles, equipos de cubierta y armas.</li>
+  <li><b>Penacho</b> (plume): el CO<sub>2</sub> radia a 4,1 - 4,6 μm, justo en la banda MWIR de muchos buscadores; visible a ~10 km. Si no se enfría puede calentar mástiles por encima de 100 °C (impingement).</li>
+  <li><b>Reducción</b>: ventilación (ningún local con equipos calientes por encima de 50 °C; no más de 5 °C de diferencia con el exterior), aislamiento (25 mm de lana de roca ya ayudan), <b>IRSS</b> para enfriar exhaustaciones, <b>AHC (Active Hull Cooling)</b> que enfría el casco según su temperatura real. Las pinturas LSA (baja absorción solar) tienen eficacia reducida.</li>
+</ul>
+
+<h3>Firma magnética</h3>
+<ul>
+  <li>Conjunto de campos magnéticos que genera el buque, detectables desde fuera. Origen: acero ferromagnético del casco, <b>magnetización adquirida en el astillero</b> por el campo terrestre, equipos eléctricos, motores, generadores, cables, armas.</li>
+  <li>La usan: <b>minas de influencia magnética</b> (explotan cuando la perturbación supera un umbral), sistemas de vigilancia submarina e inteligencia (es una «huella dactilar» del buque).</li>
+  <li>Campo terrestre: 35 000 - 52 000 nT. Conviene limitar la <b>anomalía magnética del buque a 600 nT</b>.</li>
+  <li>Se simula con un modelo magnetostático y se mide en un polígono (el buque se comporta como un <b>dipolo</b>; componentes Bx, By, Bz).</li>
+</ul>
+<table>
+  <tr><th>Reducción</th><th>Cómo es</th></tr>
+  <tr><td>Deperming</td><td>Desmagnetización global: se rodea el buque con un cable con 500 - 1500 A/m. Instalaciones caras, 50 - 200 personas para el cableado, riesgo por el alto amperaje. Existe deperming local (cubierta de vuelo).</td></tr>
+  <tr><td>Wiping</td><td>Desplazamiento vertical de una bobina por todo el puntal del casco.</td></tr>
+  <tr><td>Degaussing (SDG)</td><td>Bobinas fijas a bordo en tres planos: <b>V</b> (horizontal → magnetismo vertical), <b>L</b> (vertical perpendicular a crujía → longitudinal), <b>T</b> (vertical paralelo a crujía → transversal).</td></tr>
+</table>
+<div class="mem">DEPERMING = global, en tierra · WIPING = bobina que barre el casco · DEGAUSSING = bobinas a bordo V-L-T</div>
+
+<h3>Firma acústica (URN, ruido radiado)</h3>
+<ul>
+  <li>Características del ruido que dan información sobre la fuente. Se analiza en tiempo y en frecuencia (con la <b>FFT</b> se obtiene el espectro de frecuencias).</li>
+  <li><b>Fuentes</b>: maquinaria propulsora, propulsores (<b>paso de pala</b> y <b>cavitación</b>), maquinaria auxiliar y ruido hidrodinámico.</li>
+  <li>Métrica: pascales o decibelios. SPL = 20·log<sub>10</sub>(P<sub>RMS</sub>/P<sub>0</sub>) con P<sub>0</sub> = 2·10<sup>−5</sup> Pa; SEL con E<sub>0</sub>. Se mide en un <b>polígono acústico</b>; límite de referencia <b>ICES 209</b>; notación de clase UWN (pensada para zonas sensibles, no para fines militares).</li>
+  <li><b>Reducción</b>: evitar la transmisión a la estructura (soportado elástico, conexiones flexibles, polines bien diseñados) y evitar la cavitación y el pulso de paso de pala.</li>
+</ul>
+
+<h3>Firma eléctrica</h3>
+<ul>
+  <li>Campos eléctricos y electromagnéticos que genera el buque por su estructura, sistemas eléctricos, electrónica, líneas de potencia y la interacción del casco con el agua.</li>
+  <li>Se genera por: (1) <b>protección catódica</b> (ánodos de sacrificio, ICCP), (2) generación y distribución eléctrica, (3) motores y propulsión eléctrica (IEP/IFEP, variadores), (4) <b>corrientes galvánicas</b> entre metales distintos en agua de mar.</li>
+  <li>Límites: medida según RE101 para los criterios de la AMP-14.</li>
+  <li><b>Apantallamiento</b> (no dejar entrar ni salir el flujo EM): <b>capacitivo</b> (acoplamiento eléctrico; materiales conductores Cu, Al; puesta a masa) e <b>inductivo</b> (acoplamiento magnético; materiales de alta permeabilidad; minimizar el área de los bucles).</li>
+</ul>
+
+<h3>Firma de presión</h3>
+<ul>
+  <li>Variación de presión en el agua a cierta profundidad por el cambio del campo de velocidades alrededor del buque y la deformación de la superficie libre.</li>
+  <li>La usan ciertas <b>minas de influencia</b> con sensores de presión.</li>
+  <li>Se evalúa con <b>CFD</b> (STAR-CCM+): succión máxima, sobrepresión máxima, integral de succión y eslora característica L*.</li>
+</ul>
+
+<h2>5.4 Vulnerabilidad (P<sub>K/H</sub>)</h2>
+<p>Consecuencias principales de un impacto: <b>fuego, inundación y daños estructurales</b>.</p>
+<h3>Redundancia y separación</h3>
+<div class="exam">PROBABLE PREGUNTA</div>
+<ul>
+  <li>Son de los <b>primeros aspectos</b> a analizar en el proyecto desde el punto de vista de la supervivencia.</li>
+  <li><b>Redundancia</b>: duplicar equipos o sistemas para aumentar la probabilidad de que la función se siga cumpliendo tras un impacto (ej.: AAW con radar A y radar B, misil y cañón). Se analiza pronto y a <b>nivel funcional</b>.</li>
+  <li><b>Separación</b>: colocar los elementos redundantes alejados para que un mismo impacto no los inutilice a la vez. Se analiza pronto o de forma esquemática en la disposición general.</li>
+  <li>Con más detalle del buque se analizan con más precisión.</li>
+</ul>
+<table>
+  <tr><th>Notación</th><th>Ante un fallo simple de un equipo, el buque conserva</th></tr>
+  <tr><td>PMR</td><td>≥ 50 % de la capacidad de propulsión y ≥ 50 % de los sistemas de propulsión.</td></tr>
+  <tr><td>PMR*</td><td>Lo mismo y, además, en <b>compartimentos separados</b> (fallo simple = pérdida de una cámara de máquinas).</td></tr>
+</table>
+<div class="mem">REDUNDANCIA = tener dos · SEPARACIÓN = que un impacto no se lleve los dos</div>
+
+<h3>Blindaje y protección</h3>
+<ul>
+  <li>Se define un <b>proyectil de referencia</b>: ej. 12,7 mm NATO ball (12,7 × 99) disparado a 200 m, impacto a 771 m/s.</li>
+  <li>Los espacios necesitan protección sobre todo frente a proyectiles y fragmentos a gran velocidad (incluidos drones).</li>
+  <li>Materiales: <b>aceros balísticos</b> (Ramor, Armox; más dureza → más velocidad de impacto resistida) y <b>cerámicos</b> (ligeros y buen comportamiento con la temperatura).</li>
+  <li><b>CPS (Collective Protection Systems)</b>: protección NBQ colectiva; el elemento esencial son los <b>filtros</b>.</li>
+</ul>
+
+<h3>Choque</h3>
+<ul>
+  <li>Efectos: fractura de cuerpos frágiles, deformación de los dúctiles, <b>fatiga</b> por choques repetidos de bajo nivel, daños menores que se acumulan, menor fiabilidad y vida útil, detonación de explosivos.</li>
+  <li><b>Categorías de prueba</b>: lightweight (&lt; 550 lb, máquina ligera), medium weight (&lt; 7400 lb, máquina media), heavyweight (plataforma flotante de choque).</li>
+  <li><b>Grados</b>: <b>A</b>, equipos esenciales para la seguridad y la capacidad de combate; <b>B</b>, no esenciales pero que pueden herir a personas si se rompen.</li>
+  <li><b>Clases</b>: <b>I</b>, cumplen sin soportado elástico; <b>II</b>, necesitan soportado elástico; <b>III</b>, pueden usarse como I o II.</li>
+</ul>
+<div class="mem">GRADO = importancia del equipo (A esencial / B peligroso) · CLASE = si necesita soporte elástico (I no / II sí / III ambos)</div>
+
+<h3>Whipping</h3>
+<ul>
+  <li><b>Respuesta transitoria hidroelástica</b> de la estructura ante excitaciones pulsantes: <b>slamming</b> (impacto de olas en el fondo), <b>green water</b> (embarque de agua sobre el castillo) y <b>explosiones submarinas</b>.</li>
+  <li>Puede generar esfuerzos similares al momento flector estático de la ola.</li>
+  <li>Respuesta total = baja frecuencia (LF, 0 - 2 rad/s) + alta frecuencia (HF, 2 - 7 rad/s, whipping/springing); más de 7 rad/s es ruido de medida. LF y HF producen <b>fatiga</b>.</li>
+</ul>
+
+<h2>5.5 Recuperabilidad (P<sub>R</sub>)</h2>
+<p>Probabilidad de que el buque y su dotación restauren las capacidades tras un impacto: <b>control de daños</b> y <b>seguridad interior</b> (lucha contra incendios, inundaciones). Si falla → abandono.</p>
+<p class="formula">P<sub>S</sub> = 1 − P<sub>K</sub> × (1 − P<sub>R</sub>)</p>
+
+<!-- ===================================================== -->
+<div class="repaso">
+<h1 class="salto">Repaso final ultra-rápido</h1>
+<h2>Cadena mental por bloques</h2>
+<ul>
+  <li><b>Misiones</b>: HLR → requisitos de usuario → técnicos. Misiones → capacidades (ROC) → sistemas → buque. Combate: ASUW, AAW, ASW, EW, AMW, ASYM, MCM, BMD.</li>
+  <li><b>Buques</b>: Washington 1922 (5 potencias, vacaciones navales, portaaviones ≤ 27 000 t). Tipo = rol + característica + ejemplo. CATOBAR / STOBAR / STOVL / VTOL.</li>
+  <li><b>Industria</b>: síntesis + sistema de sistemas + series cortas + alto valor + largo plazo + cíclica + sobrecapacidad estratégica. 85 % PYMES. 3 - 7 años.</li>
+  <li><b>Series cortas</b>: coste, plazo, cambios, mano de obra, aprendizaje, suministro, demanda, riesgo.</li>
+  <li><b>Modularidad</b>: 5 márgenes (peso/estabilidad, espacio, eléctrica, refrigeración, digital). Arquitectura abierta = medida más rentable. Interfaces estables (Doerry). MCM/ISR/UxV/HADR sí; AAW/ASW poco; combate principal no.</li>
+  <li><b>Supervivencia</b>: P<sub>S</sub> = 1 − P<sub>H</sub>·P<sub>K/H</sub>·(1 − P<sub>R</sub>). Siete firmas. Deperming/wiping/degaussing. Redundancia + separación. Choque: grados A/B, clases I/II/III. Whipping.</li>
+</ul>
+
+<h2>Preguntas que debes ser capaz de contestar sin mirar</h2>
+<ol>
+  <li>¿Cómo se pasa de las misiones a los sistemas y equipos de un buque? ¿Qué es una ROC?</li>
+  <li>Enumera las misiones de combate y de apoyo de un buque de guerra.</li>
+  <li>Diferencia entre un buque efectivo y uno eficiente.</li>
+  <li>¿Qué estableció el Tratado Naval de Washington de 1922?</li>
+  <li>Rol, característica y ejemplo de portaaviones, destructor, fragata, corbeta y submarino.</li>
+  <li>Explica CATOBAR, STOBAR, STOVL y VTOL.</li>
+  <li>¿Qué diferencia una corbeta de una fragata? ¿Qué es un LCS?</li>
+  <li>Características de la industria naval militar.</li>
+  <li>¿Qué papel tiene la industria auxiliar de un astillero militar?</li>
+  <li>¿Por qué es difícil construir series cortas de buques de guerra?</li>
+  <li>¿Cuánto se tarda en construir un buque de guerra y cómo se reparte el plazo?</li>
+  <li>Modalidades de colaboración europea, con ejemplos.</li>
+  <li>¿En qué cinco dimensiones hay que dejar margen de crecimiento? Da valores típicos.</li>
+  <li>¿Qué es la modularidad? ¿Qué es un paquete de misión? ¿Qué dice Doerry?</li>
+  <li>¿Qué módulos de misión funcionan bien y cuáles no? ¿Por qué?</li>
+  <li>Define supervivencia, susceptibilidad, vulnerabilidad y recuperabilidad, y escribe la fórmula.</li>
+  <li>¿Por qué «el buque sobrevivirá siempre» no es un requisito válido? Pon un ejemplo de requisito bien redactado.</li>
+  <li>Enumera las firmas de un buque y cómo se reduce cada una.</li>
+  <li>Diferencia entre deperming, wiping y degaussing.</li>
+  <li>¿Qué son la redundancia y la separación? ¿Qué es PMR*?</li>
+  <li>Grados y clases en las pruebas de choque. ¿Qué es el whipping?</li>
+</ol>
+</div>
+<div class="aviso">Documento elaborado exclusivamente a partir de las presentaciones del profesor (Tipos de misiones, Tipos de buques de guerra, La industria naval militar y su traducción, Modularidad y Supervivencia). Las marcas «PROBABLE PREGUNTA» son una estimación, no preguntas de exámenes anteriores.</div>
+
+<script>
+document.querySelectorAll('table').forEach(t=>{const r=t.rows[0]; if(r && r.cells[0].tagName==='TH'){const h=t.createTHead(); h.appendChild(r);}});
+</script>
+</body>
+</html>
