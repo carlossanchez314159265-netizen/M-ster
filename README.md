@@ -8,7 +8,7 @@ Apuntes y material de la asignatura (máster).
 
 **Flashcards:** [`parcial 1/09 - Flashcards.md`](<parcial 1/09 - Flashcards.md>) — un mazo por día (Markdown + Anki) y otro de recetas y trampas del examen.
 
-**2º parcial (Bloques 3 y 4, teoría):** la carpeta [`parcial 2/`](<parcial 2/>) tiene los apuntes de viento y de corrientes y nivel del mar y un [test de teoría de 97 preguntas](<parcial 2/test_bloques_3_4_teoria.html>).
+**2º parcial (Bloques 3 y 4, teoría):** la carpeta [`parcial 2/`](<parcial 2/>) tiene los apuntes de viento y de corrientes y nivel del mar un [resumen de teoría para Kindle](<parcial 2/Resumen teoria Bloques 3 y 4.epub>) y un [test de teoría de 97 preguntas](<parcial 2/test_bloques_3_4_teoria.html>).
 
 **Exámenes anteriores:** la carpeta [`examenes/`](examenes/) tiene los exámenes resueltos (un PDF por examen) y el análisis de su estructura.
 

@@ -7,6 +7,11 @@ Apuntes del profesor:
 - [Bloque 3 · Viento y variables atmosféricas](<../04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf>)
 - [Bloque 4 · Corrientes y nivel del mar](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>)
 
+Resumen de la teoría de los dos bloques:
+
+- [Resumen teoria Bloques 3 y 4.epub](<Resumen teoria Bloques 3 y 4.epub>): para Kindle. Envíalo con *Send to Kindle* o cópialo por USB.
+- [Resumen teoria Bloques 3 y 4.pdf](<Resumen teoria Bloques 3 y 4.pdf>) (14 páginas) y [versión Markdown](<Resumen teoria Bloques 3 y 4.md>).
+
 Test de teoría, sin cálculos (97 preguntas originales sacadas de las diapositivas, no de exámenes anteriores):
 
 - [test_bloques_3_4_teoria.html](test_bloques_3_4_teoria.html): versión interactiva. Descárgala y ábrela en el navegador. Tiene filtro por temas, corrección al momento con explicación e historial de fallos («Repasar falladas», «Ver mis fallos»).
