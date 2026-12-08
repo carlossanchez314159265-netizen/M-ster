@@ -1,0 +1,15 @@
+# 2º parcial
+
+## Bloques 3 y 4 (solo teoría)
+
+Apuntes del profesor:
+
+- [Bloque 3 · Viento y variables atmosféricas](<../04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf>)
+- [Bloque 4 · Corrientes y nivel del mar](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>)
+
+Test de teoría, sin cálculos (97 preguntas originales sacadas de las diapositivas, no de exámenes anteriores):
+
+- [test_bloques_3_4_teoria.html](test_bloques_3_4_teoria.html): versión interactiva. Descárgala y ábrela en el navegador. Tiene filtro por temas, corrección al momento con explicación e historial de fallos («Repasar falladas», «Ver mis fallos»).
+- [TEST_BLOQUES_3_4_TEORIA.md](TEST_BLOQUES_3_4_TEORIA.md): la misma en texto, con la solución plegada.
+
+Temas del test: física del viento · viento en superficie (perfil, estabilidad, turbulencia, promedios) · clima, datos y diseño del viento · marea astronómica · marea meteorológica y seiches · corrientes · nivel del mar en el diseño y fuentes de datos.
