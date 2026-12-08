@@ -1,0 +1,122 @@
+# Parte práctica de DEN: sacar resultados de Femap y pasarlos a Excel
+
+Material de esta carpeta:
+
+| Fichero | Qué es |
+|---|---|
+| `Examen_25-11-2024_enunciado.pdf` / `_solucion.pdf` | Control 1: depósito cilíndrico con **tapas planas** |
+| `examen_2024_deposito_tapas_planas.modfem` | Su modelo Femap (mm, eje del cilindro = **Z**, tapa en Z = 0) |
+| `Examen_ordinario_10-01-2025_y_solucion.pdf` | Ordinario: depósito con **cabezas semiesféricas**, e = 25 mm |
+| `examen_2025_cascara_cuarto.modfem` / `_360.modfem` | Sus modelos: un cuarto y completo (eje = **X**) |
+| `practica_femap_DEN.xlsx` | Hoja Excel de apoyo (la genera `generar_excel_femap.py`) |
+
+Todo va en **mm, N y MPa** (1 MPa = 1 N/mm²). El material de los modelos es *AISI Carbon Steel 1022 Hot Rolled* de la biblioteca de Femap (el «A24»). Míralo en **Model → Material → Edit** y pon su E y su μ en el Excel (el modelo de 2024 trae μ = 0,29).
+
+> No he podido abrir Femap aquí: los menús salen de la guía de Femap de la rama y de Femap 2412. Si algún nombre no coincide exactamente en tu versión, busca el equivalente en el mismo menú. Los números que doy son **teóricos** (calculados en el Excel), no leídos del modelo.
+
+---
+
+## 0. Lo primero: elegir el Output Set correcto
+
+Los modelos de 2025 guardan **dos tipos** de resultados:
+
+- **NX NASTRAN Case 1**: análisis **estático**. Es el que vale para tensiones y cambios de dimensiones.
+- **Eigenvalue 1 −10,78…** (o −7,69 / −7,90): un modo de **pandeo**. Sus desplazamientos están **normalizados** (el máximo vale 1), así que **no son milímetros**. Solo sirven para ver la forma de pandeo y el factor de carga.
+
+**F5 (View → Select) → Deformed and Contour Data… → Output Set → NX NASTRAN Case 1.**
+
+> Las capturas de la solución de enero de 2025 ponen *Output Set: Eigenvalue 1 −10.78063*. Por eso dan ΔL = −0,00644 mm y ΔR = +0,000643 mm, que no se parecen a la teoría (ΔD ≈ +0,34 mm). En tu examen usa el caso estático y compáralo con la teoría.
+
+## 1. Ver los resultados en colores (para la captura)
+
+En F5 → **Deformed and Contour Data…**:
+
+1. **Deform**: `Total Translation` o una componente (`T1`, `T2`, `T3` = desplazamiento en X, Y, Z).
+2. **Contour**: la magnitud que pidan:
+   - `Plate Top VonMises Stress` y `Plate Bot VonMises Stress`: von Mises en las dos caras de la chapa. Mira **las dos**: si son muy distintas, hay flexión.
+   - `Plate Top X Normal Stress`, `Y Normal`, `XY Shear`: componentes de la matriz de tensiones en los ejes del elemento.
+   - `Plate Top MajorPrn Stress` / `MinorPrn`: principales.
+3. La leyenda de la derecha da el máximo (arriba) y el mínimo (abajo).
+4. Para la captura que se entrega en Moodle: **File → Picture → Copy**, pégala en el Word con un texto que diga qué es.
+
+## 2. Pasar los valores a Excel (lo de «sacar un Excel»)
+
+La leyenda de colores no dice **dónde** está el máximo ni si es un pico falso. Para eso se usa una tabla:
+
+1. **Tools → Data Table** (abre el panel Data Table).
+2. **List → Output → Results to Data Table…** (o el botón *Add Output Results* del panel).
+   - Output Set: `NX NASTRAN Case 1`.
+   - Output Vectors: elige los que quieras (p. ej. `Plate Top VonMises Stress`, `Plate Bot VonMises Stress`, `T1`, `T2`, `T3`).
+   - Selecciona **todos** los elementos (para tensiones) o nodos (para desplazamientos).
+3. En el Data Table, **pincha en la cabecera de una columna** para ordenarla: el primero/último es el máximo/mínimo, con su ID.
+4. Selecciona todo (Ctrl+A), **cópialo** (Ctrl+C o el botón *Copy*) y pégalo en la hoja **`Pegar_Femap`** del Excel desde la fila 12: ID en A, valor en B (y X, Y, Z en C:E si las tienes).
+   - También puedes usar el botón *Save to File* del Data Table y abrir el fichero con Excel.
+5. El Excel te da máximo, mínimo, su ID y su posición. Con el **filtro** de arriba te quedas solo con una zona: por ejemplo, X entre 300 y 1700 mm para el centro del cilindro, **lejos de bordes y apoyos**.
+6. Para ver dónde está ese ID en el modelo: **View → Show Entities** (o el botón *Show When Selected* del Data Table), con ese elemento o nodo.
+
+**Para un solo punto:** **List → Output → Query…** y pincha el elemento o nodo. Salen todos sus resultados juntos (σx, σy, τxy, von Mises Top/Bot…). Es lo más rápido para escribir la **matriz de tensiones** en el papel.
+
+## 3. Cómo contestar cada tipo de pregunta
+
+### a) «Máximas tensiones von Mises»
+
+1. Contorno `Plate Top VonMises` y luego `Plate Bot VonMises`: apunta el máximo de cada uno.
+2. Mira dónde está. Si cae **justo en un apoyo o en un borde de simetría**, es un **punto singular** («punto duro») y no se tiene en cuenta (lo dicen las dos soluciones). Da el máximo de la zona «sana» con el filtro del Excel.
+3. Compara con la teoría (hoja `Teoria_depositos`).
+
+### b) «Matriz de tensiones en el punto de mayor tensión»
+
+1. Localiza el elemento con más von Mises (Data Table ordenado, sin puntos singulares).
+2. **Query** de ese elemento: copia `X Normal`, `Y Normal`, `XY Shear` de la cara (Top o Bot) que dé el máximo.
+3. Escríbelos en la hoja `Tension_punto`. Te da σ1, σ2, τmax y von Mises. En el papel se escribe:
+
+$$[T] = \begin{bmatrix}\sigma_x & \tau_{xy}\\ \tau_{xy} & \sigma_y\end{bmatrix}\ \text{(MPa)},\qquad \sigma_{VM} = \sqrt{\sigma_x^2+\sigma_y^2-\sigma_x\sigma_y+3\tau_{xy}^2}$$
+
+> En la solución de enero de 2025 sale [64,38 −29,7; −29,7 64,34] y escriben σVM = √(½(λ1−λ2)²) = 42 MPa. Con esos números la fórmula correcta de von Mises en tensión plana da **≈ 82 MPa** (el Excel lo trae como ejemplo). La «comprobación» que piden en el 1.4 se hace con la fórmula de arriba.
+
+### c) «Cambio de longitud y de diámetro»
+
+1. Deform `T1`, `T2`, `T3` y **Query** de los nodos que interesan.
+2. **Longitud**: desplazamiento axial del extremo (polo de la cabeza o centro de la tapa) menos el del otro extremo. Si el modelo es medio depósito con simetría, **multiplica por 2**.
+   - 2024: eje Z, así que se usa **T3**. 2025: eje X, así que se usa **T1**.
+3. **Radio**:
+   - En un nodo del cilindro situado sobre un eje (p. ej. y = 0 si el eje es X, o x = 0 si es Z), la componente perpendicular al eje del depósito ya es la radial.
+   - O crea un sistema **cilíndrico** con eje el del depósito (**Model → Coord Sys…**) y saca los desplazamientos en él (**Model → Output → Transform…**): T1 pasa a ser el radial.
+4. ΔD = 2·ΔR. Escríbelo en la hoja `Desplazamientos`.
+
+### d) «Cambio de espesor»
+
+Con elementos lámina 2D (placa o membrana) el espesor **no cambia**: Femap no lo calcula. Teóricamente es Δe = −μ·e·(σt + σl)/E ≈ −0,002 mm (hoja `Teoria_depositos`).
+
+### e) «Distorsión» en la unión tapa–cilindro (2024)
+
+El cilindro y la tapa se deforman distinto (el cilindro «se infla» y la tapa plana flecta mucho). En la unión eso obliga a que aparezcan momento y flexión local: se ve como un pico de T1/T2 y de tensiones justo en el borde. Enséñalo con un contorno de `T1` o `T2` en la unión y compara el radial del cilindro lejos y cerca del borde.
+
+## 4. Valores teóricos para comprobar (del Excel)
+
+E = 200 000 MPa, μ = 0,29, R = 1000 mm, P = 1 MPa.
+
+| | 2024 (e = 12, tapas planas) | 2025 (e = 25, semiesferas) |
+|---|---|---|
+| σ tangencial cilindro = PR/e | 83,3 MPa | 40,0 MPa |
+| σ longitudinal cilindro = PR/2e | 41,7 MPa | 20,0 MPa |
+| von Mises cilindro (lejos de bordes) | 72,2 MPa | 34,6 MPa |
+| ΔR / ΔD cilindro | +0,36 / +0,71 mm | +0,17 / +0,34 mm |
+| ΔL del cilindro (L = 2000) | +0,18 mm | +0,08 mm |
+| σ en la semiesfera = PR/2e | — | 20 MPa (vM 20 MPa) |
+| ΔR de la semiesfera | — | +0,07 mm (menos que el cilindro: flexión local en la unión) |
+| Tapa plana: σ en el borde (empotrada) / centro (apoyada) | 5 208 / 8 568 MPa | — |
+| Tapa plana: flecha centro (empotrada / apoyada) | 497 / 2 038 mm | — |
+
+- 2024: la solución da ΔR ≈ 0,36 mm (coincide), σ del cilindro lejos del borde «del orden de 100 MPa» y en la tapa unos 4 000 MPa, que cae entre empotrada y apoyada. La flecha de la tapa (930 mm) es enorme frente a 12 mm: la tapa plana es **mala solución** a esa presión, y esa es la conclusión que piden.
+- 2025: lejos de los bordes Femap debería dar ≈ 35–40 MPa de von Mises en el cilindro. Si sale algo muy distinto, revisa el Output Set y las unidades.
+
+## 5. Lista rápida para el día del examen
+
+1. Abrir el modelo → F5 → Output Set **estático** (`NX NASTRAN Case 1`).
+2. Mirar ejes: ¿el eje del depósito es X o Z? ¿Es un cuarto, la mitad o completo?
+3. Contorno von Mises Top y Bot → captura.
+4. Data Table → copiar a Excel → máximo sin puntos singulares.
+5. Query del elemento crítico → matriz [σx τxy; τxy σy] → von Mises con la fórmula.
+6. Desplazamientos de los nodos extremos → ΔL y ΔD (×2 si hay simetría).
+7. Comparar con la teoría y comentar: si coincide, el modelo vale; los picos en bordes son flexión local o singularidades.
