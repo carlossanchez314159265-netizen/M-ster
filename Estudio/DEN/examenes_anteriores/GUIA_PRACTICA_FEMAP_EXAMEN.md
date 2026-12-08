@@ -8,7 +8,11 @@ Material de esta carpeta:
 | `examen_2024_deposito_tapas_planas.modfem` | Su modelo Femap (mm, eje del cilindro = **Z**, tapa en Z = 0) |
 | `Examen_ordinario_10-01-2025_y_solucion.pdf` | Ordinario: depósito con **cabezas semiesféricas**, e = 25 mm |
 | `examen_2025_cascara_cuarto.modfem` / `_360.modfem` | Sus modelos: un cuarto y completo (eje = **X**) |
+| `Examen_control_12-12-2025_y_solucion.pdf` | Control: viga en voladizo de tubo cuadrado con modelos **1D, 2D y 3D** |
+| `Examen_extraordinario_03-07-2026_enunciado.pdf` / `_y_solucion.pdf` | Extraordinario: recipiente de sección **elíptica** con cabezas paraboloides |
 | `practica_femap_DEN.xlsx` | Hoja Excel de apoyo (la genera `generar_excel_femap.py`) |
+
+Los modelos Femap de 2025-12 y 2026-07 no están aquí: súbelos si los tienes.
 
 Todo va en **mm, N y MPa** (1 MPa = 1 N/mm²). El material de los modelos es *AISI Carbon Steel 1022 Hot Rolled* de la biblioteca de Femap (el «A24»). Míralo en **Model → Material → Edit** y pon su E y su μ en el Excel (el modelo de 2024 trae μ = 0,29).
 
@@ -111,7 +115,73 @@ E = 200 000 MPa, μ = 0,29, R = 1000 mm, P = 1 MPa.
 - 2024: la solución da ΔR ≈ 0,36 mm (coincide), σ del cilindro lejos del borde «del orden de 100 MPa» y en la tapa unos 4 000 MPa, que cae entre empotrada y apoyada. La flecha de la tapa (930 mm) es enorme frente a 12 mm: la tapa plana es **mala solución** a esa presión, y esa es la conclusión que piden.
 - 2025: lejos de los bordes Femap debería dar ≈ 35–40 MPa de von Mises en el cilindro. Si sale algo muy distinto, revisa el Output Set y las unidades.
 
-## 5. Lista rápida para el día del examen
+## 5. Controles 2025-12 y 2026-07: preguntas nuevas
+
+### Viga en voladizo 1D / 2D / 3D (control 12-12-2025)
+
+Tubo cuadrado 200 × 200 × 20 mm, L = 2000 mm, 1000 N de flexión y 1000 N de compresión en la punta. La hoja **`Viga_voladizo`** da la teoría:
+
+| | Teoría (Excel) | Solución, modelo 1D |
+|---|---|---|
+| Acortamiento N·L/(EA) | 6,94·10⁻⁴ mm | 6,84·10⁻⁴ |
+| Flecha F·L³/(3EI) | 0,169 mm | 0,1707 |
+| Giro F·L²/(2EI) | 1,27·10⁻⁴ rad | 1,522·10⁻⁴ |
+| σx en A (canto, empotramiento) = M·c/I − N/A | 2,471 MPa | 2,4712 |
+| τ en A (canto) | 0 | 0 |
+
+Cómo se contesta cada apartado con Femap:
+
+- **Vector desplazamiento en un punto:** **Query** del nodo y apunta las 6 componentes [T1, T2, T3, R1, R2, R3].
+  - En 1D toda la sección es un nodo.
+  - En 2D y 3D busca el nodo del punto A. Si no hay nodo justo ahí, se interpola con las funciones de forma.
+  - Los sólidos 3D no tienen giros: salen 0.
+- **Distribución de flectores:**
+  - En 1D Femap la da directamente: `Beam End A/B Plane1 Moment` en el contorno o el Data Table.
+  - En 2D y 3D no hay «momento» como resultado. Se reconstruye a partir de las tensiones (σ = M·y/I) o de la elástica v(x) de los nodos de la línea media.
+- **Matriz de tensiones en un punto:** **Query** del elemento.
+  - 2D: Plate X/Y Normal y XY Shear.
+  - 3D: Solid X/Y/Z Normal y XY/YZ/ZX Shear.
+  - Escríbela en la hoja **`Tension_3D`** (en 2D pon σz = τxz = τyz = 0). Te da principales y von Mises.
+- **Matriz de deformación:** en la misma hoja, con Hooke: εx = (σx − μ(σy+σz))/E… y γ = τ/G. Femap también la da directamente (`Solid X Normal Strain`…): sirve para comprobarlo.
+
+> En esa solución el von Mises del modelo 2D se da igual a σ1 = 2,0169. Con σ1 = 2,0169 y σ2 = 0,4788 la fórmula da **≈ 1,83 MPa**. El del 3D (1,6766) sí está bien.
+
+### Recipiente elíptico con cabezas paraboloides (extraordinario 03-07-2026)
+
+- Sección elíptica 1200 × 600, e = 20 mm, y cabezas de 18, 20 o 22 mm. Hay que comparar los tres modelos.
+- **Al no ser circular, la presión flecta la pared**: Femap da unos 200 MPa, muy por encima de P·R/e (≈ 30 MPa). Las fórmulas de pared delgada solo sirven para la «distorsión» (cociente de deformaciones circunferenciales cilindro/cabeza en la unión).
+- Para elegir espesor: lee von Mises en los extremos de los dos diámetros de la elipse, en el cilindro (C) y en la cabeza (P), para cada modelo. Usa el Data Table o Query. Con 22/20 mm sale el menor máximo (≈ 203–214 MPa).
+- **Matrices de tensión:** las dos de la solución se comprueban con la hoja `Tension_punto`. [47,4 65,9; 65,9 −139,3] da 68,3 / −160,2 y von Mises 203 MPa. [78,03 0,29; 0,29 −74,5] da von Mises 132 MPa.
+- **Cambios de dimensiones:** el eje del recipiente es **X** y el origen está en el centro, así que hay simetría.
+  - Ejes de la elipse: 2 × desplazamiento de los extremos de cada diámetro en la sección media (en la solución 2 × 19,3 = 38,6 y 2 × (−11,4) ≈ −22,6 mm).
+  - Longitud: 2 × desplazamiento axial de la nariz de la cabeza.
+  - En la solución la nariz da 0,394 y escriben ΔL = 0,908. 2 × 0,394 = 0,788: revisa en el modelo qué nodo usaron.
+
+## 6. Qué cae siempre (4 exámenes)
+
+**Teoría** (casi todos los años, a veces con otro número de nodos):
+
+1. Cómo se llega a [F] = [K][u] desde W_ext = W_int (derivación de `teoria_MEF_desde_cero.md`, apartado 7).
+2. Construir un término K_ij: K_ij = ∫ ᵗ([∂]N_i)[D]([∂]N_j) dv. En globales, [K]_G = ᵗ[G][K]_L[G].
+3. Orden de las funciones de forma.
+   - Viga de 2 nodos: cúbicas, M lineal, V constante.
+   - Viga de 3 nodos: quínticas, M cúbico, V cuadrático.
+   - Axil con n nodos: grado n−1.
+   - Flexión con n nodos: grado 2n−1.
+   - Triángulo de 3 nodos: lineal, con tensión constante.
+   - Triángulo de 6 nodos: cuadrático completo.
+4. Por qué [K] es singular (movimiento de sólido rígido) y cómo se arregla (apoyos: quitar filas y columnas).
+5. Fuerzas nodales equivalentes: F_k = ∫ q(x) N_k dx.
+6. Ensamblado: los bloques K_ii, K_ij, K_ji, K_jj de cada elemento se suman en la posición de sus nodos.
+
+**Práctica** (siempre un depósito o una viga con Femap):
+
+1. Cambios de longitud y diámetro (desplazamientos nodales, ×2 si hay simetría).
+2. Matriz de tensiones en el punto más cargado y comprobar von Mises.
+3. Máximo von Mises sin contar puntos singulares.
+4. Comparar con la teoría o entre variantes (espesores, modelos 1D/2D/3D) y comentar.
+
+## 7. Lista rápida para el día del examen
 
 1. Abrir el modelo → F5 → Output Set **estático** (`NX NASTRAN Case 1`).
 2. Mirar ejes: ¿el eje del depósito es X o Z? ¿Es un cuarto, la mitad o completo?

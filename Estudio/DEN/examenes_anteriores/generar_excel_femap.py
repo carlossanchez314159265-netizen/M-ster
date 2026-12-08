@@ -40,6 +40,8 @@ lineas = [
     "   Arriba salen solos el máximo, el mínimo, su ID y su posición. Cambia la zona con el filtro de radio/X si quieres.",
     "3. 'Tension_punto': escribe σx, σy, τxy de un elemento (Top y Bottom) y te da principales, τmax y von Mises.",
     "4. 'Desplazamientos': escribe los desplazamientos de los nodos extremos y te da ΔL, ΔR y ΔD.",
+    "5. 'Tension_3D': matriz 3D (o 2D con σz=τxz=τyz=0) → principales, von Mises y deformaciones por Hooke.",
+    "6. 'Viga_voladizo': teoría de la viga en voladizo de tubo cuadrado (control 12-12-2025).",
     "",
     "OJO: usa el Output Set estático 'NX NASTRAN Case 1'. Los 'Eigenvalue' son modos de pandeo:",
     "sus desplazamientos están normalizados (máximo = 1) y NO son milímetros.",
@@ -215,6 +217,91 @@ ws["A14"] = "Compara con 'Teoria_depositos' (filas ΔR, ΔD y ΔL). Si salen ór
 ws.column_dimensions["A"].width = 58
 ws.column_dimensions["B"].width = 14
 ws.column_dimensions["D"].width = 100
+
+# ----------------------------------------------------------------- Tension_3D
+ws = wb.create_sheet("Tension_3D")
+titulo(ws, "A1", "Matriz de tensiones 3D → principales, von Mises y matriz de deformación (Hooke)")
+ws["A2"] = ("Modelo 3D (sólidos): Femap da Solid X/Y/Z Normal y XY/YZ/ZX Shear. "
+            "Para 2D pon σz = τxz = τyz = 0. Precargado: punto A del modelo 3D, control 12-12-2025.")
+cabecera(ws, 4, ["Dato", "Valor", "Unidad"])
+ent3 = [("σx", 2.2501), ("σy", 0.455), ("σz", 0.7485), ("τxy", -3.48e-4), ("τxz", 0.03906), ("τyz", -0.09082),
+        ("E", 200000), ("μ", 0.29)]
+for i, (n, v) in enumerate(ent3, start=5):
+    ws.cell(row=i, column=1, value=n)
+    ws.cell(row=i, column=2, value=v).fill = AMARILLO
+    ws.cell(row=i, column=3, value="-" if n == "μ" else "MPa")
+# B5 sx, B6 sy, B7 sz, B8 txy, B9 txz, B10 tyz, B11 E, B12 mu
+calc3 = [
+    ("I1 = σx+σy+σz", "=B5+B6+B7", "MPa"),                                                    # 14
+    ("I2", "=B5*B6+B6*B7+B7*B5-B8^2-B9^2-B10^2", "MPa²"),                                   # 15
+    ("I3 = det[T]", "=B5*B6*B7+2*B8*B9*B10-B5*B10^2-B6*B9^2-B7*B8^2", "MPa³"),             # 16
+    ("p (auxiliar)", "=B14^2/9-B15/3", ""),                                                  # 17
+    ("q (auxiliar)", "=B14^3/27-B14*B15/6+B16/2", ""),                                       # 18
+    ("φ (auxiliar)", "=IF(B17<=0,0,ACOS(MAX(-1,MIN(1,B18/B17^1.5)))/3)", "rad"),            # 19
+    ("σ1", "=B14/3+2*SQRT(MAX(B17,0))*COS(B19)", "MPa"),                                    # 20
+    ("σ2", "=B14/3+2*SQRT(MAX(B17,0))*COS(B19-2*PI()/3)", "MPa"),                           # 21
+    ("σ3", "=B14/3+2*SQRT(MAX(B17,0))*COS(B19+2*PI()/3)", "MPa"),                           # 22
+    ("von Mises (componentes)", "=SQRT(0.5*((B5-B6)^2+(B6-B7)^2+(B7-B5)^2)+3*(B8^2+B9^2+B10^2))", "MPa"),  # 23
+    ("von Mises (principales, comprobación)", "=SQRT(0.5*((B20-B21)^2+(B21-B22)^2+(B22-B20)^2))", "MPa"),  # 24
+    ("τ max = (σ1−σ3)/2", "=(MAX(B20:B22)-MIN(B20:B22))/2", "MPa"),                          # 25
+    ("G = E/(2(1+μ))", "=B11/(2*(1+B12))", "MPa"),                                           # 26
+    ("εx = (σx − μ(σy+σz))/E", "=(B5-B12*(B6+B7))/B11", "-"),                                # 27
+    ("εy = (σy − μ(σx+σz))/E", "=(B6-B12*(B5+B7))/B11", "-"),
+    ("εz = (σz − μ(σx+σy))/E", "=(B7-B12*(B5+B6))/B11", "-"),
+    ("γxy = τxy/G   (εxy del tensor = γxy/2)", "=B8/B26", "-"),
+    ("γxz = τxz/G", "=B9/B26", "-"),
+    ("γyz = τyz/G", "=B10/B26", "-"),
+]
+for i, (n, f, u) in enumerate(calc3, start=14):
+    ws.cell(row=i, column=1, value=n)
+    c = ws.cell(row=i, column=2, value=f)
+    c.fill = VERDE
+    c.number_format = "0.0000" if i < 27 else "0.000E+00"
+    ws.cell(row=i, column=3, value=u)
+ws["A35"] = ("Matriz de deformación (tensor) = [[εx, γxy/2, γxz/2], [·, εy, γyz/2], [·, ·, εz]]. "
+             "En vector de Voigt se escribe con γ completo.")
+ws["A36"] = ("Ojo: en el control 12-12-2025 la solución da para el modelo 2D σVM = σ1 = 2,0169; "
+             "con σ1 = 2,0169 y σ2 = 0,4788 la fórmula da ≈ 1,83 MPa (pon σz = τxz = τyz = 0 aquí y compruébalo).")
+ws.column_dimensions["A"].width = 46
+ws.column_dimensions["B"].width = 16
+
+# --------------------------------------------------------------- Viga_voladizo
+ws = wb.create_sheet("Viga_voladizo")
+titulo(ws, "A1", "Viga en voladizo de tubo cuadrado (control 12-12-2025): teoría para comparar con 1D, 2D y 3D")
+cabecera(ws, 3, ["Dato", "Valor", "Unidad"])
+entv = [("Lado exterior b", 200, "mm"), ("Espesor t", 20, "mm"), ("Longitud L", 2000, "mm"),
+        ("Carga transversal en la punta F", 1000, "N"), ("Compresión en la punta N", 1000, "N"),
+        ("E", 200000, "MPa"), ("μ", 0.29, "-")]
+for i, (n, v, u) in enumerate(entv, start=4):
+    ws.cell(row=i, column=1, value=n)
+    ws.cell(row=i, column=2, value=v).fill = AMARILLO
+    ws.cell(row=i, column=3, value=u)
+# B4 b, B5 t, B6 L, B7 F, B8 N, B9 E, B10 mu
+calcv = [
+    ("Área A = b² − (b−2t)²", "=B4^2-(B4-2*B5)^2", "mm²"),                                   # 12
+    ("Inercia I = (b⁴ − (b−2t)⁴)/12", "=(B4^4-(B4-2*B5)^4)/12", "mm⁴"),                       # 13
+    ("Momento en el empotramiento M = F·L", "=B7*B6", "N·mm"),                                 # 14
+    ("σ Navier en el canto = M·(b/2)/I", "=B14*(B4/2)/B13", "MPa"),                            # 15
+    ("σ axil = N/A (compresión)", "=-B8/B12", "MPa"),                                         # 16
+    ("σx canto traccionado (punto A si la carga es hacia abajo)", "=B15+B16", "MPa"),         # 17
+    ("σx canto comprimido", "=-B15+B16", "MPa"),                                              # 18
+    ("Flecha en la punta = F·L³/(3EI)", "=B7*B6^3/(3*B9*B13)", "mm"),                         # 19
+    ("Giro en la punta = F·L²/(2EI)", "=B7*B6^2/(2*B9*B13)", "rad"),                         # 20
+    ("Acortamiento = N·L/(EA)", "=B8*B6/(B9*B12)", "mm"),                                    # 21
+    ("Q (momento estático de media sección)", "=B4*B4/2*B4/4-(B4-2*B5)*(B4/2-B5)*(B4/2-B5)/2", "mm³"),  # 22
+    ("τ max en el eje neutro = F·Q/(I·2t)", "=B7*B22/(B13*2*B5)", "MPa"),                     # 23
+    ("τ en el punto A (canto, Jourawski)", "=0", "MPa"),
+]
+for i, (n, f, u) in enumerate(calcv, start=12):
+    ws.cell(row=i, column=1, value=n)
+    c = ws.cell(row=i, column=2, value=f)
+    c.fill = VERDE
+    c.number_format = "0.0000E+00" if u in ("mm⁴", "N·mm", "mm³", "rad") else "0.0000"
+    ws.cell(row=i, column=3, value=u)
+ws["A26"] = ("Solución del control: 1D → δ = [−6,84e−4; 0,1707; 0; 0; 0; 1,522e−4], σx(A) = 2,4712 MPa. "
+             "Comparar con acortamiento, flecha, giro y σx de arriba.")
+ws.column_dimensions["A"].width = 58
+ws.column_dimensions["B"].width = 16
 
 salida = Path(__file__).with_name("practica_femap_DEN.xlsx")
 wb.save(salida)

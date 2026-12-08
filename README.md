@@ -4,7 +4,7 @@ Apuntes y material de la asignatura (máster). Contenido:
 
 - analisis_vibraciones.txt
 - [Teoría del MEF desde cero (apuntes de clase explicados)](Estudio/DEN/teoria_MEF_desde_cero.md)
-- [Exámenes anteriores y guía de la práctica Femap: resultados a Excel](Estudio/DEN/examenes_anteriores/GUIA_PRACTICA_FEMAP_EXAMEN.md) (con [hoja Excel de apoyo](Estudio/DEN/examenes_anteriores/practica_femap_DEN.xlsx))
+- [Exámenes anteriores (2024-2026) y guía de la práctica Femap: resultados a Excel](Estudio/DEN/examenes_anteriores/GUIA_PRACTICA_FEMAP_EXAMEN.md) (con [hoja Excel de apoyo](Estudio/DEN/examenes_anteriores/practica_femap_DEN.xlsx))
 - [Tarea MEF del submarino a 250 m (entrega 26-11-2026)](ejercicios/submarino-mef-2026/README.md): interpretación del enunciado, pasos en Femap, cálculos analíticos de comprobación y figura acotada.
 
 ## Guía práctica de Femap
