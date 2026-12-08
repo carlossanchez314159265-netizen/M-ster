@@ -20,6 +20,7 @@ AQUI = pathlib.Path(__file__).resolve().parent
 PARCIAL = AQUI.parent
 
 DOCUMENTOS = [
+    ("Militar_Supervivencia_y_Modularidad.html", "0_Militar_Supervivencia_y_Modularidad", "PICB - Militar: Supervivencia y Modularidad"),
     ("Resumen_Militar_Al_Grano.html", "1_Militar_al_grano", "PICB - Militar al grano"),
     ("Apuntes_Segundo_Parcial_PICB_Civil.html", "2_Civil_14_preguntas", "PICB - Civil: las 14 preguntas"),
     ("Apuntes_Segundo_Parcial_PICB_Militar.html", "3_Militar_completo", "PICB - Militar completo"),

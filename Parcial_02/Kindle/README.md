@@ -4,6 +4,7 @@ Las mismas notas que los PDF de `Parcial_02`, adaptadas a una pantalla pequeña:
 
 | Archivo | Qué es |
 |---|---|
+| `0_Militar_Supervivencia_y_Modularidad.epub` | **Lo que entra de militar**: Supervivencia y Modularidad, con preguntas de desarrollo respondidas |
 | `1_Militar_al_grano.epub` | Parte militar, lo mínimo (versión de 4 páginas) |
 | `2_Civil_14_preguntas.epub` | Las 14 preguntas de la parte civil |
 | `3_Militar_completo.epub` | Parte militar completa, para consultar |

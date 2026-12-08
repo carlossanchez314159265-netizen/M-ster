@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>PICB - Militar: Supervivencia y Modularidad</title>
+<style>
+  @page { size: Letter; margin: 1.7cm 2cm; }
+  body { font-family: "Caladea", "DejaVu Serif", serif; font-size: 10.5pt; line-height: 1.4; color: #111; }
+  h1 { font-family: "Caladea", serif; font-size: 20pt; color: #1f3a5f; margin: 0 0 4px; }
+  h2 { font-family: "Carlito", sans-serif; font-size: 14pt; color: #fff; background: #2e5b8a; padding: 2px 10px; margin: 16px 0 6px; break-after: avoid; }
+  h3 { font-family: "Carlito", sans-serif; font-size: 12pt; color: #2e5b8a; margin: 10px 0 2px; break-after: avoid; }
+  p { margin: 2px 0 5px; }
+  ul, ol { margin: 2px 0 6px; padding-left: 20px; }
+  li { margin: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 5px 0 7px; font-size: 9.8pt; }
+  tr { break-inside: avoid; }
+  th { background: #dbe8f5; text-align: left; }
+  th, td { border: 1px solid #333; padding: 1px 5px; vertical-align: top; }
+  thead { display: table-header-group; }
+  .mem { background: #e8f1e1; color: #2f5d1c; font-weight: bold; padding: 3px 10px; margin: 5px 0; break-inside: avoid; }
+  .exam { background: #dbe8f5; color: #1f3a5f; font-weight: bold; padding: 2px 10px; margin: 6px 0 2px; font-size: 9.5pt; break-after: avoid; }
+  .aviso { background: #fdf0d2; color: #7a4a06; font-weight: bold; padding: 4px 10px; margin: 6px 0; }
+  .sub { color: #555; margin-bottom: 8px; }
+  .formula { text-align: center; font-size: 13pt; font-weight: bold; margin: 6px 0; }
+  .bloque { break-inside: avoid; }
+  .resp { margin: 0 0 6px 0; }
+</style>
+</head>
+<body>
+
+<h1>PICB · Militar: SUPERVIVENCIA y MODULARIDAD</h1>
+<p class="sub">Solo lo que entra de la parte militar. Primero <b>Supervivencia</b> (más peso), después <b>Modularidad</b>, y al final las <b>preguntas de desarrollo con respuesta corta</b>. Si vas justo de tiempo, aprende las líneas verdes y las respuestas del final.</p>
+
+<!-- ============================================ -->
+<h2>1. SUPERVIVENCIA</h2>
+<div class="mem">Un buque de guerra = LETALIDAD (atacar) + SUPERVIVENCIA (aguantar)</div>
+
+<h3>Definiciones</h3>
+<table>
+  <tr><th>Concepto</th><th>Definición</th><th>Símbolo</th></tr>
+  <tr><td><b>Supervivencia</b></td><td>Capacidad del buque de <b>evitar o soportar</b> la acción hostil del enemigo.</td><td>P<sub>S</sub></td></tr>
+  <tr><td><b>Destructibilidad</b></td><td>Facilidad con la que el buque puede ser destruido.</td><td>P<sub>K</sub></td></tr>
+  <tr><td><b>Susceptibilidad</b></td><td>Incapacidad de evitar un impacto: probabilidad de <b>recibir un impacto</b> (ser detectado, localizado, identificado, seguido y alcanzado). Depende de las firmas.</td><td>P<sub>H</sub></td></tr>
+  <tr><td><b>Vulnerabilidad</b></td><td>Probabilidad de ser <b>destruido una vez recibido</b> el impacto.</td><td>P<sub>K/H</sub></td></tr>
+  <tr><td><b>Recuperabilidad</b></td><td>Probabilidad de que buque y dotación <b>restauren las capacidades</b> tras el daño.</td><td>P<sub>R</sub></td></tr>
+</table>
+<div class="formula">P<sub>S</sub> = 1 − P<sub>K</sub> = 1 − P<sub>H</sub> × P<sub>K/H</sub></div>
+<div class="formula">Con recuperabilidad: P<sub>S</sub> = 1 − P<sub>K</sub> × (1 − P<sub>R</sub>)</div>
+<div class="mem">EVITAR = susceptibilidad · SOPORTAR = vulnerabilidad · RECUPERAR = recuperabilidad · si falla todo → ABANDONO</div>
+<p><b>Objetivo</b>: subir P<sub>S</sub>, es decir, bajar P<sub>K</sub> reduciendo la susceptibilidad y/o la vulnerabilidad.</p>
+
+<h3>Ideas que hay que saber explicar</h3>
+<ul>
+  <li><b>¿Por qué probabilidades?</b> Porque el resultado depende de muchas variables inciertas (amenaza, punto de impacto, estado del buque). Por eso se <b>simula con Montecarlo</b> (método estadístico no determinista): modelo → simulación de susceptibilidad, vulnerabilidad y recuperabilidad → P<sub>S</sub>.</li>
+  <li><b>No existe el buque invisible</b> (P<sub>H</sub> = 0; ej. Sea Shadow) <b>ni el invulnerable</b> (P<sub>K/H</sub> = 0; ej. Bismarck).</li>
+  <li><b>Entorno hostil</b>: la supervivencia solo tiene sentido frente a un enemigo y una amenaza concretos.</li>
+  <li><b>Objetivos contrapuestos</b>: más supervivencia choca con movilidad y flotabilidad (más blindaje = más peso).</li>
+  <li><b>Curva de capacidad tras un ataque</b>: 100 % → ataque → caída por efectos <b>primarios</b> y luego <b>secundarios</b> (vulnerabilidad) → <b>control de daños</b> → restablecimiento parcial (ej. 85 %) (recuperabilidad). Si no se recupera: abandono.</li>
+</ul>
+
+<h3>Requisitos de supervivencia y amenaza</h3>
+<ul>
+  <li>«El buque sobrevivirá siempre» (P<sub>S</sub> = 1) <b>no vale</b>: hay que asumir desde el inicio del proyecto que el buque será alcanzado.</li>
+  <li>Un requisito bien escrito tiene <b>amenaza definida + valor mínimo (A) + valor deseable (B)</b>. Ejemplos: «ante un misil antibuque [definido], la probabilidad de perder el buque será como mínimo A, deseable B»; «se mantendrá la capacidad AAW»; «ante una mina con factor de choque SFI = X a A pies, sin degradación del casco»; «sobrevivirá el A % de la dotación».</li>
+  <li><b>Definir la amenaza</b> = fijar el arma de referencia con la que se diseña. Ej. para blindaje: <b>12,7 mm NATO ball disparado a 200 m, 771 m/s</b>.</li>
+  <li>Normativa: <b>ANEP-77 (Naval Ship Code, NSC)</b>, el equivalente al SOLAS para buques de guerra; ANEP-43; sociedades de clasificación con notaciones militares (ej. 100 A1 NS2 Frigate SA1).</li>
+  <li>Las notaciones militares tratan sobre todo la vulnerabilidad (estructura). <b>Las reglas de clase NO certifican firmas.</b></li>
+</ul>
+
+<h3>Susceptibilidad: las 7 firmas</h3>
+<p>Cuanto más fácil es detectar el buque, mayor es su susceptibilidad. Idea general para reducir cualquier firma: <b>menos contraste con el fondo, o absorber o filtrar la energía</b>.</p>
+<div class="mem">VISUAL · RADAR · INFRARROJA · MAGNÉTICA · ACÚSTICA · ELÉCTRICA · PRESIÓN</div>
+<table>
+  <tr><th>Firma</th><th>Qué es / de dónde sale</th><th>Cómo se reduce</th></tr>
+  <tr><td><b>Radar (RCS)</b></td><td>Energía que el buque refleja hacia el radar. Depende de la <b>geometría</b> (superficies perpendiculares al haz, salientes), los <b>materiales</b> y la <b>frecuencia</b> (bandas X, S, L). Fragata de 103 m: 5000-100 000 m². Se simula (ANSYS, CADRCS) y se mide en polígono.</td><td><b>Shaping</b> (formas), <b>RAM</b> (material absorbente), cancelación <b>pasiva</b> y <b>activa</b>.</td></tr>
+  <tr><td><b>Infrarroja</b></td><td>La usan los <b>misiles antibuque con buscador IR</b>. Internas: <b>exhaustaciones 300-400 °C</b>, casco a +10 °C (pero con mucha superficie), mástiles calentados por los gases (<b>impingement</b>), armas. Externas: sol, reflejos del agua y del cielo. El <b>penacho</b> (CO<sub>2</sub> a 4,1-4,6 μm) se ve a ~10 km. Lo que cuenta es el <b>contraste</b> con el fondo (CRI).</td><td><b>IRSS</b> (enfriar los gases), aislamiento (25 mm de lana de roca), ventilación (locales &lt; 50 °C, &lt; 5 °C sobre el exterior), <b>Active Hull Cooling</b>. Pinturas LSA: eficacia limitada.</td></tr>
+  <tr><td><b>Magnética</b></td><td>Perturbación del campo terrestre (35 000-52 000 nT) por el acero del casco, <b>magnetizado en el astillero</b>, y los equipos eléctricos. La usan las <b>minas magnéticas</b>; es una «huella dactilar» del buque. Objetivo: anomalía ≤ <b>600 nT</b>. El buque se mide como un dipolo.</td><td><b>Deperming</b>: desmagnetización global con un cable alrededor (500-1500 A/m). <b>Wiping</b>: una bobina barre el puntal. <b>Degaussing</b>: bobinas fijas a bordo, V (magnetismo vertical), L (longitudinal), T (transversal).</td></tr>
+  <tr><td><b>Acústica</b></td><td>Ruido radiado: maquinaria propulsora y auxiliar, hélice (<b>paso de pala, cavitación</b>) y ruido hidrodinámico. Se analiza con la FFT (espectro), en dB, y se mide en polígono acústico.</td><td>Evitar la transmisión a la estructura (<b>soportado elástico</b>, conexiones flexibles, buenos polines) y <b>evitar la cavitación</b>.</td></tr>
+  <tr><td><b>Eléctrica</b></td><td>Campos eléctricos y electromagnéticos: <b>protección catódica</b> (ánodos, ICCP), generación, propulsión eléctrica y <b>corrientes galvánicas</b>.</td><td><b>Apantallamiento</b> capacitivo (conductores Cu/Al, puesta a masa) e inductivo (alta permeabilidad, bucles pequeños).</td></tr>
+  <tr><td><b>Presión</b></td><td>Variación de presión en el agua al pasar el buque. La usan algunas <b>minas</b>.</td><td>Se evalúa con <b>CFD</b> (succión, sobrepresión).</td></tr>
+  <tr><td><b>Visual</b></td><td>Silueta, tamaño y contraste.</td><td>-</td></tr>
+</table>
+<div class="mem">DEPERMING = global, en tierra · WIPING = bobina que barre · DEGAUSSING = bobinas a bordo V-L-T</div>
+
+<h3>Vulnerabilidad: aguantar el golpe</h3>
+<p>Consecuencias de un impacto: <b>fuego, inundación y daño estructural</b>.</p>
+<ul>
+  <li><b>Redundancia</b>: duplicar funciones críticas (radar A y radar B; misil y cañón para AAW) para que la función siga tras un impacto. Se analiza <b>pronto y a nivel funcional</b>.</li>
+  <li><b>Separación</b>: alejar físicamente lo redundante para que <b>un solo impacto no se lleve las dos ramas</b>. Se analiza pronto, en la disposición general.</li>
+  <li><b>PMR</b>: con un fallo simple conserva ≥ 50 % de la propulsión y de sus sistemas. <b>PMR*</b>: lo mismo y además en <b>compartimentos separados</b> (fallo simple = perder una cámara de máquinas).</li>
+  <li><b>Subdivisión</b>, estanqueidad y control de daños para que el daño no progrese.</li>
+  <li><b>Blindaje</b> de espacios vitales frente a proyectiles y fragmentos (incluidos drones): <b>aceros balísticos</b> (Armox, Ramor; a más dureza, más velocidad de impacto resistida) y <b>cerámicos</b> (ligeros, aguantan bien la temperatura).</li>
+  <li><b>CPS</b> (protección colectiva NBQ): lo esencial son los <b>filtros</b>.</li>
+</ul>
+<div class="mem">REDUNDANCIA = tener dos · SEPARACIÓN = que un impacto no se lleve los dos</div>
+
+<h3>Choque y whipping</h3>
+<ul>
+  <li>Efectos del choque: rotura de lo frágil, deformación de lo dúctil, <b>fatiga</b> por choques repetidos, daños que se acumulan, menor fiabilidad.</li>
+  <li>Pruebas: <b>lightweight</b> (&lt; 550 lb), <b>medium weight</b> (&lt; 7400 lb), <b>heavyweight</b> (plataforma flotante).</li>
+  <li><b>Grado A</b>: equipos esenciales para la seguridad y el combate. <b>Grado B</b>: no esenciales, pero peligrosos para las personas si se rompen.</li>
+  <li><b>Clase I</b>: aguanta sin soportado elástico. <b>Clase II</b>: necesita soportado elástico. <b>Clase III</b>: puede usarse como I o II.</li>
+  <li><b>Whipping</b>: respuesta transitoria hidroelástica (vibración) del casco ante <b>slamming</b> (golpe de ola en el fondo), <b>green water</b> (agua embarcada sobre el castillo) o una <b>explosión submarina</b>. Puede dar esfuerzos como el momento flector de la ola y produce fatiga.</li>
+</ul>
+<div class="mem">GRADO = importancia (A esencial / B peligroso) · CLASE = soporte elástico (I no / II sí / III ambos)</div>
+
+<h3>Recuperabilidad</h3>
+<p>Capacidad de restablecer funciones tras el daño: <b>control de daños</b> y <b>seguridad interior</b> (incendios, inundaciones). Es el último escalón antes del abandono.</p>
+
+<!-- ============================================ -->
+<h2>2. MODULARIDAD</h2>
+<div class="mem">Escenarios impredecibles → el buque debe ADAPTARSE → MÁRGENES de crecimiento + MÓDULOS/PAQUETES de misión + INTERFACES estables</div>
+
+<h3>Por qué hace falta (nuevas tendencias)</h3>
+<p>Drones (USV, UUV, UAV) y flotas híbridas, IA, operaciones multidominio, protección de cables y gasoductos submarinos, misiles hipersónicos, armas láser, Ártico. Los escenarios cambian más rápido que la vida del buque (30 años). <b>Impacto en el barco</b>: más generación eléctrica, refrigeración, comunicaciones y espacio. Ejemplo: los buques de los 80, pensados para la Guerra Fría, acabaron en ataque a tierra (Irak, Balcanes, Afganistán).</p>
+
+<h3>Conceptos</h3>
+<table>
+  <tr><th>Concepto</th><th>Definición</th></tr>
+  <tr><td><b>Adaptabilidad</b></td><td>Poder adaptarse a nuevas condiciones. Engloba modularidad y flexibilidad.</td></tr>
+  <tr><td><b>Flexibilidad</b></td><td>Poder modificarse para un nuevo uso (adaptarse a misiones futuras mediante modernizaciones).</td></tr>
+  <tr><td><b>Modularidad</b></td><td>Dividir un sistema complejo en <b>módulos</b> independientes con funciones definidas, que se diseñan, construyen, sustituyen, actualizan y prueban casi por separado, unidos por <b>interfaces estables y estandarizadas</b>.</td></tr>
+  <tr><td><b>Módulo de misión</b></td><td>Instalación modular que da una nueva capacidad y se puede pasar de un buque a otro.</td></tr>
+  <tr><td><b>Paquete de misión</b></td><td>Conjunto autónomo e intercambiable de equipos, sensores, software, herramientas, comunicaciones, repuestos y a veces personal y drones, que da una capacidad concreta. Se monta o quita en <b>horas o días, sin astillero</b> (ej. LCS).</td></tr>
+  <tr><td><b>Espacio multimisión</b></td><td>Espacio reconfigurable para varios usos (Juan Carlos I, Absalon). <b>Espacio flexible</b> (USS Ford): mamparos no estructurales sobre guías y conexiones estándar de energía, ventilación y red.</td></tr>
+  <tr><td><b>Comunalidad</b></td><td>Mismos equipos, hardware y software en varios buques (SICP de propulsión, SCOMBA de combate).</td></tr>
+</table>
+<div class="mem">Doerry: «La modularidad se habilita con INTERFACES ESTABLES. Las interfaces, no los módulos, determinan si un buque puede adaptarse.»</div>
+
+<h3>Márgenes de crecimiento (para poder modernizar)</h3>
+<div class="mem">PESO Y ESTABILIDAD · ESPACIO · POTENCIA ELÉCTRICA · REFRIGERACIÓN · CAPACIDAD DIGITAL</div>
+<p>Las modernizaciones de media vida que salieron bien (<b>Arleigh Burke, F-100, ANZAC</b>) fueron posibles porque se <b>reservó margen desde el diseño</b>. Sin margen, la modernización es carísima o imposible y se acorta la vida del buque.</p>
+<table>
+  <tr><th>Medida</th><th>Qué prever (en una línea)</th></tr>
+  <tr><td>1. Peso y estabilidad</td><td>Reservar <b>5-15 % del desplazamiento</b>, peso alto y momento adrizante (llegarán radares, EW, lanzadores...).</td></tr>
+  <tr><td>2. Espacio</td><td>Compartimentos vacíos, racks, <b>growth spaces, mission bays, flex spaces</b> (Type 26, F-110).</td></tr>
+  <tr><td>3. Potencia eléctrica</td><td>Históricamente el gran limitador (radar AESA y láser de varios MW): <b>20-40 % de margen de generación</b>.</td></tr>
+  <tr><td>4. Refrigeración</td><td>Muchas veces el límite real es <b>disipar el calor</b>: agua fría y chillers sobredimensionados.</td></tr>
+  <tr><td>5. Arquitectura abierta</td><td><b>La medida más rentable</b>: nada cerrado ni propietario; permite cambiar radares, misiles y drones.</td></tr>
+  <tr><td>6. Infraestructura digital</td><td>Fibra, Ethernet militar, troncales con hueco (recablear es de lo más caro).</td></tr>
+  <tr><td>7. Modularidad y estandarización</td><td>Interfaces normalizadas, consolas y armarios estándar: <b>«remove and replace»</b>.</td></tr>
+  <tr><td>8. Reservas estructurales</td><td>Refuerzos y puntos de fijación previstos para mástiles y VLS futuros.</td></tr>
+  <tr><td>9. Armamento futuro</td><td>Lanzadores estándar <b>Mk-41</b> e interfaces abiertas con el sistema de combate.</td></tr>
+  <tr><td>10. Firma y supervivencia</td><td>Que modernizar no empeore las firmas: sitio para antenas, márgenes EMC.</td></tr>
+  <tr><td>11. Tecnologías disruptivas</td><td>Reservar energía, procesamiento, ancho de banda y espacios para drones, IA y láser.</td></tr>
+</table>
+
+<h3>Ventajas</h3>
+<ul>
+  <li><b>Adaptar la misión</b> cambiando módulos (ASW, MCM, superficie).</li>
+  <li><b>Menor coste del ciclo de vida</b>: mejoras más sencillas, menos tiempo parado.</li>
+  <li><b>Insertar tecnología futura</b> con facilidad.</li>
+  <li><b>Construcción más eficiente</b>: bloques prefabricados y casco común para varias versiones.</li>
+</ul>
+<p><b>Pega</b>: complica la estructura y la integración, choca con las restricciones <b>SWaP-C</b> (tamaño, peso, potencia y coste), con la logística y con la doctrina. <b>No es una solución universal.</b></p>
+
+<h3>Qué funciona como módulo y qué no</h3>
+<table>
+  <tr><th>Idoneidad</th><th>Módulos</th><th>Por qué</th></tr>
+  <tr><td>Muy buena</td><td>Minas (MCM), inteligencia (ISR), drones (UxV), fuerzas especiales, ayuda humanitaria</td><td>Van en contenedor o fuera del buque, con pocas interfaces</td></tr>
+  <tr><td>Buena</td><td>Superficie (SUW)</td><td>Interfaces sencillas (ej. StanFlex Harpoon)</td></tr>
+  <tr><td>Limitada</td><td>Antisubmarina (ASW), antiaérea (AAW)</td><td>Necesitan integrarse con el casco (acústica) o con los sensores del buque</td></tr>
+  <tr><td>No es módulo</td><td>Propulsión, sonar de casco, sistema de combate central, generación eléctrica</td><td>Son modularidad <b>de plataforma</b>, no de misión</td></tr>
+</table>
+<div class="mem">Cuanto MENOS integrado con el buque (en contenedor, fuera de borda), MEJOR funciona como módulo</div>
+
+<h3>Ejemplos</h3>
+<table>
+  <tr><th>Buque</th><th>Qué recordar</th></tr>
+  <tr><td>Flyvefisken (Dinamarca)</td><td>Módulos <b>StanFlex</b> en contenedor, cambiados en horas con grúa. Primeros combatientes modulares con éxito.</td></tr>
+  <tr><td>Absalon / Iver Huitfeldt</td><td>StanFlex ampliado y grandes cubiertas de misión.</td></tr>
+  <tr><td>LCS (EE. UU.)</td><td>Paquetes de misión (MCM, SUW, ASW) sobre un casco común. Ambicioso, pero limitado en la práctica.</td></tr>
+  <tr><td>MEKO (Alemania)</td><td>Mismo casco con distintos sistemas de combate según el país.</td></tr>
+  <tr><td>Type 31 (RU)</td><td>Bahía de misión para hasta 6 contenedores de 20 pies.</td></tr>
+  <tr><td>BAM (España)</td><td><b>Plataforma común</b> con variantes (patrullero, hidrográfico, inteligencia, buceo...).</td></tr>
+  <tr><td>LHD Juan Carlos I</td><td>Multimisión: anfibio, proyección estratégica, portaaeronaves y ayuda humanitaria.</td></tr>
+  <tr><td>Arleigh Burke / Spruance</td><td>VLS para cualquier misil / casco más grande de lo necesario (base de los Ticonderoga).</td></tr>
+</table>
+
+<!-- ============================================ -->
+<h2>3. PREGUNTAS DE DESARROLLO: RESPUESTA CORTA</h2>
+<div class="aviso">Las 10 de supervivencia son las de PREGUNTAS_DESARROLLO_PACO.pdf. Las de modularidad las he redactado yo a partir de la presentación; no son de exámenes anteriores.</div>
+
+<div class="bloque"><h3>1. Define susceptibilidad</h3>
+<p class="resp">Probabilidad de que el buque reciba un impacto: que sea detectado, localizado, identificado, seguido y alcanzado (P<sub>H</sub>). Depende de las firmas. Reducirla es evitar que te encuentren o que te fijen como blanco.</p></div>
+<div class="bloque"><h3>2. Tipos de firmas</h3>
+<p class="resp">Visual, radar (RCS), infrarroja, magnética, acústica, eléctrica y de presión (ver tabla).</p></div>
+<div class="bloque"><h3>3. Soluciones para mejorar las firmas</h3>
+<p class="resp">Radar: shaping, RAM, cancelación activa y pasiva. IR: IRSS en exhaustaciones, aislamiento, ventilación, Active Hull Cooling. Magnética: deperming, wiping, degaussing. Acústica: soportado elástico y evitar la cavitación. Eléctrica: apantallamiento y puesta a masa.</p></div>
+<div class="bloque"><h3>4. ¿Cómo se define la amenaza?</h3>
+<p class="resp">Fijando un arma o proyectil de referencia contra el que se diseña (el «caso base» de daño). Ej.: 12,7 mm NATO ball a 200 m y 771 m/s para dimensionar el blindaje.</p></div>
+<div class="bloque"><h3>5. ¿Qué es el NSC?</h3>
+<p class="resp">Naval Ship Code (ANEP-77): marco normativo de seguridad para buques militares, equivalente al SOLAS (estabilidad, subdivisión, incendios, maquinaria, electricidad). Da una seguridad equivalente a la civil sin comprometer la capacidad militar.</p></div>
+<div class="bloque"><h3>6. Define vulnerabilidad</h3>
+<p class="resp">Probabilidad de que, una vez recibido el impacto, el buque quede destruido o pierda su misión (P<sub>K/H</sub>). Consecuencias: fuego, inundación y daño estructural.</p></div>
+<div class="bloque"><h3>7. ¿Cómo mejorarías la vulnerabilidad?</h3>
+<p class="resp">Haciendo que el buque aguante el golpe: redundancia de sistemas críticos, separación física de lo redundante (PMR*), subdivisión y estanqueidad, blindaje de espacios vitales frente a la amenaza definida y control de daños.</p></div>
+<div class="bloque"><h3>8. Relación entre susceptibilidad, vulnerabilidad y supervivencia</h3>
+<p class="resp">P<sub>S</sub> = 1 − P<sub>H</sub> × P<sub>K/H</sub>. Si te detectan menos (baja P<sub>H</sub>) o aguantas mejor (baja P<sub>K/H</sub>), sube la supervivencia.</p></div>
+<div class="bloque"><h3>9. Papel de la redundancia</h3>
+<p class="resp">Aumenta la probabilidad de que una función siga funcionando tras un impacto. Se analiza desde fases tempranas y a nivel funcional, y siempre junto con la separación física. Es un pilar de la vulnerabilidad.</p></div>
+<div class="bloque"><h3>10. ¿Qué genera más firma infrarroja?</h3>
+<p class="resp">Las exhaustaciones (300-400 °C), el casco (solo +10 °C, pero con mucha superficie), los mástiles calentados por los gases (impingement), los motores y generadores, y las armas y equipos de cubierta.</p></div>
+<div class="bloque"><h3>11. ¿Qué es la modularidad? ¿Qué dice Doerry?</h3>
+<p class="resp">Dividir el buque en módulos independientes, con funciones definidas y unidos por interfaces estables y estándar, que se pueden cambiar o actualizar sin rehacer el resto. Doerry: son las interfaces, no los módulos, las que deciden si un buque puede adaptarse.</p></div>
+<div class="bloque"><h3>12. ¿En qué hay que dejar margen para modernizar?</h3>
+<p class="resp">En peso y estabilidad (5-15 % del desplazamiento), espacio, potencia eléctrica (20-40 %), refrigeración y capacidad digital. Además: arquitectura abierta (la medida más rentable), reservas estructurales y lanzadores estándar (Mk-41). Gracias a eso salieron bien las MLU de Arleigh Burke y F-100.</p></div>
+<div class="bloque"><h3>13. Diferencia entre módulo y paquete de misión</h3>
+<p class="resp">El módulo es la instalación física intercambiable. El paquete de misión es el conjunto completo para una capacidad (equipos, software, herramientas, comunicaciones, repuestos, a veces personal y drones) y se monta en horas o días sin astillero.</p></div>
+<div class="bloque"><h3>14. ¿Qué misiones se prestan a la modularidad y cuáles no?</h3>
+<p class="resp">Bien: MCM, ISR, drones, fuerzas especiales y ayuda humanitaria (en contenedor, pocas interfaces). Limitadas: ASW y AAW (necesitan integrarse con el casco y los sensores). No son módulos: propulsión, sonar de casco, sistema de combate central y generación eléctrica.</p></div>
+<div class="bloque"><h3>15. Ventajas e inconvenientes de la modularidad</h3>
+<p class="resp">Ventajas: cambiar de misión, menor coste del ciclo de vida, insertar tecnología y construir más eficientemente. Inconvenientes: complejidad estructural y de integración, restricciones SWaP-C, coste, logística y doctrina. No es universal.</p></div>
+
+<h2>Chuleta final</h2>
+<div class="mem">P<sub>S</sub> = 1 − P<sub>H</sub>·P<sub>K/H</sub> · evitar / soportar / recuperar · Montecarlo · ni invisible ni invulnerable</div>
+<div class="mem">7 firmas · IR: exhaustaciones 300-400 °C → IRSS · magnética: deperming / wiping / degaussing V-L-T</div>
+<div class="mem">Vulnerabilidad: redundancia + separación (PMR*) · blindaje (12,7 mm a 200 m) · choque: grados A/B, clases I/II/III · whipping</div>
+<div class="mem">Modularidad: interfaces estables (Doerry) · 5 márgenes · arquitectura abierta · MCM/ISR/UxV sí, sistema de combate principal no</div>
+
+<script>
+document.querySelectorAll('table').forEach(t=>{const r=t.rows[0]; if(r && r.cells[0].tagName==='TH'){const h=t.createTHead(); h.appendChild(r);}});
+</script>
+</body>
+</html>

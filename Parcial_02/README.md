@@ -10,6 +10,7 @@
 
 ## Parte militar
 
+- **De la parte militar solo entran Supervivencia y Modularidad.** [Militar_Supervivencia_y_Modularidad.pdf](Militar_Supervivencia_y_Modularidad.pdf): solo esos dos temas en 7 páginas, con 15 preguntas de desarrollo respondidas en pocas líneas (las 10 de Paco y 5 de modularidad). **Es el que hay que estudiar.** El .html es la fuente del PDF.
 - [Resumen_Militar_Al_Grano.pdf](Resumen_Militar_Al_Grano.pdf): **lo mínimo para el examen en 4 páginas**, ordenado por prioridad (supervivencia primero), con respuestas cortas y líneas verdes para memorizar. El .html es la fuente del PDF.
 - Apuntes_Segundo_Parcial_PICB_Militar.pdf: apuntes de estudio sacados de las presentaciones de `Apuntes_Militar` (el .html es la fuente del PDF)
 - PREGUNTAS_DESARROLLO_PACO.pdf: preguntas de desarrollo de supervivencia (susceptibilidad, firmas, vulnerabilidad, redundancia...)
