@@ -26,6 +26,7 @@ Al final de la chuleta (sección 6) hay un **mapa de ejercicios**: qué seccione
 
 - **1.10**: dibujar la función antes de buscar raíces (plantilla con ejes), por qué se resta el valor objetivo y el caso del alcance $f(\theta)=R$ (AE05 Ej. 2).
 - **1.11**: AE05 Ej. 2 (proyectil) resuelto entero y explicado paso a paso: reescribir, dibujar, por qué se resta el 80, cuándo no se puede usar bisección, $v_0 = 40$ y $\theta(v_0)$.
+- **2.10**: AE06 Ej. 4 (paracaidista con $\dot y^2$) resuelto entero: primer orden con término no lineal, velocidad terminal, figuras separadas y evento «llega al suelo».
 - **3.7**: BVP con parámetro: tabla de condiciones de contorno (enunciado → residuo → índice) y varios valores del parámetro en un bucle (viga del AE07 Ej. 1).
 
 ## Añadido de la chuleta de un compañero (`chuleta_ALZE.ipynb`)
