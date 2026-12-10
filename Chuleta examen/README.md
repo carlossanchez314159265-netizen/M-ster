@@ -16,8 +16,9 @@ Explicación paso a paso de los cuatro tipos de ejercicio de la Sección 2 del c
 
 Cada tema tiene receta, teoría para justificar en las celdas Markdown, plantilla de código y el ejemplo resuelto. Al final hay una lista de trampas típicas.
 
-- `chuleta_seccion2.ipynb`: notebook ejecutado; el código se puede copiar y pegar en el examen.
-- `chuleta_seccion2.pdf`: la misma chuleta en PDF para imprimir.
+- `chuleta_definitiva_segunda_parte.ipynb`: notebook ejecutado; el código se puede copiar y pegar en el examen.
+- `chuleta_definitiva_segunda_parte.pdf`: la misma chuleta en PDF para imprimir.
+- `chuleta_definitiva_segunda_parte.py`: la misma chuleta como script de Python (se ejecuta de principio a fin sin errores).
 
 Los ejemplos resueltos se han comprobado con las soluciones analíticas (r* = 2GM/v0², v = v_t·tanh(t/T), el perfil en cosh de la aleta, y las de los ejemplos de 2.6, 3.5 y 4.4 a 4.7).
 
