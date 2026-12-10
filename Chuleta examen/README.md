@@ -24,6 +24,7 @@ Los ejemplos resueltos se han comprobado con las soluciones analíticas (r* = 2G
 
 Al final de la chuleta (sección 6) hay un **mapa de ejercicios**: qué secciones usar en cada ejercicio de los notebooks del repositorio. Incluye también `0.1 Python básico` (`if`, `for`, `while`).
 
+- **0.0**: árbol de decisión (al principio): según el tipo de problema y el apartado, qué sección y qué código usar, más una tabla de pistas del enunciado.
 - **1.10**: dibujar la función antes de buscar raíces (plantilla con ejes), por qué se resta el valor objetivo y el caso del alcance $f(\theta)=R$ (AE05 Ej. 2).
 - **1.11**: AE05 Ej. 2 (proyectil) resuelto entero y explicado paso a paso: reescribir, dibujar, por qué se resta el 80, cuándo no se puede usar bisección, $v_0 = 40$ y $\theta(v_0)$.
 - **2.10**: AE06 Ej. 4 (paracaidista con $\dot y^2$) resuelto entero: primer orden con término no lineal, velocidad terminal, figuras separadas y evento «llega al suelo».
