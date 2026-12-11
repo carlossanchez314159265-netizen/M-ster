@@ -2,7 +2,9 @@
 
 Apuntes y material de la asignatura (máster).
 
-**Por dónde empezar:** la carpeta [`parcial 1/`](<parcial 1/>) tiene el plan día a día del 1er parcial (28/10), en el orden en que hay que estudiar, con enlaces a todo el material.
+**2º parcial, por dónde empezar:** [`parcial 2/00 - Plan de estudio 2o parcial.md`](<parcial 2/00 - Plan de estudio 2o parcial.md>), plan por sesiones (no hace falta estudiar todos los días) con enlaces a lo que toca en cada una, preguntas de teoría de 3 a 5 líneas con respuesta y problemas de propagación y geotecnia resueltos.
+
+**1er parcial:** la carpeta [`parcial 1/`](<parcial 1/>) tiene el plan día a día del 1er parcial (28/10), en el orden en que hay que estudiar, con enlaces a todo el material.
 
 **Ejercicios resueltos y formulario:** [`parcial 1/10 - Ejercicios resueltos (todos).pdf`](<parcial 1/10 - Ejercicios resueltos (todos).pdf>) (todos los ejercicios del material, explicados desde cero, + los exámenes resueltos como anexo) y [`parcial 1/11 - Formulario 1er parcial.pdf`](<parcial 1/11 - Formulario 1er parcial.pdf>).
 
@@ -35,7 +37,8 @@ Contenido:
 - ejercicios-teoria-de-ondas/Ejercicio_5 - Teoria de ondas.pdf
 - 04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf
 - 05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf
-- parcial 2/ (test de teoría de los Bloques 3 y 4)
+- parcial 2/ (plan de estudio del 2º parcial, resumen y test de teoría de los Bloques 3 y 4)
+- 06-geotecnia/apuntes/ (fotos de los apuntes de clase de geotecnia)
 - parcial 1/ (plan general + un archivo por día, numerados en orden de estudio)
 - "02-mecanica-de-ondas/audios/Guion audio Dia 2b - Sabado - Trayectorias, estacionarias y grupos.md"
 - scripts/resumenes/ (generadores de los resúmenes en PDF; cada ecuación lleva su leyenda de términos)

@@ -1,5 +1,7 @@
 # 2º parcial
 
+**Empieza por el [plan de estudio](<00 - Plan de estudio 2o parcial.md>):** sesiones en orden, cada una con lo que hay que leer, las preguntas de teoría (respuesta de 3 a 5 líneas) y los problemas que tocan. Al final tiene problemas de práctica de propagación y geotecnia con la solución.
+
 ## Bloques 3 y 4 (solo teoría)
 
 Apuntes del profesor:
