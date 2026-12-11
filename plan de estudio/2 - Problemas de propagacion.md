@@ -1,4 +1,4 @@
-# Sesión 2 · Problemas de propagación · 2,5 h
+# Sesión 2 · Problemas de propagación · 2 h
 
 [← Sesión 1](<1 - Viento (teoria).md>) · [Volver al plan](README.md) · Siguiente: [Sesión 3 · Mareas →](<3 - Mareas y marea meteorologica (teoria).md>)
 
@@ -9,7 +9,7 @@ El problema largo del 2º parcial del curso pasado fue llevar un oleaje de indef
 ## Pasos
 
 1. **Receta (15 min).** Lee la [receta](#receta) de abajo y cópiala a mano en un papel. Ese papel lo usas en toda la sesión.
-2. **Calentamiento (20 min).** Ejercicio 1 de teoría de ondas (profundidad a partir de dos longitudes de onda), sin mirar: [enunciado](<../ejercicios-teoria-de-ondas/Ejercicio_1 - Teoria de ondas.pdf>) · solución en la Parte A de los [ejercicios resueltos](<../parcial 1/10 - Ejercicios resueltos (todos).pdf>). Si no te sale la dispersión con la calculadora, para aquí y repásala.
+2. **Calentamiento (opcional, 20 min).** Ejercicio 1 de teoría de ondas (profundidad a partir de dos longitudes de onda), sin mirar: [enunciado](<../ejercicios-teoria-de-ondas/Ejercicio_1 - Teoria de ondas.pdf>) · solución en la Parte A de los [ejercicios resueltos](<../parcial 1/10 - Ejercicios resueltos (todos).pdf>). Si no te sale la dispersión con la calculadora, para aquí y repásala.
 3. **El examen del curso pasado (30 min).** [Examen del 2º parcial 13-01-2026](<../examenes/Examen 2o Parcial 13-01-2026 - parte del 1er parcial (resuelto).pdf>), ejercicio 1, apartados a), b) y c) **completos, con refracción**. Tapa la solución. Al corregir, la refracción está en el recuadro «2º parcial» al final del apartado c): θm = 22,1°, Kr = 0,873, Hm = 6,25 m. Fíjate en las erratas del profesor que vienen al final.
 4. **Descanso (10 min).**
 5. **[Problema A](#problema-a) (25 min).** Directo: de indefinidas a dos profundidades.

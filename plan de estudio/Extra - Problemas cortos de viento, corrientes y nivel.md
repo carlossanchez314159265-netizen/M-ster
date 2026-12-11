@@ -1,8 +1,8 @@
-# Sesión 4 · Problemas cortos de viento, corrientes y nivel · 1,5 h
+# Extra · Problemas cortos de viento, corrientes y nivel · 1,5 h
 
-[← Sesión 3](<3 - Mareas y marea meteorologica (teoria).md>) · [Volver al plan](README.md) · Siguiente: [Sesión 5 · Corrientes y nivel del mar →](<5 - Corrientes y nivel del mar (teoria).md>)
+[← Volver al plan](README.md)
 
-Las diapositivas de los Bloques 3 y 4 traen ejemplos numéricos con fórmulas de una línea. No sé si caerán como problema, pero pueden aparecer dentro de una pregunta de teoría («estima cuánto sube el nivel…»), y además te sirven para entender de qué depende cada cosa. Son problemas nuevos, no de exámenes.
+Las diapositivas de los Bloques 3 y 4 traen ejemplos numéricos con fórmulas de una línea. Esta sesión es un extra: hazla solo si vas bien de tiempo. No sé si caerán como problema, pero pueden aparecer dentro de una pregunta de teoría («estima cuánto sube el nivel…»), y además te sirven para entender de qué depende cada cosa. Son problemas nuevos, no de exámenes.
 
 **Objetivo de cierre:** los 12 problemas obligatorios hechos en unos 5 minutos cada uno y corregidos. Los «opcional» solo si te sobra tiempo.
 
@@ -170,4 +170,4 @@ Cresta no lineal ≈ 0,65·H = 7,8 m. Cota ≥ 2,1 + 7,8 + 1,5 = **11,4 m**. Con
 
 ---
 
-[← Sesión 3](<3 - Mareas y marea meteorologica (teoria).md>) · [Volver al plan](README.md) · Siguiente: [Sesión 5 · Corrientes y nivel del mar →](<5 - Corrientes y nivel del mar (teoria).md>)
+[← Volver al plan](README.md)

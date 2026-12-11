@@ -2,18 +2,18 @@
 
 [← Sesión 5](<5 - Corrientes y nivel del mar (teoria).md>) · [Volver al plan](README.md) · Siguiente: [Sesión 7 · Repaso final →](<7 - Repaso final (miercoles).md>)
 
-Un examen inventado con la forma del 2º parcial del curso pasado: un problema largo de propagación, cuestiones numéricas cortas y preguntas de teoría de 3 a 5 líneas. Es original; no sale de exámenes anteriores. No sé cómo reparte el profesor los puntos este año: el reparto de abajo es orientativo.
+Un examen inventado con la forma del 2º parcial del curso pasado: un problema largo de propagación, un problema de geotecnia, cuestiones numéricas cortas y preguntas de teoría de 3 a 5 líneas. Es original; no sale de exámenes anteriores. No sé cómo reparte el profesor los puntos este año: el reparto de abajo es orientativo.
 
-**Objetivo de cierre:** el simulacro hecho en 80 minutos sin mirar nada salvo el formulario, corregido, y tus fallos repetidos.
+**Objetivo de cierre:** el simulacro hecho en 90 minutos sin mirar nada salvo el formulario, corregido, y tus fallos repetidos.
 
 ## Pasos
 
-1. **Prepara (5 min).** Folios, calculadora, el [formulario del profesor](<../parcial 1/14 - Formulario del profesor (hoja del examen).pdf>) y un cronómetro de 80 min. Nada más abierto.
-2. **Haz el simulacro (80 min).** [Teoría](#parte-1--teoría-30-min) 30 min · [Problema 1](#parte-2--problema-1-35-min) 35 min · [Problema 2](#parte-3--problema-2-15-min) 15 min. Si te atascas en algo, sigue y vuelve al final.
+1. **Prepara (5 min).** Folios, calculadora, el [formulario del profesor](<../parcial 1/14 - Formulario del profesor (hoja del examen).pdf>) y un cronómetro de 90 min. Nada más abierto.
+2. **Haz el simulacro (90 min).** [Teoría](#parte-1--teoría-25-min) 25 min · [Problema 1](#parte-2--problema-1-30-min) 30 min · [Problema 2](#parte-3--problema-2-geotecnia-20-min) 20 min · [Problema 3](#parte-4--problema-3-15-min) 15 min. Si te atascas en algo, sigue y vuelve al final.
 3. **Corrige (25 min).** Despliega las soluciones. En teoría, cuenta las ideas en negrita que te faltan. En problemas, apunta el paso donde fallaste.
-4. **Repite los fallos (10 min).** Rehaz sin mirar lo que hayas fallado, y repasa las ✗ que llevas de las sesiones 1, 3 y 5.
+4. **Repite los fallos (10 min).** Rehaz sin mirar lo que hayas fallado, y repasa las ✗ que llevas de las sesiones 1, 3, 4 y 5.
 
-## Parte 1 · Teoría (30 min)
+## Parte 1 · Teoría (25 min)
 
 Contesta cada pregunta en 3 a 5 líneas.
 
@@ -65,7 +65,7 @@ El nivel es una suma: **SWL = nivel medio + marea astronómica + marea meteorol�
 
 </details>
 
-## Parte 2 · Problema 1 (35 min)
+## Parte 2 · Problema 1 (30 min)
 
 Se proyecta un pantalán en una costa con **isobatas rectas y paralelas orientadas N–S**; la profundidad aumenta hacia el oeste. El extremo del pantalán está en **h = 15 m**. El oleaje de cálculo en indefinidas viene **del N50°W**, con **H₀ = 4 m** y **T = 12 s**.
 
@@ -88,7 +88,33 @@ Ks = √(9,37/9,80) = **0,978** · Kr = √(cos 40°/cos 22,8°) = **0,912** · 
 
 </details>
 
-## Parte 3 · Problema 2 (15 min)
+## Parte 3 · Problema 2: geotecnia (20 min)
+
+Se va a cimentar un monopilote en un fondo bajo **25 m de agua**. Bajo el fondo hay **5 m de arena** (γsat = 20 kN/m³, K₀ = 0,45) y debajo **arcilla** (γsat = 18 kN/m³, K₀ = 0,65) hasta gran profundidad. γw = 10 kN/m³.
+
+a) Calcula σv, u, σ'v, σ'h y σh en el contacto arena-arcilla (justo encima y justo debajo) y a 9 m bajo el fondo. Dibuja σ'v y σ'h con la profundidad.
+b) Un ensayo de compresión simple de la arcilla da qu = 80 kPa. Dibuja el círculo de Mohr de rotura y da su.
+c) En un temporal el monopilote transmite una carga lateral rápida a la arcilla. ¿Trabaja drenada o sin drenaje? ¿Con qué parámetro compruebas la resistencia?
+
+<details><summary>Solución</summary>
+
+**a)**
+
+| Punto | σv (kPa) | u (kPa) | σ'v (kPa) | σ'h (kPa) | σh (kPa) |
+|---|---|---|---|---|---|
+| Contacto, en la arena (z = 5 m) | 250 + 5·20 = 350 | 300 | 5·(20 − 10) = **50** | 0,45·50 = **22,5** | 322,5 |
+| Contacto, en la arcilla | 350 | 300 | 50 | 0,65·50 = **32,5** | 332,5 |
+| z = 9 m | 350 + 4·18 = 422 | 340 | 50 + 4·8 = **82** | 0,65·82 = **53,3** | 393,3 |
+
+σ'v es continua y crece con el peso sumergido (10 kN/m³ en la arena, 8 en la arcilla); σ'h salta de 22,5 a 32,5 kPa en el contacto porque cambia K₀. Los 25 m de agua no cambian σ'.
+
+**b)** Círculo con σ3 = 0 y σ1 = 80 kPa: centro 40, radio 40. Envolvente sin drenaje horizontal y tangente: **su = qu/2 = 40 kPa**.
+
+**c)** **Sin drenaje**: la carga es rápida y la arcilla muy poco permeable, el agua no sale y la sobrepresión intersticial toma la carga. Se comprueba con **su** (en totales).
+
+</details>
+
+## Parte 4 · Problema 3 (15 min)
 
 a) Una borrasca de 990 hPa llega a la costa coincidiendo con la pleamar. Estima la sobreelevación por presión. ¿Qué haría falta para que fuera especialmente peligrosa?
 b) Una dársena de 400 m de largo y 8 m de profundidad está abierta al mar por un extremo. Calcula el periodo de sus dos primeros modos de oscilación.

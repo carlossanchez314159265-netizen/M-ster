@@ -1,6 +1,6 @@
 # Sesión 5 · Corrientes y nivel del mar en el diseño (teoría) · 1,5 h
 
-[← Sesión 4](<4 - Problemas cortos de viento, corrientes y nivel.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)
+[← Sesión 4](<4 - Geotecnia.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)
 
 Si el lunes vas justo por el examen de IINT, haz al menos las preguntas 1 a 12 y deja el test rápido.
 
@@ -131,4 +131,4 @@ El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año
 
 ---
 
-[← Sesión 4](<4 - Problemas cortos de viento, corrientes y nivel.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)
+[← Sesión 4](<4 - Geotecnia.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)

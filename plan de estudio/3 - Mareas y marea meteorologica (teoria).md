@@ -1,6 +1,6 @@
 # Sesión 3 · Mareas y marea meteorológica (teoría) · 2 h
 
-[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Problemas cortos →](<4 - Problemas cortos de viento, corrientes y nivel.md>)
+[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Geotecnia →](<4 - Geotecnia.md>)
 
 **Objetivo de cierre:** las 14 preguntas escritas a mano y corregidas, con tus ✗ apuntadas.
 
@@ -129,4 +129,4 @@ Las **infragravitatorias** (25 s – 5 min) **nacen de los grupos de olas**: baj
 
 ---
 
-[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Problemas cortos →](<4 - Problemas cortos de viento, corrientes y nivel.md>)
+[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Geotecnia →](<4 - Geotecnia.md>)

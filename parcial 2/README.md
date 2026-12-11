@@ -1,6 +1,6 @@
 # 2º parcial
 
-**Plan de estudio para el examen del 16/12:** [plan de estudio](<../plan de estudio/README.md>).
+**Empieza por el [plan de estudio](<../plan de estudio/README.md>)** del examen del 16/12: sesiones en orden, cada una con lo que hay que leer, las preguntas de teoría (respuesta de 3 a 5 líneas) y los problemas que tocan. El [plan más largo](<00 - Plan de estudio 2o parcial.md>), pensado para enero, tiene además problemas de rotura e Iribarren.
 
 ## Bloques 3 y 4 (solo teoría)
 
