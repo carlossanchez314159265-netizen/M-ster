@@ -2,7 +2,9 @@
 
 Apuntes y material de la asignatura (máster).
 
-**Por dónde empezar:** la carpeta [`parcial 1/`](<parcial 1/>) tiene el plan día a día del 1er parcial (28/10), en el orden en que hay que estudiar, con enlaces a todo el material.
+**2º parcial (miércoles 16/12, 15:00):** el [plan de estudio](<plan de estudio/README.md>) tiene 7 sesiones en orden (unas 12 h): teoría de los Bloques 3 y 4 con preguntas de desarrollo, problemas de propagación, problemas cortos y un simulacro.
+
+**Por dónde empezar (1er parcial):** la carpeta [`parcial 1/`](<parcial 1/>) tiene el plan día a día del 1er parcial (28/10), en el orden en que hay que estudiar, con enlaces a todo el material.
 
 **Ejercicios resueltos y formulario:** [`parcial 1/10 - Ejercicios resueltos (todos).pdf`](<parcial 1/10 - Ejercicios resueltos (todos).pdf>) (todos los ejercicios del material, explicados desde cero, + los exámenes resueltos como anexo) y [`parcial 1/11 - Formulario 1er parcial.pdf`](<parcial 1/11 - Formulario 1er parcial.pdf>).
 

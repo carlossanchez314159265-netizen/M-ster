@@ -1,5 +1,7 @@
 # 2º parcial
 
+**Plan de estudio para el examen del 16/12:** [plan de estudio](<../plan de estudio/README.md>).
+
 ## Bloques 3 y 4 (solo teoría)
 
 Apuntes del profesor:
