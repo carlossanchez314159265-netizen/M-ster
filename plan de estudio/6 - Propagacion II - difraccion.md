@@ -1,4 +1,4 @@
-# Sesión 6 · Propagación II: difracción · 1,5 h
+# Sesión 6 · Propagación II: difracción y reflexión · 1,75 h
 
 [← Sesión 5](<5 - Geotecnia II - Mohr y polo.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 7 · Corrientes y nivel del mar →](<7 - Corrientes y nivel del mar (teoria).md>)
 
@@ -12,7 +12,8 @@ Los ejercicios 6 y 7 de clase llevan el oleaje hasta el morro de un dique y desp
 2. **Receta de difracción (10 min).** Lee la [receta](#receta) de abajo y mira el dibujo de la primera página de las [tablas de difracción](<../07-propagacion/Tablas de difraccion.pdf>): ahí se ven θ, α, R y L.
 3. **Ejercicio 6 (20 min).** [Enunciado y solución](<../07-propagacion/Ejercicio 6 - Propagacion de oleaje (difraccion).pdf>). Tapa la página 2. Busca en las tablas los K_D de θ = 130° y 140° con α = 0°.
 4. **Ejercicio 7 (40 min).** [Enunciado y solución](<../07-propagacion/Ejercicio 7 - Propagacion de oleaje (refraccion y difraccion).pdf>). Hazlo sin mirar los apartados 1 a 3; el apartado 4 (tanteo de b) léelo resuelto. Al corregir, mira los [comentarios](#comentarios-al-ejercicio-7).
-5. **Rehaz lo fallado (10 min).**
+5. **Teoría de transformación (20 min).** En las [diapositivas](<../07-propagacion/Oceanografia - Bloque 2 - Transformacion del oleaje.pdf>), págs. 41–57 (difracción), 59–66 (refracción-difracción) y 68–71 (reflexión). Luego escribe las [preguntas TO6 a TO9](#preguntas-de-transformación-del-oleaje).
+6. **Rehaz lo fallado (10 min).**
 
 ## Receta
 
@@ -37,6 +38,42 @@ He repetido las cuentas del profesor y cuadran:
 - **4.** Hace falta K_D ≤ 0,2/2,385 = 0,084. Con b = 500 m, K_D = 0,082; con **b = 480 m, K_D = 0,0837**, que ya cumple: **b ≈ 480 m**.
 
 Lo que debes llevar automático: el dibujo con θ, α y R, y la doble interpolación en las tablas.
+
+## Preguntas de transformación del oleaje
+
+Escribe cada una en 3 a 5 líneas. Las TO1 a TO5 están en la [sesión 2](<2 - Propagacion I - refraccion.md#preguntas-de-transformación-del-oleaje>).
+
+**TO6. ¿Qué es la difracción, cuándo importa y con qué hipótesis se resuelve?**
+
+<details><summary>Respuesta modelo</summary>
+
+Es la **cesión lateral de energía**, perpendicular a la dirección de propagación, cuando la amplitud tiene una **discontinuidad o grandes variaciones a lo largo de la cresta**: detrás de un dique o donde la refracción produce singularidades. Cambian H y la dirección. Importa sobre todo en el **diseño de puertos** (agitación en el abrigo). La teoría supone **teoría lineal y fondo horizontal**; queda la **ecuación de Helmholtz**, con solución de **Sommerfeld** para un dique semiinfinito (Penney y Price para incidencia oblicua), que es la base de las **tablas de K_D**.
+
+</details>
+
+**TO7. ¿Qué es la refracción-difracción y la ecuación de la pendiente suave (mild slope)?**
+
+<details><summary>Respuesta modelo</summary>
+
+En **fondo irregular** la refracción produce grandes variaciones de altura y aparece difracción: hay que resolver las dos a la vez. La **ecuación de la pendiente suave (Berkhoff, 1972)** supone que **la profundidad varía poco en una longitud de onda** (pendiente máxima ≈ 1:3) y teoría lineal; incluye asomeramiento, refracción, difracción y refracción-difracción. Versión **elíptica** para **puertos** y zonas semiencerradas (MSP); versión **parabólica** para **zonas abiertas y playas** (OLUCA, REF/DIF).
+
+</details>
+
+**TO8. Reflexión: ¿cómo se mide y qué valores tiene en distintas estructuras?**
+
+<details><summary>Respuesta modelo</summary>
+
+El oleaje choca con un obstáculo y vuelve: **R = Hr/Hi**. Con **R = 1** (pared vertical) se forma una **onda estacionaria**; con R < 1, cuasiestacionaria. Valores (Goda): **dique vertical no rebasable 0,7–1**, rebasable 0,5–0,7, **talud de escollera 0,3–0,6**, bloques de hormigón 0,3–0,5, vertical disipador 0,3–0,8 y **playa natural 0,05–0,2**. En taludes depende del **número de Iribarren** (Battjes, Seelig).
+
+</details>
+
+**TO9. ¿Qué tipos de rotura hay y cómo se predicen con el número de Iribarren?**
+
+<details><summary>Respuesta modelo</summary>
+
+**Ir₀ = tan α/√(H₀/L₀)** compara la pendiente con el peralte de la ola. **Descrestamiento** (Ir₀ < 0,5): playa tendida, rotura progresiva, **playa disipativa**, R < 0,1. **Voluta** (0,5–2,5): la cresta se enrolla, R 0,1–0,3. **Colapso** (2,5–3,0): el pie de la ola se desploma, R 0,3–0,6. **Oscilación** (> 3,0): talud empinado, casi no rompe y **refleja mucho**, R > 0,6. **A más Iribarren, menos disipación y más reflexión.**
+
+</details>
 
 ---
 

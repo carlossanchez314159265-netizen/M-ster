@@ -1,6 +1,6 @@
 # Plan de estudio · Oceanografía, 2º parcial
 
-**Examen: miércoles 16 de diciembre, 15:00.** Unas **13 horas** en 9 sesiones, más una sesión extra si te sobra tiempo.
+**Examen: miércoles 16 de diciembre, 15:00.** Unas **13,5–14 horas** en 9 sesiones, más una sesión extra si te sobra tiempo.
 
 Qué entra, según los ejercicios del profesor del 13-01-2025 y del 13-01-2026:
 
@@ -17,11 +17,11 @@ Hazlas **en este orden**, el día que puedas. Las fechas son solo una propuesta:
 | | Sesión | Tiempo | Qué haces | Propuesta |
 |---|---|---|---|---|
 | ☐ | [**1 · Viento (teoría)**](<1 - Viento (teoria).md>) | 1,5 h | Bloque 3 entero: 14 preguntas de desarrollo | sáb 12 |
-| ☐ | [**2 · Propagación I: refracción**](<2 - Propagacion I - refraccion.md>) | 1,5 h | El ejercicio 1 del examen de 2026 entero y un problema nuevo | sáb 12 |
+| ☐ | [**2 · Propagación I: refracción y rotura**](<2 - Propagacion I - refraccion.md>) | 2 h | El ejercicio 1 del examen de 2026 entero, problemas nuevos y teoría de transformación (TO1–TO5) | sáb 12 |
 | ☐ | [**3 · Geotecnia I: perfiles de tensiones**](<3 - Geotecnia I - perfiles de tensiones.md>) | 1,5 h | El ejercicio 2 del examen de 2025 (perfiles de σ, σ' y u) | sáb 12 |
 | ☐ | [**4 · Mareas y marea meteorológica (teoría)**](<4 - Mareas y marea meteorologica (teoria).md>) | 1,5 h | Bloque 4, secciones 1 y 2: 14 preguntas | dom 13 |
 | ☐ | [**5 · Geotecnia II: Mohr, polo y rotura**](<5 - Geotecnia II - Mohr y polo.md>) | 1,75 h | El ejercicio del punto A del profesor, 2 problemas y 12 preguntas de teoría de geotecnia | dom 13 |
-| ☐ | [**6 · Propagación II: difracción**](<6 - Propagacion II - difraccion.md>) | 1,5 h | Ejercicios 6 y 7 de clase con las tablas de difracción | lun 14 por la mañana |
+| ☐ | [**6 · Propagación II: difracción**](<6 - Propagacion II - difraccion.md>) | 1,75 h | Ejercicios 6 y 7 de clase con las tablas de difracción y teoría de difracción y reflexión (TO6–TO9) | lun 14 por la mañana |
 | ☐ | [**7 · Corrientes y nivel del mar (teoría)**](<7 - Corrientes y nivel del mar (teoria).md>) | 1,25 h | Bloque 4, secciones 3 a 5: 14 preguntas | lun 14 (IINT a las 18:00) o mar 15 temprano |
 | ☐ | [**8 · Simulacro de examen**](<8 - Simulacro de examen.md>) | 2 h | Examen completo cronometrado (90 min) y corrección | mar 15 |
 | ☐ | [**9 · Repaso final**](<9 - Repaso final (miercoles).md>) | 30 min | Solo tus fallos, las recetas y las ideas que caen fijo. Nada nuevo | mié 16 por la mañana |
@@ -63,7 +63,7 @@ No quites nunca las **sesiones 3 y 5** (geotecnia), la **2** (refracción) ni el
 ## Material que usa el plan
 
 - **Ejercicios del profesor:** [2º parcial, 13-01-2026 y 13-01-2025](<../examenes/2o parcial - Ejercicios del profesor (13-01-2026 y 13-01-2025).pdf>): el ejercicio 1 de 2026 con su solución, la hoja de fórmulas y los dos ejercicios de geotecnia (sin solución: la mía está en las sesiones 3 y 5). Además, mi [resolución del ejercicio 1 de 2026](<../examenes/Examen 2o Parcial 13-01-2026 - parte del 1er parcial (resuelto).pdf>).
-- **Propagación:** [ejercicio 6](<../07-propagacion/Ejercicio 6 - Propagacion de oleaje (difraccion).pdf>), [ejercicio 7](<../07-propagacion/Ejercicio 7 - Propagacion de oleaje (refraccion y difraccion).pdf>) y [tablas de difracción](<../07-propagacion/Tablas de difraccion.pdf>).
+- **Propagación:** [ejercicio 6](<../07-propagacion/Ejercicio 6 - Propagacion de oleaje (difraccion).pdf>), [ejercicio 7](<../07-propagacion/Ejercicio 7 - Propagacion de oleaje (refraccion y difraccion).pdf>) y [tablas de difracción](<../07-propagacion/Tablas de difraccion.pdf>); teoría en las [diapositivas de transformación del oleaje](<../07-propagacion/Oceanografia - Bloque 2 - Transformacion del oleaje.pdf>) (Bloque 2: no entró en el 1er parcial, así que puede caer).
 - **Geotecnia:** [fotos de tus apuntes](<../06-geotecnia/README.md>) y [capítulo 5, reconocimiento del fondo marino](<../06-geotecnia/Capitulo 5 - Reconocimiento del fondo marino.pdf>).
 - **Viento, corrientes y nivel:** diapositivas del [Bloque 3](<../04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf>) y del [Bloque 4](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>), [resumen de teoría](<../parcial 2/Resumen teoria Bloques 3 y 4.md>) ([PDF](<../parcial 2/Resumen teoria Bloques 3 y 4.pdf>), [Kindle](<../parcial 2/Resumen teoria Bloques 3 y 4.epub>)) y [test de 97 preguntas](<../parcial 2/test_bloques_3_4_teoria.html>) (descárgalo y ábrelo en el navegador).
 - **Más problemas, si te sobra tiempo:** rotura e Iribarren (P1 y P2) y geotecnia (G4) en el [plan largo del 2º parcial](<../parcial 2/00 - Plan de estudio 2o parcial.md#problemas-de-práctica-con-solución>).
