@@ -62,6 +62,7 @@ No quites nunca las **sesiones 3 y 5** (geotecnia), la **2** (refracción) ni el
 
 ## Material que usa el plan
 
+- **Para el Kindle:** [todas las preguntas cortas de teoría con su respuesta modelo](<Preguntas cortas de teoria (Kindle).pdf>) (69 preguntas: transformación del oleaje, viento, mareas, corrientes y nivel, geotecnia y las del simulacro), en PDF de tamaño Kindle.
 - **Ejercicios del profesor:** [2º parcial, 13-01-2026 y 13-01-2025](<../examenes/2o parcial - Ejercicios del profesor (13-01-2026 y 13-01-2025).pdf>): el ejercicio 1 de 2026 con su solución, la hoja de fórmulas y los dos ejercicios de geotecnia (sin solución: la mía está en las sesiones 3 y 5). Además, mi [resolución del ejercicio 1 de 2026](<../examenes/Examen 2o Parcial 13-01-2026 - parte del 1er parcial (resuelto).pdf>).
 - **Propagación:** [ejercicio 6](<../07-propagacion/Ejercicio 6 - Propagacion de oleaje (difraccion).pdf>), [ejercicio 7](<../07-propagacion/Ejercicio 7 - Propagacion de oleaje (refraccion y difraccion).pdf>) y [tablas de difracción](<../07-propagacion/Tablas de difraccion.pdf>); teoría en las [diapositivas de transformación del oleaje](<../07-propagacion/Oceanografia - Bloque 2 - Transformacion del oleaje.pdf>) (Bloque 2: no entró en el 1er parcial, así que puede caer).
 - **Geotecnia:** [fotos de tus apuntes](<../06-geotecnia/README.md>) y [capítulo 5, reconocimiento del fondo marino](<../06-geotecnia/Capitulo 5 - Reconocimiento del fondo marino.pdf>).
