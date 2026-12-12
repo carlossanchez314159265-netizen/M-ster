@@ -1,0 +1,1083 @@
+{
+ "titulo": "Test Parcial 02 · Ingeniería de Integración",
+ "asignatura": "Ingeniería de Integración · UPM Navales · 2026/27",
+ "descripcion": "96 preguntas de práctica sobre los bloques 5 a 11 (como mucho 15 por bloque). Son originales, sacadas de las presentaciones de la asignatura: no son de exámenes anteriores. Elige una opción y verás al momento si es correcta y por qué.",
+ "etiqueta": "Parcial 02",
+ "clave": "iint-parcial2-quiz-1",
+ "temas": {
+  "5": "B5 · Análisis de alternativas y selección del concepto",
+  "6": "B6 · Definición del diseño y optimización multidisciplinar (MDO)",
+  "7": "B7 · Implementación, interfaces e integración",
+  "8": "B8 · Verificación, validación y riesgos",
+  "9": "B9 · Transición, operación y fin de vida",
+  "10": "B10 · Gestión del ciclo de vida",
+  "11": "B11 · Adaptación de la ingeniería de sistemas (tailoring)"
+ },
+ "temas_cortos": {
+  "5": "B5 Alternativas",
+  "6": "B6 MDO",
+  "7": "B7 Interfaces",
+  "8": "B8 V&V y riesgos",
+  "9": "B9 Operación y retirada",
+  "10": "B10 Ciclo de vida",
+  "11": "B11 Tailoring"
+ },
+ "preguntas": [
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál es una ventaja del diseño basado en un punto (espiral «point-based design»)?",
+   "correcta": "Su rapidez, que lo hace adecuado para preparar ofertas",
+   "incorrectas": [
+    "Garantiza llegar al óptimo global del espacio de diseño",
+    "Mantiene abiertas muchas alternativas hasta el final del proyecto",
+    "No necesita iterar: la primera solución ya cumple los requisitos"
+   ],
+   "explicacion": "Cada vuelta de la espiral da una alternativa realizable y rápida, pero el número de iteraciones lo limitan tiempo y presupuesto y no produce un óptimo global."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué secuencia resume el diseño basado en conjuntos (Set-Based Concurrent Engineering)?",
+   "correcta": "Varias posibilidades → aprender → restringir → converger",
+   "incorrectas": [
+    "Una solución → iterar → mejorar hasta que cumpla los requisitos",
+    "Puntuar las alternativas → quedarse con la ganadora → detallar",
+    "Fijar pesos → calcular la suma ponderada → elegir la de mayor nota"
+   ],
+   "explicacion": "SBCE considera un conjunto amplio de diseños, cada especialista diseña desde su punto de vista y se buscan coincidencias. «Una solución → iterar → mejorar» es el point-based design."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En una matriz de Pugh, ¿cómo se obtiene el total general de cada alternativa?",
+   "correcta": "Número de (+) menos número de (−)",
+   "incorrectas": [
+    "Número de (+) más número de (0), dividido entre los criterios",
+    "Suma de las puntuaciones multiplicadas por el peso de cada criterio",
+    "Número de (+) dividido entre el número de (−) de la referencia"
+   ],
+   "explicacion": "Se cuentan +, − y 0 y el total es (+) − (−). Es una orientación, no un valor absoluto: Pugh compara de forma relativa frente al datum."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Frente a una referencia, la alternativa C obtiene en cinco criterios: +, +, 0, −, +. ¿Cuál es su puntuación de Pugh?",
+   "correcta": "+2",
+   "incorrectas": [
+    "+3",
+    "+4",
+    "+1"
+   ],
+   "explicacion": "Hay tres (+) y un (−); el 0 no suma. Total = 3 − 1 = +2."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué puntuación recibe la alternativa de referencia (datum) en una matriz de Pugh?",
+   "correcta": "0 en todos los criterios",
+   "incorrectas": [
+    "+ en los criterios donde es la mejor de todas",
+    "La media de las puntuaciones de las demás alternativas",
+    "La máxima de la escala, porque sirve de patrón de cumplimiento"
+   ],
+   "explicacion": "La referencia siempre obtiene 0 respecto a sí misma; las demás se valoran como mejores (+), iguales (0) o peores (−) que ella."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál es una limitación de la matriz de Pugh según el bloque?",
+   "correcta": "Todos los criterios tienen inicialmente la misma importancia",
+   "incorrectas": [
+    "Exige conocer las funciones de utilidad de cada stakeholder",
+    "Solo puede compararse un máximo de tres alternativas a la vez",
+    "Necesita modelos de alta fidelidad para puntuar cada criterio"
+   ],
+   "explicacion": "Otras limitaciones: depende del criterio del equipo, la elección del referente influye, la escala +/0/− no recoge matices y el total no es una decisión automática."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Para qué NO es válida la matriz de Pugh?",
+   "correcta": "Para tomar decisiones automáticas",
+   "incorrectas": [
+    "Para eliminar los conceptos débiles y retener los fuertes",
+    "Para identificar oportunidades de combinar conceptos entre sí",
+    "Para estructurar de forma disciplinada la discusión del equipo"
+   ],
+   "explicacion": "Pugh no sirve para decisiones automáticas, para controlar el proceso de decisión como único filtro ni para estudios de mercado."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Suma ponderada con pesos Coste 40 %, Mantenibilidad 20 %, Disponibilidad 40 %. A puntúa 8, 5 y 6; B puntúa 6, 8 y 9. ¿Qué resultado sale?",
+   "correcta": "Gana B con 7,6 frente a 6,6 de A",
+   "incorrectas": [
+    "Gana A con 7,6 frente a 6,6 de B",
+    "Empatan las dos con 7,0 puntos",
+    "Gana B con 7,7 frente a 6,3 de A"
+   ],
+   "explicacion": "A = 0,4·8 + 0,2·5 + 0,4·6 = 3,2 + 1 + 2,4 = 6,6. B = 0,4·6 + 0,2·8 + 0,4·9 = 2,4 + 1,6 + 3,6 = 7,6."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué aporta el AHP (Saaty) frente a la suma ponderada simple?",
+   "correcta": "Obtiene los pesos de forma sistemática comparando criterios dos a dos",
+   "incorrectas": [
+    "Elimina las alternativas dominadas sin necesidad de introducir pesos",
+    "Sustituye las puntuaciones por + / 0 / − respecto a una referencia",
+    "Convierte cada atributo en euros para sumarlos en una sola cifra"
+   ],
+   "explicacion": "En la suma ponderada los pesos se ponen directamente; AHP pregunta qué criterio es más importante y cuánto, y de esas comparaciones por parejas saca el vector de pesos."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En AHP se juzga que Disponibilidad es 7 veces preferible a Adquisición. ¿Qué valor va en la casilla Adquisición/Disponibilidad?",
+   "correcta": "1/7",
+   "incorrectas": [
+    "7",
+    "−7",
+    "0,7"
+   ],
+   "explicacion": "La matriz de comparaciones es recíproca: si a/b = 7, entonces b/a = 1/7. En la escala de Saaty, 7 significa importancia muy fuerte."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Una alternativa tiene un 60 % de probabilidad de dar utilidad 0,9 y un 40 % de dar utilidad 0,3. ¿Cuál es su utilidad esperada?",
+   "correcta": "0,66",
+   "incorrectas": [
+    "0,60",
+    "0,54",
+    "1,20"
+   ],
+   "explicacion": "EU = Σ P(Oi)·U(Oi) = 0,6·0,9 + 0,4·0,3 = 0,54 + 0,12 = 0,66."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Según el bloque, la utilidad de una alternativa es:",
+   "correcta": "Una representación de las preferencias del decisor",
+   "incorrectas": [
+    "Una propiedad física medible de la alternativa, como su peso o su coste",
+    "El valor esperado en euros de los resultados de la alternativa",
+    "Un valor fijo que todos los clientes asignan igual a un resultado"
+   ],
+   "explicacion": "La utilidad no es una propiedad física: dos clientes pueden dar utilidades distintas al mismo resultado (pasar de 20 a 25 nudos puede importar mucho a una armada y poco a otra)."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En la teoría de elección racional, ¿qué tipo de decisión se estudia con la teoría de juegos?",
+   "correcta": "La decisión estratégica, que depende de lo que decidan otros",
+   "incorrectas": [
+    "La decisión con certeza, en la que se conocen todas las consecuencias",
+    "La decisión bajo riesgo, en la que se estiman probabilidades",
+    "La decisión por dominancia, en la que no se necesitan pesos"
+   ],
+   "explicacion": "Con certeza se comparan atributos; bajo incertidumbre o riesgo aparece la utilidad esperada; cuando el resultado depende de otros agentes entra la teoría de juegos."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuándo el diseño A domina al diseño B?",
+   "correcta": "Cuando A no es peor en ningún criterio y es mejor en al menos uno",
+   "incorrectas": [
+    "Cuando A gana a B en más de la mitad de los criterios considerados",
+    "Cuando la suma ponderada de A es mayor que la de B",
+    "Cuando A es mejor que B en el criterio de mayor peso"
+   ],
+   "explicacion": "Dominar no es ganar en más criterios: es no perder en ninguno y ser estrictamente mejor en al menos uno."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué permite el frente de Pareto en la fase conceptual?",
+   "correcta": "Eliminar las alternativas claramente inferiores sin tener que fijar pesos",
+   "incorrectas": [
+    "Elegir la única mejor solución entre las no dominadas",
+    "Calcular los pesos de los criterios comparándolos por parejas",
+    "Asegurar que la alternativa elegida maximiza la utilidad global"
+   ],
+   "explicacion": "Pareto solo necesita saber si cada criterio se maximiza o minimiza. Estar en el frente no significa ser la mejor: no dice cuál de las no dominadas elegir."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Qué es la optimización multidisciplinar del diseño (MDO)?",
+   "correcta": "Buscar la mejor solución considerando a la vez varias disciplinas y sus interacciones",
+   "incorrectas": [
+    "Optimizar cada disciplina por separado y unir después los mejores resultados",
+    "Elegir entre conceptos alternativos comparándolos frente a una referencia",
+    "Repartir el diseño entre especialistas para que cada uno lo cierre por su cuenta"
+   ],
+   "explicacion": "MDO no optimiza las partes por separado: analiza el sistema integrado y busca el mejor compromiso entre prestaciones, coste y restricciones."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Por qué no basta con optimizar cada disciplina por separado?",
+   "correcta": "Porque las disciplinas están acopladas y puede salir un mal diseño global",
+   "incorrectas": [
+    "Porque cada disciplina usa unidades distintas que no pueden convertirse",
+    "Porque los modelos disciplinares son siempre lineales y poco precisos",
+    "Porque la normativa exige un único modelo de cálculo para todo el buque"
+   ],
+   "explicacion": "Una decisión local afecta al conjunto y mejorar una prestación puede empeorar otras; cuando todo influye en todo, el óptimo por partes no es el óptimo del sistema."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En el ejemplo de aumentar la velocidad del buque, ¿por qué se habla del problema del acoplamiento?",
+   "correcta": "Porque más potencia trae más peso y consumo, lo que exige aún más potencia",
+   "incorrectas": [
+    "Porque la velocidad depende solo de la propulsión y no afecta a otras disciplinas",
+    "Porque al subir la velocidad baja la resistencia y sobra potencia instalada",
+    "Porque la velocidad es un parámetro fijo que no puede cambiar el diseñador"
+   ],
+   "explicacion": "Velocidad → potencia → motores mayores → peso y desplazamiento → resistencia → consumo → combustible → nuevo aumento de peso, además de coste, energía y espacio."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En la representación de un problema MDO, la resistencia al avance calculada por el modelo hidrodinámico es:",
+   "correcta": "Una variable de estado (y)",
+   "incorrectas": [
+    "Una variable de diseño (x) que elige el proyectista",
+    "Un parámetro (p) fijado para el análisis, como el perfil de misión",
+    "Una constante del problema, como la densidad del agua"
+   ],
+   "explicacion": "Las variables de estado son resultados internos que calculan los modelos (resistencia, desplazamiento, demanda eléctrica). Las de diseño son las decisiones, como eslora o potencia."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En el patrullero del ejercicio, «velocidad ≥ 25 kn» y «autonomía ≥ 4.000 NM» son:",
+   "correcta": "Restricciones",
+   "incorrectas": [
+    "Objetivos a minimizar",
+    "Variables de diseño",
+    "Modelos disciplinares"
+   ],
+   "explicacion": "Las restricciones son condiciones que el diseño debe cumplir obligatoriamente; los objetivos son lo que se quiere mejorar (minimizar coste o consumo)."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En la formulación min f(x) sujeto a gᵢ(x) ≤ 0 y hⱼ(x) = 0, ¿qué son gᵢ y hⱼ?",
+   "correcta": "Restricciones de desigualdad y de igualdad",
+   "incorrectas": [
+    "Objetivos secundarios que se suman a la función f",
+    "Los límites mínimo y máximo de cada variable de diseño",
+    "Las funciones de utilidad de cada stakeholder del sistema"
+   ],
+   "explicacion": "f(x) es el objetivo, gᵢ y hⱼ las condiciones que el diseño debe cumplir, y xᵢmin ≤ xᵢ ≤ xᵢmax son los límites de diseño de cada variable."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Por qué el resultado de un optimizador basado en gradiente puede depender del punto de partida?",
+   "correcta": "Porque en problemas no lineales puede quedarse en un óptimo local",
+   "incorrectas": [
+    "Porque el gradiente solo existe en problemas con relaciones lineales",
+    "Porque cada punto de partida usa distintas restricciones del problema",
+    "Porque los métodos de gradiente prueban todas las combinaciones posibles"
+   ],
+   "explicacion": "Con relaciones no lineales un pequeño cambio tiene efectos distintos según el punto; el óptimo local es el mejor de una región, el global el de todo el espacio de diseño."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Qué estructura introduce BLISS (Bi-Level Integrated System Synthesis)?",
+   "correcta": "Dos niveles, disciplina y sistema, con coordinación entre ellos",
+   "incorrectas": [
+    "Un único nivel en el que todas las disciplinas comparten un solo modelo",
+    "Tres alternativas de concepto que se puntúan frente a una referencia",
+    "Una cadena secuencial en la que cada disciplina cierra su diseño y pasa a la siguiente"
+   ],
+   "explicacion": "BLISS (NASA Langley, 1998) combina optimización a nivel disciplinar, optimización a nivel sistema y coordinación entre ambos."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En BLISS, ¿qué devuelven las disciplinas al nivel de sistema?",
+   "correcta": "Prestaciones, pesos, consumos, márgenes y restricciones incumplidas",
+   "incorrectas": [
+    "Solo la decisión final de qué componente comprar",
+    "Las variables de diseño, los objetivos y los requisitos del sistema",
+    "El presupuesto del proyecto y el calendario de entregas"
+   ],
+   "explicacion": "La coordinación va en ambos sentidos: el sistema da variables, objetivos, límites y requisitos; las disciplinas devuelven resultados, márgenes y, si procede, sensibilidades."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Según el bloque, la mejor solución del sistema:",
+   "correcta": "Puede usar componentes que no son óptimos por separado",
+   "incorrectas": [
+    "Siempre está formada por el motor más eficiente y la estructura más ligera",
+    "Es la que obtiene la menor resistencia al avance de todas las estudiadas",
+    "Coincide con el óptimo de la disciplina de mayor peso en el coste"
+   ],
+   "explicacion": "El nivel de sistema no busca el mejor motor ni la estructura más ligera, sino la mejor combinación de todos para cumplir la misión y los requisitos."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En el algoritmo multinivel MLS, ¿qué minimiza la optimización a nivel de sistema?",
+   "correcta": "La distancia euclídea escalada hasta el punto Utopía",
+   "incorrectas": [
+    "El número de disciplinas que intervienen en el problema",
+    "La suma de los pesos de los criterios en la matriz de AHP",
+    "El coste computacional de cada evaluación con CFD"
+   ],
+   "explicacion": "En cada iteración del nivel sistema se actualizan los parámetros, límites y punto inicial de las optimizaciones disciplinares, hasta lograr la convergencia."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Qué describe el desafío MDO «fidelidad frente a coste»?",
+   "correcta": "Los modelos rápidos exploran más alternativas, pero con menos detalle",
+   "incorrectas": [
+    "Los modelos de alta fidelidad son siempre más baratos de construir y de ejecutar",
+    "La fidelidad del cliente aumenta cuanto menor es el coste de adquisición",
+    "Reducir el coste del buque siempre empeora su fiabilidad en servicio"
+   ],
+   "explicacion": "Evaluar cientos o miles de diseños con CFD/FEM de alta fidelidad es muy costoso; los modelos rápidos permiten explorar más a cambio de representar el sistema con menos detalle."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Según el bloque, ¿qué papel tiene la IA en MDO?",
+   "correcta": "Complementa y acelera la exploración, por ejemplo con modelos sustitutos",
+   "incorrectas": [
+    "Sustituye por completo a los modelos físicos como CFD y FEM",
+    "Solo sirve para redactar la documentación de la revisión CDR",
+    "Fija los pesos de los criterios en lugar de los stakeholders"
+   ],
+   "explicacion": "La IA puede predecir resistencia, estimar pesos, explorar geometrías o crear surrogate models, pero no sustituye necesariamente a los modelos físicos."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Qué revisión aprueba el diseño final con todos sus detalles y da luz verde a cortar y fabricar?",
+   "correcta": "CDR, Critical Design Review",
+   "incorrectas": [
+    "PDR, Preliminary Design Review",
+    "SRR, System Requirements Review",
+    "MDR, Mission Definition Review"
+   ],
+   "explicacion": "La SRR comprueba los requisitos, la PDR que la arquitectura es viable y el diseño preliminar puede cumplirlos, y la CDR que el diseño detallado está maduro para fabricar o integrar."
+  },
+  {
+   "tema": 7,
+   "pregunta": "En la realización del producto, ¿qué proceso consiste en entregar el sistema al siguiente nivel o al entorno operativo?",
+   "correcta": "La transición",
+   "incorrectas": [
+    "La implementación",
+    "La validación",
+    "La integración"
+   ],
+   "explicacion": "Los cinco procesos son implementación, integración, verificación, validación y transición; esta última pasa el sistema al siguiente nivel o a operación."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Cuál de estas actividades NO es una forma de implementar un elemento?",
+   "correcta": "Ensamblarlo con otros y probar que funcionan juntos",
+   "incorrectas": [
+    "Comprarlo a un suministrador",
+    "Reutilizar o modificar uno existente",
+    "Fabricarlo o desarrollar su software"
+   ],
+   "explicacion": "Implementar es convertir el diseño en algo real (fabricar, comprar, reutilizar, modificar, desarrollar software). Ensamblar y probar en conjunto es integrar."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué quiere decir el bloque con «implementar no es integrar»?",
+   "correcta": "Dos elementos correctos por separado pueden no funcionar al conectarlos",
+   "incorrectas": [
+    "La implementación siempre se hace después de la integración del sistema",
+    "Si cada elemento está verificado, la integración ya no necesita pruebas",
+    "Implementar solo se refiere a software y integrar solo a hardware"
+   ],
+   "explicacion": "Un sistema complejo falla muchas veces no porque falle un componente, sino porque dos componentes correctos no se entienden entre sí."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Dónde estuvo el fallo del vuelo 501 del Ariane 5?",
+   "correcta": "En una conversión de coma flotante de 64 bits a entero de 16 bits",
+   "incorrectas": [
+    "En una tarjeta que tapaba el piloto de fallo de una válvula",
+    "En la falta de indicadores en cabina sobre el estado de las compuertas",
+    "En la rotura estructural de una tobera durante el despegue"
+   ],
+   "explicacion": "Fue un fallo de interfaz software-hardware en el SRI; además, el módulo de alineación previa seguía activo tras el despegue sin necesidad. Faltaron pruebas integrales."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué problema de interfaz contribuyó al vuelco del ferry Herald of Free Enterprise (1987)?",
+   "correcta": "No había indicadores en el puente de si las puertas estaban cerradas",
+   "incorrectas": [
+    "Una conversión errónea de datos en el sistema de navegación",
+    "Una tarjeta que tapaba la luz de alarma de la válvula de lastre",
+    "Un fallo de la soldadura entre la rampa Ro-Ro y el casco"
+   ],
+   "explicacion": "Es un fallo de la interfaz entre el sistema y el operador: el puente no tenía información sobre el estado de las puertas. El barco volcó en menos de 90 segundos."
+  },
+  {
+   "tema": 7,
+   "pregunta": "En el accidente de Three Mile Island (1979), ¿qué falló en la interfaz con el operador?",
+   "correcta": "Una tarjeta tapaba la luz que indicaba el fallo de una válvula",
+   "incorrectas": [
+    "El software convirtió mal la velocidad de una bomba de refrigeración",
+    "No existía ningún sensor de temperatura en el núcleo del reactor",
+    "Una brida del circuito primario se soltó por un mal apriete"
+   ],
+   "explicacion": "La información existía, pero el operador no la veía. Llevó a mejoras en instrumentación, entrenamiento, protocolos de emergencia y comunicación."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Cuáles son los cuatro tipos «canónicos» de interfaces?",
+   "correcta": "Conexión física, flujo de energía, flujo de masa y flujo de información",
+   "incorrectas": [
+    "Mecánica, eléctrica, software y humana",
+    "Interna, externa, temporal y permanente",
+    "Requisitos, definición, control y verificación"
+   ],
+   "explicacion": "Para identificarlas se pregunta qué cruza la frontera entre dos elementos. La lista mecánica, eléctrica, datos, software, fluida, térmica, humana y funcional es otra clasificación por ejemplos."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Un cable Ethernet, ¿a qué tipo canónico de interfaz pertenece?",
+   "correcta": "A varios: conexión física, energía eléctrica e información",
+   "incorrectas": [
+    "Solo a flujo de información, porque transmite datos",
+    "Solo a conexión física, porque es un elemento enchufable",
+    "A flujo de masa, porque circula una corriente por el cable"
+   ],
+   "explicacion": "Una misma interfaz real puede pertenecer a varias categorías a la vez."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué característica tienen normalmente las interfaces de flujo de masa?",
+   "correcta": "Tienen dirección, de la fuente al consumidor",
+   "incorrectas": [
+    "Son siempre bidireccionales y simétricas en la DSM",
+    "No necesitan ninguna conexión física por debajo",
+    "Solo transportan gases, nunca líquidos ni sólidos"
+   ],
+   "explicacion": "Combustible, refrigerante, aire, gases de escape o incluso tóner: suelen tener una conexión física subyacente y dirección, por lo que no son simétricas en la DSM."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Al definir una interfaz de información, ¿qué hay que especificar además del dato que se transmite?",
+   "correcta": "Significado, formato, unidades, frecuencia, dirección y comportamiento ante fallos",
+   "incorrectas": [
+    "Solo el nombre de la variable, porque el resto lo decide cada equipo",
+    "El material del cable y el par de apriete de los conectores",
+    "El coste del sensor y el nombre del suministrador de cada lado"
+   ],
+   "explicacion": "No basta con decir qué dato pasa: dos equipos pueden enviar «velocidad» en unidades o formatos distintos y fallar al integrarse."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Por qué las interfaces externas suelen requerir un control especial?",
+   "correcta": "Porque unen elementos bajo distintas responsabilidades de diseño, suministro u operación",
+   "incorrectas": [
+    "Porque siempre son interfaces de flujo de masa con fluidos peligrosos",
+    "Porque solo aparecen al final del ciclo de vida, durante la retirada",
+    "Porque no pueden documentarse en un ICD y se acuerdan de palabra"
+   ],
+   "explicacion": "Las internas conectan elementos dentro del sistema (sensor-controlador-actuador); las externas lo conectan con otros sistemas, usuarios o el entorno."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué es la gestión de interfaces?",
+   "correcta": "Un proceso transversal que identifica, define, acuerda y controla las interfaces en todo el ciclo",
+   "incorrectas": [
+    "Una actividad puntual que se hace solo durante la integración final",
+    "La tarea de cada suministrador de diseñar su equipo sin contar con los demás",
+    "La prueba en la que se comprueba que el sistema sirve para la necesidad"
+   ],
+   "explicacion": "Incluye identificar, definir, asignar responsables, documentar y acordar, controlar los cambios y verificarlas en la integración. Reduce incompatibilidades, retrabajos y riesgos."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué documento define y controla cómo deben interactuar los dos lados de una interfaz?",
+   "correcta": "El ICD, Interface Control Document",
+   "incorrectas": [
+    "El IRD, Interface Requirements Document",
+    "El IDD, Interface Definition Document",
+    "El SRR, System Requirements Review"
+   ],
+   "explicacion": "IRD = qué necesito; ICD = qué acordamos entre ambos lados (conexiones, protocolos, mensajes, unidades, tolerancias, estados y errores); IDD = cómo lo implemento."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué describe el IDD (Interface Definition Document)?",
+   "correcta": "Cómo implementa un producto concreto su lado de la interfaz",
+   "incorrectas": [
+    "Qué necesita la interfaz: funciones, prestaciones y restricciones",
+    "Lo que acuerdan ambos lados sobre mensajes, unidades y tolerancias",
+    "La lista de stakeholders que participan en la definición del sistema"
+   ],
+   "explicacion": "El IRD recoge los requisitos de la interfaz, el ICD el acuerdo entre ambos lados y el IDD la implementación de un lado."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué es la integración según el bloque?",
+   "correcta": "Ensamblar progresivamente los elementos y comprobar que funcionan juntos",
+   "incorrectas": [
+    "Convertir el diseño en algo real fabricando, comprando o reutilizando",
+    "Comprobar que el sistema terminado sirve para la necesidad prevista",
+    "Entregar el sistema terminado al cliente o al entorno de operación"
+   ],
+   "explicacion": "Integrar no es solo conectar: se ensamblan subsistemas, se conectan flujos y se configura el software según la arquitectura y las interfaces, probando para detectar incompatibilidades."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué pregunta responde la verificación?",
+   "correcta": "¿Hemos construido bien el sistema?",
+   "incorrectas": [
+    "¿Hemos construido el sistema adecuado para el usuario?",
+    "¿Responde el sistema a la necesidad real del stakeholder?",
+    "¿Es rentable el sistema a lo largo de todo su ciclo de vida?"
+   ],
+   "explicacion": "Verificar es comprobar que el sistema cumple los requisitos especificados; validar es comprobar que satisface la necesidad real y el uso previsto."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Según el bloque, el bucle de validación mira hacia:",
+   "correcta": "La necesidad del stakeholder",
+   "incorrectas": [
+    "El interior del desarrollo y sus especificaciones",
+    "La consistencia interna del modelo de diseño",
+    "Los costes de fabricación de cada componente"
+   ],
+   "explicacion": "El bucle de verificación mira hacia dentro del desarrollo (requisitos, modelo, solución); el de validación, hacia fuera, a la necesidad y la función prevista."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué obliga a decidir la matriz de verificación para cada requisito?",
+   "correcta": "Cómo, cuándo, dónde y quién demostrará que se cumple",
+   "incorrectas": [
+    "Qué stakeholder propuso el requisito y con qué prioridad",
+    "Cuánto pesa cada requisito en la suma ponderada final",
+    "Qué alternativa de concepto cumple mejor el requisito"
+   ],
+   "explicacion": "Sus columnas son requisito, elemento, criterio, método, dónde, fase, responsable y resultado (p. ej. REQ-025 velocidad ≥ 15 kn, prueba en pruebas de mar)."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Comprobar pesando el dron completo que su masa es ≤ 8 kg es un ejemplo de verificación por:",
+   "correcta": "Inspección",
+   "incorrectas": [
+    "Análisis",
+    "Demostración",
+    "Prueba"
+   ],
+   "explicacion": "La inspección es una comprobación directa sin necesidad de operar el sistema (equipo correcto, dimensiones, masa)."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Comprobar mediante cálculo o simulación que la estructura soporta 3 veces la carga máxima es verificación por:",
+   "correcta": "Análisis",
+   "incorrectas": [
+    "Inspección",
+    "Demostración",
+    "Prueba"
+   ],
+   "explicacion": "El análisis usa cálculos, modelos, simulaciones o datos; es útil cuando el presupuesto no permite resolverlo todo con pruebas físicas."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué diferencia hay entre demostración y prueba?",
+   "correcta": "La demostración enseña que funciona; la prueba mide cuánto, cómo y en qué condiciones",
+   "incorrectas": [
+    "La demostración solo usa simulaciones; la prueba solo usa inspección visual del equipo",
+    "La demostración la hace el cliente y la prueba siempre la hace el suministrador",
+    "Son sinónimos: las dos miden prestaciones en condiciones controladas y repetibles"
+   ],
+   "explicacion": "Demostración: «mira, funciona» (despegue vertical). Prueba: se somete al sistema a condiciones definidas y se miden resultados (velocidad ≥ 50 km/h)."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Una patrullera alcanza 26,1 kn en pruebas (requisito ≥ 25 kn), pero la misión exige interceptar embarcaciones que van a 30 kn. ¿Qué ocurre?",
+   "correcta": "Está verificado, pero la capacidad no está validada",
+   "incorrectas": [
+    "Está validado, pero el requisito no está verificado",
+    "Está verificado y validado, porque supera el requisito",
+    "No está verificado ni validado, porque falló la prueba"
+   ],
+   "explicacion": "Que se cumplan todos los requisitos no garantiza que el sistema sirva: el requisito puede estar mal especificado."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Las pruebas de mar, la experiencia de estabilidad y la revisión pre-entrega se presentan en el bloque como ejemplos de:",
+   "correcta": "Validación en ingeniería naval",
+   "incorrectas": [
+    "Verificación durante el diseño, como las pruebas en canal",
+    "Análisis de riesgos cualitativo del astillero",
+    "Gestión de interfaces entre subcontratas"
+   ],
+   "explicacion": "La verificación naval incluye pruebas en canal, estudios de estabilidad, FEM e inspección de construcción; la validación, las pruebas de mar y la pre-entrega."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué diferencia hay entre un riesgo y un problema?",
+   "correcta": "El riesgo podría ocurrir; el problema ya ha ocurrido",
+   "incorrectas": [
+    "El riesgo afecta al coste; el problema afecta solo a las prestaciones",
+    "El riesgo es externo al proyecto; el problema siempre es técnico",
+    "No hay diferencia: los dos se gestionan en el registro de incidencias"
+   ],
+   "explicacion": "Un riesgo es un evento incierto que, si ocurre, afecta a los objetivos; se caracteriza por probabilidad e impacto (riesgo = P × I)."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué estructura propone el bloque para formular un riesgo?",
+   "correcta": "Debido a [causa], podría ocurrir [evento], provocando [consecuencia]",
+   "incorrectas": [
+    "Si [consecuencia], entonces [probabilidad] por [impacto] es el nivel",
+    "[Responsable] debe evitar [evento] antes de la fecha de [hito]",
+    "[Evento] ha ocurrido en [fase] y ha costado [importe] al proyecto"
+   ],
+   "explicacion": "Todo riesgo combina causa, evento, consecuencia y su probabilidad e impacto."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Qué diferencia hay entre el Plan de Gestión de Riesgos y el Registro de Riesgos?",
+   "correcta": "El plan fija las reglas del juego; el registro recoge los riesgos concretos",
+   "incorrectas": [
+    "El plan recoge los riesgos concretos; el registro fija los criterios de evaluación",
+    "El plan solo se usa en la oferta; el registro solo durante las pruebas de mar",
+    "El plan lo redacta el cliente; el registro lo redacta cada suministrador"
+   ],
+   "explicacion": "El plan define criterios de evaluación, tolerancia, responsabilidades, acciones, seguimiento y comunicación."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Con la escala del ejercicio (P e I de 1 a 4), un riesgo con P = 3 e I = 4 tiene un nivel de:",
+   "correcta": "12, inaceptable",
+   "incorrectas": [
+    "7, tolerable",
+    "12, significativo",
+    "9, significativo"
+   ],
+   "explicacion": "Nivel = P × I = 12. Clasificación: 1-3 insignificante, 4-6 tolerable, 8-9 significativo, 12-16 inaceptable."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Cuál de estas medidas reduce sobre todo el IMPACTO de un riesgo, no su probabilidad?",
+   "correcta": "Instalar redundancia o sistemas de respaldo",
+   "incorrectas": [
+    "Hacer pruebas tempranas de integración",
+    "Construir prototipos antes de fabricar",
+    "Aumentar el control de las interfaces"
+   ],
+   "explicacion": "Reducen el impacto: redundancia, respaldo, proveedor alternativo, márgenes, planes de contingencia, diseño tolerante a fallos. Las otras reducen la probabilidad."
+  },
+  {
+   "tema": 8,
+   "pregunta": "Tras pruebas HIL tempranas, un riesgo pasa de P = 3, I = 4 a P = 2, I = 4. ¿Qué se puede afirmar?",
+   "correcta": "Se ha reducido la probabilidad y el riesgo residual es 8",
+   "incorrectas": [
+    "Se ha reducido el impacto y el riesgo residual es 6",
+    "El riesgo queda eliminado y puede cerrarse en el registro",
+    "El riesgo residual es 8, así que el proyecto puede continuar sin más"
+   ],
+   "explicacion": "Residual = 2 × 4 = 8 (significativo). Si con eso se puede seguir no lo dice la matriz: depende de los criterios del Plan de Gestión de Riesgos."
+  },
+  {
+   "tema": 8,
+   "pregunta": "¿Cuáles son las cuatro acciones del seguimiento y control de riesgos?",
+   "correcta": "Monitorizar, revisar las medidas, actuar y actualizar",
+   "incorrectas": [
+    "Identificar, evaluar, aceptar y cerrar",
+    "Planificar, delegar, auditar y certificar",
+    "Inspeccionar, analizar, demostrar y probar"
+   ],
+   "explicacion": "Gestionar un riesgo no termina al decidir una medida: hay que comprobar si funciona, cerrar riesgos, incorporar nuevos y comunicar cambios."
+  },
+  {
+   "tema": 9,
+   "pregunta": "Según el bloque, ¿qué engloba la transición?",
+   "correcta": "Entrega, formación, documentación, aceptación y puesta en servicio",
+   "incorrectas": [
+    "Explotación, mantenimiento, repuestos y actualizaciones",
+    "Desactivación, desmantelamiento y reciclaje del sistema",
+    "Definición de requisitos, arquitectura y diseño detallado"
+   ],
+   "explicacion": "La operación incluye explotación, mantenimiento, repuestos y modificaciones; la retirada, desactivación, desmantelamiento y eliminación o reciclaje."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué se pide en el proceso de entrega respecto a los modos de operación?",
+   "correcta": "Definirlos y documentar cómo actuar en condiciones normales y anormales",
+   "incorrectas": [
+    "Dejarlos abiertos para que el operador los defina después en servicio",
+    "Definir solo los modos normales, porque los anormales no son previsibles",
+    "Copiarlos del sistema anterior sin revisarlos con el usuario"
+   ],
+   "explicacion": "Hay que «imaginar lo posible y lo imposible» y diseñar para facilitar la operación, en concurrencia con el ALI."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué busca el Apoyo Logístico Integrado (ALI, «Design for Support»)?",
+   "correcta": "Que el sistema pueda operar y mantenerse toda su vida a un coste sostenible",
+   "incorrectas": [
+    "Reducir al mínimo el precio de compra del sistema en la oferta",
+    "Organizar el transporte del sistema hasta el cliente en la entrega",
+    "Garantizar que el sistema se diseñe sin tener en cuenta el mantenimiento"
+   ],
+   "explicacion": "La sostenibilidad del sistema se diseña desde el principio: no basta con que funcione, tiene que poder mantenerse."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Cuáles son los tres objetivos del ALI según el bloque?",
+   "correcta": "Disponibilidad, fiabilidad y mantenibilidad",
+   "incorrectas": [
+    "Coste, plazo y prestaciones",
+    "Seguridad, calidad y normativa",
+    "Verificación, validación y transición"
+   ],
+   "explicacion": "Disponible cuando se necesita, que funcione el tiempo esperado y que se recupere rápido ante un fallo."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué es la mantenibilidad en el contexto del ALI?",
+   "correcta": "Que el sistema pueda recuperarse rápidamente cuando aparece un fallo",
+   "incorrectas": [
+    "Que el sistema esté disponible en el momento en que se necesita",
+    "Que el sistema funcione sin fallar durante el tiempo esperado",
+    "Que el sistema pueda desmontarse y reciclarse al final de su vida"
+   ],
+   "explicacion": "Disponibilidad = estar cuando se necesita; fiabilidad = funcionar el tiempo esperado; mantenibilidad = recuperarse rápido."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué incluye el coste del ciclo de vida (LCC)?",
+   "correcta": "Adquisición, operación, soporte, modernización y retirada",
+   "incorrectas": [
+    "Solo el precio de compra y la garantía del astillero",
+    "Adquisición y operación; el soporte se paga aparte del LCC",
+    "Solo los costes de diseño y de construcción del prototipo"
+   ],
+   "explicacion": "LCC = C_adquisición + C_operación + C_soporte + C_modernización + C_retirada: todo lo necesario durante la vida útil."
+  },
+  {
+   "tema": 9,
+   "pregunta": "Según el bloque, en ALI el objetivo económico es:",
+   "correcta": "Disponer de la capacidad necesaria toda la vida a un coste razonable",
+   "incorrectas": [
+    "Minimizar el coste de compra aunque suba el de mantenimiento",
+    "Maximizar el número de repuestos almacenados a bordo",
+    "Retrasar todas las decisiones de soporte hasta la operación"
+   ],
+   "explicacion": "Las decisiones de diseño condicionan el coste futuro: el LCC es una herramienta de decisión de diseño."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué es la OTACV citada en el bloque?",
+   "correcta": "La Oficina Técnica de Apoyo al Ciclo de Vida de los submarinos",
+   "incorrectas": [
+    "La Organización Técnica de Aceptación y Calidad de Verificación",
+    "Un convenio internacional sobre reciclaje de buques de guerra",
+    "Una herramienta PLM para gestionar la configuración del buque"
+   ],
+   "explicacion": "La forman DGAM, Armada, Navantia como autoridad técnica y otros suministradores; busca navegación segura, costes de sostenimiento optimizados y máxima disponibilidad."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué es el IHM en el reciclaje de buques?",
+   "correcta": "El inventario de materiales peligrosos presentes a bordo",
+   "incorrectas": [
+    "El índice de horas de mantenimiento acumuladas por el buque",
+    "El informe de homologación de la instalación de reciclaje",
+    "El plan de hitos de desmantelamiento acordado con la IMO"
+   ],
+   "explicacion": "Inventory of Hazardous Materials: permite conocer e identificar los materiales peligrosos del buque."
+  },
+  {
+   "tema": 9,
+   "pregunta": "Sobre el Convenio de Hong Kong (IMO), ¿qué es correcto?",
+   "correcta": "Se adoptó en 2009 y está en vigor desde el 26 de junio de 2025",
+   "incorrectas": [
+    "Se adoptó en 2013 y solo afecta a buques con bandera de la UE",
+    "Solo regula las instalaciones de reciclaje, no el diseño del buque",
+    "España aún no se ha adherido y no le es de aplicación"
+   ],
+   "explicacion": "Cubre diseño, construcción, operación, preparación para el reciclaje e instalaciones, con inspección y certificación. España se adhirió en 2021."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué establece el Reglamento (UE) 1257/2013?",
+   "correcta": "El uso de instalaciones de reciclaje autorizadas para buques de bandera UE",
+   "incorrectas": [
+    "La obligación de desguazar todos los buques con más de 25 años",
+    "La prohibición total de reutilizar equipos de buques retirados",
+    "Los criterios de estabilidad de los buques en navegación"
+   ],
+   "explicacion": "También pide gestionar los materiales peligrosos durante la vida del buque y mantiene una Lista Europea de instalaciones autorizadas."
+  },
+  {
+   "tema": 9,
+   "pregunta": "¿Qué significa el enfoque «cradle to grave» que destaca la IMO?",
+   "correcta": "Considerar el buque desde su diseño hasta su reciclaje al final de la vida",
+   "incorrectas": [
+    "Diseñar solo la fase de construcción, desde la grada hasta la botadura",
+    "Garantizar el buque desde la entrega hasta que acaba la garantía",
+    "Hundir el buque al final de su vida para crear arrecifes artificiales"
+   ],
+   "explicacion": "Muchos materiales y equipos pueden reutilizarse o reciclarse; la retirada debe planificarse para proteger personas y medioambiente."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué diferencia hay entre una review y un decision gate?",
+   "correcta": "La review aporta evidencias; el gate toma la decisión",
+   "incorrectas": [
+    "La review toma la decisión; el gate solo recoge la documentación",
+    "La review es informal y el gate es la única revisión documentada",
+    "Son lo mismo: dos nombres para el mismo hito del calendario"
+   ],
+   "explicacion": "En el gate, con los resultados de la revisión, se decide continuar, continuar con acciones o no continuar."
+  },
+  {
+   "tema": 10,
+   "pregunta": "Según el bloque, ¿cuándo avanza el desarrollo a la siguiente etapa?",
+   "correcta": "Cuando se demuestra madurez suficiente para pasar a ella",
+   "incorrectas": [
+    "Cuando se cumple la fecha prevista en el calendario inicial",
+    "Cuando el cliente ha pagado el hito anterior del contrato",
+    "Cuando todas las disciplinas han terminado su diseño detallado"
+   ],
+   "explicacion": "Los hitos representan niveles de madurez, no simples fechas (caso F-110: la CDR prevista para 2020 se completó en 2022)."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué revisión confirma la necesidad de negocio y debe hacerse antes de desarrollar el concepto?",
+   "correcta": "BRR, Business Requirement Review",
+   "incorrectas": [
+    "SRR, System Requirement Review",
+    "SAR, System Acceptance Review",
+    "TRR, Test Readiness Review"
+   ],
+   "explicacion": "La BRR evita «hacer el diseño perfecto del sistema equivocado»: confirma que los objetivos del sistema responden a los del negocio."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué supone una SRR exitosa?",
+   "correcta": "Congela los requisitos del programa",
+   "incorrectas": [
+    "Aprueba la línea base de diseño detallado",
+    "Transfiere la propiedad del sistema al comprador",
+    "Autoriza el comienzo de las pruebas de validación"
+   ],
+   "explicacion": "La SRR confirma los requisitos de alto nivel, su trazabilidad y viabilidad, y concreta las TPM."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué evalúa la SDR/MDR (System/Mission Definition Review)?",
+   "correcta": "Si la arquitectura responde a los requisitos y todos están asignados",
+   "incorrectas": [
+    "Si el personal y el material para producir están disponibles",
+    "Si los medios y procedimientos de prueba están preparados",
+    "Si el producto entregado cumple las expectativas del cliente"
+   ],
+   "explicacion": "Su pregunta es «¿la solución propuesta parece viable?»; su éxito permite pasar al diseño de la arquitectura y comenzar la adquisición."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué aprueba una PDR exitosa?",
+   "correcta": "La línea base de diseño, y autoriza el diseño final",
+   "incorrectas": [
+    "La aceptación final del sistema por parte del comprador",
+    "Los planes de producción y el comienzo de la fabricación",
+    "La necesidad de negocio que justifica el proyecto"
+   ],
+   "explicacion": "La PDR demuestra que el diseño preliminar cumple los requisitos con riesgo aceptable, con plan de riesgos e interfaces identificadas."
+  },
+  {
+   "tema": 10,
+   "pregunta": "En la CDR, ¿qué debe ocurrir con los issues abiertos previamente?",
+   "correcta": "Estar cerrados o con plan de cierre dentro de calendario",
+   "incorrectas": [
+    "Trasladarse sin más a la fase de operación del sistema",
+    "Ignorarse si no afectan al presupuesto aprobado",
+    "Reabrirse para volver a discutir los requisitos"
+   ],
+   "explicacion": "La CDR aprueba las líneas de referencia de construcción, los planes de producción, verificación, integración y pruebas y los desarrollos de software."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué comprueba la PRR (Production Readiness Review)?",
+   "correcta": "Si personas y material necesarios para producir están disponibles",
+   "incorrectas": [
+    "Si los sistemas están listos para integrarse en el calendario fijado",
+    "Si los medios y procedimientos para las pruebas están disponibles",
+    "Si los objetivos del sistema responden a los del negocio"
+   ],
+   "explicacion": "PRR y SIR son revisiones distintas: la SIR asegura que los sistemas están listos para integrarse, con planes y procedimientos."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué asegura la TRR (Test Readiness Review)?",
+   "correcta": "Que elementos, instalaciones, procedimientos y personal de prueba están listos",
+   "incorrectas": [
+    "Que el diseño está maduro para fabricar a escala real",
+    "Que el comprador acepta el producto y comienza la garantía",
+    "Que la arquitectura asigna todos los requisitos a funciones"
+   ],
+   "explicacion": "También verifica los procedimientos de captura y evaluación de datos; superarla permite empezar las pruebas de validación."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Por qué la SAR (System Acceptance Review) es especialmente importante?",
+   "correcta": "Porque conlleva la transferencia de propiedad al comprador",
+   "incorrectas": [
+    "Porque es la primera revisión y define la necesidad de negocio",
+    "Porque congela los requisitos antes de diseñar la arquitectura",
+    "Porque autoriza a cortar acero y comenzar la construcción"
+   ],
+   "explicacion": "Implica pagos, comienzo de la garantía, liberación de avales, etc. Revisa que se hayan superado todas las pruebas de validación acordadas."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué enseña el caso de la F-110 en el bloque?",
+   "correcta": "Que los hitos son niveles de madurez, no simples fechas",
+   "incorrectas": [
+    "Que la CDR debe hacerse siempre antes de la SRR",
+    "Que la CDR puede omitirse en buques de guerra",
+    "Que retrasar una revisión elimina los riesgos del programa"
+   ],
+   "explicacion": "La CDR, prevista para finales de 2020, pasó a 2022 y se completó entonces: se avanza cuando hay madurez."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué es un PLM (Product Lifecycle Management)?",
+   "correcta": "Gestión de la evolución y madurez de toda la información del producto en su ciclo",
+   "incorrectas": [
+    "Un programa de cálculo estructural por elementos finitos del buque",
+    "Un método multicriterio para seleccionar el concepto de diseño",
+    "El plan de mantenimiento preventivo que se entrega con el buque"
+   ],
+   "explicacion": "Da acceso controlado a la información y su configuración, controla quién accede y mantiene la trazabilidad. Ejemplos: TeamCenter, Windchill, Enovia."
+  },
+  {
+   "tema": 10,
+   "pregunta": "Según el bloque, ¿cuál es el verdadero problema que resuelve un PLM?",
+   "correcta": "Mantener la información coherente y controlada en todo el ciclo",
+   "incorrectas": [
+    "Generar más información técnica en menos tiempo",
+    "Sustituir a las herramientas CAD/CAE por un solo programa",
+    "Eliminar la necesidad de revisiones formales del diseño"
+   ],
+   "explicacion": "Hay muchos sistemas, proveedores, miles de requisitos y versiones: el problema no es generar información sino mantenerla coherente."
+  },
+  {
+   "tema": 10,
+   "pregunta": "¿Qué es el hilo digital?",
+   "correcta": "La conexión trazable de la información del sistema a lo largo de su ciclo",
+   "incorrectas": [
+    "El cableado de datos que une los equipos de a bordo",
+    "El registro de llamadas entre astillero y suministradores",
+    "La firma electrónica con la que se aprueba la SAR"
+   ],
+   "explicacion": "El PLM mantiene ese hilo, enlazando requisitos, modelos, configuración y cambios."
+  },
+  {
+   "tema": 10,
+   "pregunta": "Según el bloque, ¿qué ocurre si los datos del PLM son incorrectos?",
+   "correcta": "Que se toman decisiones incorrectas",
+   "incorrectas": [
+    "Que el PLM los corrige automáticamente",
+    "Que solo afecta a la documentación, no al diseño",
+    "Que la herramienta impide aprobar cualquier cambio"
+   ],
+   "explicacion": "El reto del PLM no es solo tecnológico: requiere información de calidad, disciplina, responsabilidades claras e integración con CAD/CAE, ERP y producción."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué es el tailoring en ingeniería de sistemas?",
+   "correcta": "Adaptar procesos, actividades y documentación al proyecto manteniendo el rigor",
+   "incorrectas": [
+    "Eliminar los procesos de ingeniería de sistemas que retrasan el proyecto",
+    "Aplicar todos los procesos de la norma en todos los proyectos por igual",
+    "Copiar el proceso de un proyecto anterior de tamaño parecido"
+   ],
+   "explicacion": "Adaptar no significa eliminar rigor, sino aplicar el rigor adecuado al contexto."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué norma de ingeniería de sistemas cubre procesos y etapas del ciclo de vida y sirve de marco para el tailoring?",
+   "correcta": "ISO/IEC/IEEE 15288",
+   "incorrectas": [
+    "ISO 9001",
+    "ISO 14001",
+    "IEC 61508"
+   ],
+   "explicacion": "La ISO/IEC/IEEE 15288 es el estándar de procesos del ciclo de vida de sistemas citado en el bloque."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué diferencia hay entre el tailoring a nivel de organización y a nivel de proyecto?",
+   "correcta": "La organización adapta normas externas a sus procesos; el proyecto adapta esos procesos a sus necesidades",
+   "incorrectas": [
+    "La organización adapta cada proyecto; el proyecto adapta las normas internacionales",
+    "Solo existe el de proyecto; la organización siempre aplica la norma sin cambios",
+    "El de organización lo decide el cliente; el de proyecto, cada subcontratista"
+   ],
+   "explicacion": "La organización define el marco común (estándares, procesos, plantillas); el proyecto lo adapta según complejidad, criticidad, riesgo, duración y recursos."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Cuánta ingeniería de sistemas hay que aplicar según el bloque?",
+   "correcta": "Tanta como requieran el riesgo y la complejidad del proyecto",
+   "incorrectas": [
+    "La máxima posible en todos los casos, por seguridad",
+    "La mínima que pida el contrato, para ahorrar coste",
+    "La misma cantidad en todos los proyectos de la empresa"
+   ],
+   "explicacion": "Muy poco rigor trae errores, retrabajos y problemas de integración; demasiado, burocracia, coste y tiempo."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué consecuencia tiene aplicar demasiado rigor?",
+   "correcta": "Exceso de documentación, coste, tiempo y burocracia",
+   "incorrectas": [
+    "Más errores de integración y riesgos sin detectar",
+    "Menos esfuerzo inicial y más retrabajos posteriores",
+    "Pérdida de trazabilidad de los requisitos del sistema"
+   ],
+   "explicacion": "Los errores, retrabajos y riesgos no detectados son consecuencia de aplicar muy poco rigor."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Cuál de estos factores aumenta el rigor necesario?",
+   "correcta": "Que haya tecnologías nuevas y requisitos inmaduros",
+   "incorrectas": [
+    "Que el proyecto repita un diseño ya probado y sencillo",
+    "Que intervenga una sola organización con pocos interfaces",
+    "Que las consecuencias de un fallo sean poco importantes"
+   ],
+   "explicacion": "Aumentan el rigor: complejidad, criticidad, riesgo e incertidumbre, número de stakeholders y requisitos regulatorios o contractuales."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Cuál es un error habitual al hacer tailoring?",
+   "correcta": "Confundir menos documentación con menos rigor",
+   "incorrectas": [
+    "Justificar cada adaptación y obtener su aprobación",
+    "Revisar la adaptación si cambian los riesgos del proyecto",
+    "Involucrar a los stakeholders en la decisión de adaptar"
+   ],
+   "explicacion": "Otros errores: copiar el tailoring de otro proyecto, aplicarlo todo «por si acaso», eliminar actividades solo para ahorrar tiempo o decidir sin los stakeholders."
+  },
+  {
+   "tema": 11,
+   "pregunta": "Al hacer tailoring, ¿qué se hace con las adaptaciones?",
+   "correcta": "Justificarlas, aprobarlas y revisarlas si cambian las circunstancias",
+   "incorrectas": [
+    "Aplicarlas sin documentar, porque son decisiones internas del equipo",
+    "Fijarlas al principio y no volver a revisarlas durante el proyecto",
+    "Delegarlas en el suministrador principal sin aprobación del cliente"
+   ],
+   "explicacion": "El tailoring no elimina actividades arbitrariamente: adapta el esfuerzo manteniendo los resultados necesarios."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué elementos pueden adaptarse con el tailoring?",
+   "correcta": "Procesos, actividades, reviews, documentación, métodos y herramientas",
+   "incorrectas": [
+    "Solo la documentación; los procesos y revisiones son fijos",
+    "Solo las herramientas informáticas que usa el equipo",
+    "Los requisitos del cliente, para reducir el alcance del contrato"
+   ],
+   "explicacion": "Se adapta cómo se hace la ingeniería, no lo que el sistema debe cumplir."
+  },
+  {
+   "tema": 11,
+   "pregunta": "¿Qué relación resume el bloque sobre el grado de tailoring?",
+   "correcta": "Más complejidad, criticidad y riesgo → más rigor y formalidad",
+   "incorrectas": [
+    "Más complejidad → menos rigor, para no retrasar el proyecto",
+    "Más stakeholders → menos revisiones, para simplificar la gestión",
+    "Más normativa aplicable → menos evidencias, porque ya está regulado"
+   ],
+   "explicacion": "El marco de IS es común, pero debe adaptarse a la complejidad, criticidad y riesgo de cada proyecto (p. ej. una lancha frente a un submarino)."
+  }
+ ]
+}
