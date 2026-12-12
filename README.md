@@ -2,7 +2,7 @@
 
 Apuntes y material de la asignatura (máster).
 
-**2º parcial (miércoles 16/12, 15:00), por dónde empezar:** el [plan de estudio](<plan de estudio/README.md>), con 7 sesiones en orden (unas 12 h) y un extra: teoría de los Bloques 3 y 4 con preguntas de desarrollo, problemas de propagación y de geotecnia, y un simulacro. Hay además un [plan más largo](<parcial 2/00 - Plan de estudio 2o parcial.md>), pensado para un examen en enero, con más problemas de propagación (rotura e Iribarren).
+**2º parcial (miércoles 16/12, 15:00), por dónde empezar:** el [plan de estudio](<plan de estudio/README.md>), con 9 sesiones en orden (unas 13 h): geotecnia (perfiles de tensiones y Mohr), propagación (refracción y difracción), teoría de los Bloques 3 y 4 con preguntas de desarrollo y un simulacro. Hay además un [plan más largo](<parcial 2/00 - Plan de estudio 2o parcial.md>), pensado para un examen en enero, con más problemas de propagación (rotura e Iribarren).
 
 **1er parcial:** la carpeta [`parcial 1/`](<parcial 1/>) tiene el plan día a día del 1er parcial (28/10), en el orden en que hay que estudiar, con enlaces a todo el material.
 
@@ -38,7 +38,9 @@ Contenido:
 - 04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf
 - 05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf
 - parcial 2/ (plan de estudio del 2º parcial, resumen y test de teoría de los Bloques 3 y 4)
-- 06-geotecnia/apuntes/ (fotos de los apuntes de clase de geotecnia)
+- 06-geotecnia/ (fotos de los apuntes de clase y capítulo 5 de reconocimiento del fondo)
+- 07-propagacion/ (ejercicios 6 y 7 de propagación y tablas de difracción)
+- plan de estudio/ (plan del 2º parcial por sesiones)
 - parcial 1/ (plan general + un archivo por día, numerados en orden de estudio)
 - "02-mecanica-de-ondas/audios/Guion audio Dia 2b - Sabado - Trayectorias, estacionarias y grupos.md"
 - scripts/resumenes/ (generadores de los resúmenes en PDF; cada ecuación lleva su leyenda de términos)

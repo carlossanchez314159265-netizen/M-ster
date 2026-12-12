@@ -1,17 +1,16 @@
-# Sesión 3 · Mareas y marea meteorológica (teoría) · 2 h
+# Sesión 4 · Mareas y marea meteorológica (teoría) · 1,5 h
 
-[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Geotecnia →](<4 - Geotecnia.md>)
+[← Sesión 3](<3 - Geotecnia I - perfiles de tensiones.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 5 · Geotecnia II →](<5 - Geotecnia II - Mohr y polo.md>)
 
 **Objetivo de cierre:** las 14 preguntas escritas a mano y corregidas, con tus ✗ apuntadas.
 
 ## Pasos
 
 1. **Repaso de la sesión 1 (10 min).** Vuelve a escribir solo las preguntas de viento que marcaste con ✗. [Ir a la sesión 1](<1 - Viento (teoria).md#preguntas>).
-2. **Lectura (30 min).** En el [resumen](<../parcial 2/Resumen teoria Bloques 3 y 4.md#bloque-4--corrientes-y-nivel-del-mar>), Bloque 4, secciones 0, 1 y 2. Con las [diapositivas del Bloque 4](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>) al lado, mira las figuras de las págs. 9–16 del PDF (fuerza generadora, abultamientos, vivas y muertas, anfidrómicos) y 23–28 (meteorológica, seiches, rissaga).
-3. **Preguntas 1 a 8 (40 min).** Marea astronómica. [Ir a las preguntas](#preguntas).
-4. **Descanso (5 min).**
-5. **Preguntas 9 a 14 (25 min).** Marea meteorológica, seiches e infragravitatorias.
-6. **Test rápido (10 min).** En el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra los temas «Marea astronómica» y «Meteorológica y seiches» y haz 15 preguntas.
+2. **Lectura (20 min).** En el [resumen](<../parcial 2/Resumen teoria Bloques 3 y 4.md#bloque-4--corrientes-y-nivel-del-mar>), Bloque 4, secciones 0, 1 y 2. Con las [diapositivas del Bloque 4](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>) al lado, mira las figuras de las págs. 9–16 del PDF (fuerza generadora, abultamientos, vivas y muertas, anfidrómicos) y 23–28 (meteorológica, seiches, rissaga).
+3. **Preguntas 1 a 8 (35 min).** Marea astronómica. [Ir a las preguntas](#preguntas).
+4. **Preguntas 9 a 14 (25 min).** Marea meteorológica, seiches e infragravitatorias.
+5. **Test rápido (opcional, 10 min).** En el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra los temas «Marea astronómica» y «Meteorológica y seiches» y haz 15 preguntas.
 
 ## Preguntas
 
@@ -129,4 +128,4 @@ Las **infragravitatorias** (25 s – 5 min) **nacen de los grupos de olas**: baj
 
 ---
 
-[← Sesión 2](<2 - Problemas de propagacion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 4 · Geotecnia →](<4 - Geotecnia.md>)
+[← Sesión 3](<3 - Geotecnia I - perfiles de tensiones.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 5 · Geotecnia II →](<5 - Geotecnia II - Mohr y polo.md>)

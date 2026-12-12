@@ -7,4 +7,6 @@ Fotos de los apuntes de clase:
 - [Reconocimiento del fondo marino (fases, geofísica, CPT)](<apuntes/apuntes_03_reconocimiento_fondo_marino.jpg>)
 - [CPT: punta y fuste; tipos de cimentaciones offshore](<apuntes/apuntes_04_ensayo_penetracion_y_cimentaciones.jpg>)
 
-Se estudian en las sesiones S7 y S8 del [plan del 2º parcial](<../parcial 2/00 - Plan de estudio 2o parcial.md>), que tiene problemas de práctica resueltos (G1–G4).
+Diapositivas del profesor: [Capítulo 5 · Reconocimiento del fondo marino](<Capitulo 5 - Reconocimiento del fondo marino.pdf>) (fases, geofísica, CPT, SPT, toma de muestras).
+
+Los ejercicios de geotecnia del profesor están en [`examenes/`](<../examenes/2o parcial - Ejercicios del profesor (13-01-2026 y 13-01-2025).pdf>) (páginas 5 y 6). Se estudian en las sesiones 3 y 5 del [plan de estudio](<../plan de estudio/README.md>), con la solución.

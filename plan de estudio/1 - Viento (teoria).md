@@ -1,16 +1,15 @@
-# Sesión 1 · Viento (teoría) · 2 h
+# Sesión 1 · Viento (teoría) · 1,5 h
 
-[← Volver al plan](README.md) · Siguiente: [Sesión 2 · Problemas de propagación →](<2 - Problemas de propagacion.md>)
+[← Volver al plan](README.md) · Siguiente: [Sesión 2 · Propagación I →](<2 - Propagacion I - refraccion.md>)
 
 **Objetivo de cierre:** las 14 preguntas escritas a mano y corregidas, con tus ✗ apuntadas.
 
 ## Pasos
 
-1. **Lectura (35 min).** Lee el Bloque 3 del [resumen](<../parcial 2/Resumen teoria Bloques 3 y 4.md#bloque-3--viento-y-variables-atmosféricas>), secciones 1 a 5. Con las [diapositivas del Bloque 3](<../04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf>) al lado, mira estas figuras: págs. 10–13 del PDF (fuerzas, geostrófico, borrasca y anticiclón, capa límite), 17–20 (perfil y estabilidad), 24 (promedios) y 43–51 (del dato al diseño).
-2. **Preguntas 1 a 7 (40 min).** Física del viento y viento en superficie. [Ir a las preguntas](#preguntas).
-3. **Descanso (5 min).**
-4. **Preguntas 8 a 14 (30 min).** Clima, datos y diseño.
-5. **Test rápido (10 min).** Abre el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra los temas de viento y haz 15 preguntas.
+1. **Lectura (25 min).** Lee el Bloque 3 del [resumen](<../parcial 2/Resumen teoria Bloques 3 y 4.md#bloque-3--viento-y-variables-atmosféricas>), secciones 1 a 5. Con las [diapositivas del Bloque 3](<../04-viento/Oceanografia - Bloque 3 - Viento y variables atmosfericas.pdf>) al lado, mira estas figuras: págs. 10–13 del PDF (fuerzas, geostrófico, borrasca y anticiclón, capa límite), 17–20 (perfil y estabilidad), 24 (promedios) y 43–51 (del dato al diseño).
+2. **Preguntas 1 a 7 (35 min).** Física del viento y viento en superficie. [Ir a las preguntas](#preguntas).
+3. **Preguntas 8 a 14 (30 min).** Clima, datos y diseño.
+4. **Test rápido (opcional, 10 min).** Abre el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra los temas de viento y haz 15 preguntas.
 
 ## Preguntas
 
@@ -130,4 +129,4 @@ La operabilidad es la fracción del tiempo bajo el límite de la operación; se 
 
 ---
 
-[← Volver al plan](README.md) · Siguiente: [Sesión 2 · Problemas de propagación →](<2 - Problemas de propagacion.md>)
+[← Volver al plan](README.md) · Siguiente: [Sesión 2 · Propagación I →](<2 - Propagacion I - refraccion.md>)

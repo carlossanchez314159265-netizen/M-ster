@@ -1,0 +1,43 @@
+# Sesión 6 · Propagación II: difracción · 1,5 h
+
+[← Sesión 5](<5 - Geotecnia II - Mohr y polo.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 7 · Corrientes y nivel del mar →](<7 - Corrientes y nivel del mar (teoria).md>)
+
+Los ejercicios 6 y 7 de clase llevan el oleaje hasta el morro de un dique y después lo meten detrás con las **tablas de difracción**. El 7 junta todo: indefinidas, refracción hasta el morro, difracción hasta un punto abrigado y longitud de dique necesaria.
+
+**Objetivo de cierre:** el ejercicio 7 hecho sin mirar hasta el apartado 3, y saber leer e interpolar las tablas.
+
+## Pasos
+
+1. **Repaso de la sesión 2 (10 min).** Sin mirar, escribe la [receta de refracción](<2 - Propagacion I - refraccion.md#receta>).
+2. **Receta de difracción (10 min).** Lee la [receta](#receta) de abajo y mira el dibujo de la primera página de las [tablas de difracción](<../07-propagacion/Tablas de difraccion.pdf>): ahí se ven θ, α, R y L.
+3. **Ejercicio 6 (20 min).** [Enunciado y solución](<../07-propagacion/Ejercicio 6 - Propagacion de oleaje (difraccion).pdf>). Tapa la página 2. Busca en las tablas los K_D de θ = 130° y 140° con α = 0°.
+4. **Ejercicio 7 (40 min).** [Enunciado y solución](<../07-propagacion/Ejercicio 7 - Propagacion de oleaje (refraccion y difraccion).pdf>). Hazlo sin mirar los apartados 1 a 3; el apartado 4 (tanteo de b) léelo resuelto. Al corregir, mira los [comentarios](#comentarios-al-ejercicio-7).
+5. **Rehaz lo fallado (10 min).**
+
+## Receta
+
+1. **Oleaje en el morro (M):** como en la sesión 2 (indefinidas → dispersión en h → Snell → Ks, Kr → H_M).
+2. **Geometría de la difracción** (dibujo de las tablas): el dique va de su arranque al morro.
+   - **θ:** ángulo entre el dique y la dirección de avance del oleaje, medido desde el dique. Si el oleaje llega con θ_M respecto a la normal del dique, **θ = 90° + θ_M** (o 90° − θ_M, según de qué lado venga: haz el dibujo).
+   - **R:** distancia del **morro** al punto P. **α:** ángulo en el morro entre el dique y la recta morro–P.
+   - **R/L**, con la L del oleaje en esa profundidad (no L₀).
+3. **Tablas:** una tabla por cada θ (de 10° en 10°), con filas de R/L y columnas de α. Lee los cuatro valores que rodean tu caso e **interpola dos veces** (primero en α o R/L, luego en θ).
+4. **Altura en P:** **H_P = K_D · H_M**.
+5. **Al revés** (cuánto alargar el dique, o a qué distancia atracar): K_D necesario = H_admisible/H_M; tantea la geometría hasta que K_D de las tablas baje a ese valor.
+
+**Trampas:** usar L₀ en R/L · medir α o θ desde la normal en vez de desde el dique · olvidar que, al alargar el dique, cambian a la vez R y α.
+
+## Comentarios al ejercicio 7
+
+He repetido las cuentas del profesor y cuadran:
+
+- **1.** NW con la costa mirando al norte: **θ₀ = 45°**. L₀ = **306,0 m**, C₀ = **21,86 m/s**, Cg₀ = **10,93 m/s**.
+- **2.** En h = 10 m: L = **133,9 m**, C = **9,56 m/s**, Cg = **8,93 m/s**, θ_M = **18,0°**, Ks = 1,106, Kr = 0,862 → **H_M = 2,39 m**.
+- **3.** θ = 90° + 18,0° = **108,0°**; P está a 270 m en horizontal y 300 m en vertical del morro → **R = 403,6 m** (R/L ≈ 3) y **α = 48,0°**. Con las tablas, K_D ≈ 0,139 → **H_P = 0,33 m > 0,2 m: no cumple**.
+- **4.** Hace falta K_D ≤ 0,2/2,385 = 0,084. Con b = 500 m, K_D = 0,082; con **b = 480 m, K_D = 0,0837**, que ya cumple: **b ≈ 480 m**.
+
+Lo que debes llevar automático: el dibujo con θ, α y R, y la doble interpolación en las tablas.
+
+---
+
+[← Sesión 5](<5 - Geotecnia II - Mohr y polo.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 7 · Corrientes y nivel del mar →](<7 - Corrientes y nivel del mar (teoria).md>)

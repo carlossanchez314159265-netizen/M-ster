@@ -1,6 +1,6 @@
-# Sesión 5 · Corrientes y nivel del mar en el diseño (teoría) · 1,5 h
+# Sesión 7 · Corrientes y nivel del mar en el diseño (teoría) · 1,25 h
 
-[← Sesión 4](<4 - Geotecnia.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)
+[← Sesión 6](<6 - Propagacion II - difraccion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 8 · Simulacro →](<8 - Simulacro de examen.md>)
 
 Si el lunes vas justo por el examen de IINT, haz al menos las preguntas 1 a 12 y deja el test rápido.
 
@@ -8,12 +8,12 @@ Si el lunes vas justo por el examen de IINT, haz al menos las preguntas 1 a 12 y
 
 ## Pasos
 
-1. **Repaso de la sesión 3 (10 min).** Vuelve a escribir solo las preguntas de mareas que marcaste con ✗. [Ir a la sesión 3](<3 - Mareas y marea meteorologica (teoria).md#preguntas>).
+1. **Repaso de la sesión 4 (10 min).** Vuelve a escribir solo las preguntas de mareas que marcaste con ✗. [Ir a la sesión 4](<4 - Mareas y marea meteorologica (teoria).md#preguntas>).
 2. **Lectura (20 min).** En el [resumen](<../parcial 2/Resumen teoria Bloques 3 y 4.md#3-corrientes>), Bloque 4, secciones 3, 4 y 5. Con las [diapositivas del Bloque 4](<../05-corrientes-y-nivel-del-mar/Oceanografia - Bloque 4 - Corrientes y nivel del mar.pdf>) al lado, mira las págs. 30–36 del PDF (corrientes) y 38–42 (nivel en el diseño).
 3. **Preguntas 1 a 7 (25 min).** Corrientes. [Ir a las preguntas](#preguntas).
 4. **Preguntas 8 a 12 (20 min).** Nivel del mar en el diseño.
-5. **Preguntas 13 y 14 (10 min).** Fuentes de datos (lo primero que se quita si vas justo).
-6. **Test rápido (5 min).** En el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra «Corrientes» y «Nivel en diseño y datos» y haz 10 preguntas.
+5. **Preguntas 13 y 14 (opcional, 10 min).** Fuentes de datos (lo primero que se quita si vas justo).
+6. **Test rápido (opcional, 5 min).** En el [test de teoría](<../parcial 2/test_bloques_3_4_teoria.html>), filtra «Corrientes» y «Nivel en diseño y datos» y haz 10 preguntas.
 
 ## Preguntas
 
@@ -131,4 +131,4 @@ El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año
 
 ---
 
-[← Sesión 4](<4 - Geotecnia.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 6 · Simulacro →](<6 - Simulacro de examen.md>)
+[← Sesión 6](<6 - Propagacion II - difraccion.md>) · [Volver al plan](README.md) · Siguiente: [Sesión 8 · Simulacro →](<8 - Simulacro de examen.md>)
