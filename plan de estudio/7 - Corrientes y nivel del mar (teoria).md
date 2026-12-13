@@ -21,7 +21,7 @@ Si el lunes vas justo por el examen de IINT, haz al menos las preguntas 1 a 12 y
 
 <details><summary>Respuesta modelo</summary>
 
-**Marea** (periódica, 12,4 h; 0,1–2 m/s, más en estrechos; domina en rías y estuarios). **Viento** (arrastre en temporal, girado por Coriolis; cm/s a decenas de cm/s). **Circulación general** (geostrófica y termohalina; cm/s, hasta ~2 m/s en la corriente del Golfo). **Rotura del oleaje** (longitudinal y de retorno, solo en la rompiente; hasta ~1 m/s). Se caracterizan por separado y se combinan para el diseño. **La corriente se da hacia donde va** (el viento, de dónde viene).
+**Marea** (0,1–2 m/s, domina en rías y estrechos), **viento** (cm/s a decenas de cm/s), **circulación general** (geostrófica y termohalina, cm/s; hasta 2 m/s en la corriente del Golfo) y **rotura** (solo en la rompiente, hasta ~1 m/s). **La corriente se da hacia donde va.**
 
 </details>
 
@@ -29,7 +29,7 @@ Si el lunes vas justo por el examen de IINT, haz al menos las preguntas 1 a 12 y
 
 <details><summary>Respuesta modelo</summary>
 
-El viento arrastra la **capa superficial**, que Coriolis desvía **~45° a la derecha** (HN). Cada capa inferior la mueve el rozamiento de la de encima: **más lenta y más girada**, formando una espiral limitada a unos 50–100 m. Sumando toda la columna, **el transporte neto va 90° a la derecha del viento**, M = τ/(ρ·f): es la única dirección en la que Coriolis equilibra el empuje del viento.
+El viento arrastra la capa superficial, que Coriolis desvía **~45° a la derecha** (HN). Cada capa inferior va **más lenta y más girada**: una espiral de unos 50–100 m. **El transporte neto va 90° a la derecha del viento**: M = τ/(ρf).
 
 </details>
 
@@ -37,7 +37,7 @@ El viento arrastra la **capa superficial**, que Coriolis desvía **~45° a la de
 
 <details><summary>Respuesta modelo</summary>
 
-En primavera-verano el **anticiclón de las Azores** trae **viento del norte** a lo largo de la costa occidental. El transporte de Ekman va 90° a su derecha, **hacia el oeste**, mar adentro; el agua superficial se aleja y **sube agua profunda, fría y rica en nutrientes**. En otoño-invierno, con viento del sur, ocurre lo contrario (**hundimiento**). Importa para tomas de refrigeración, acuicultura y nieblas.
+En verano el **anticiclón de las Azores** da **viento del norte** en la costa oeste. El transporte de Ekman va **90° a la derecha, mar adentro**: el agua superficial se aleja y **sube agua profunda, fría y con nutrientes**. En invierno, con viento del sur, hay hundimiento.
 
 </details>
 
@@ -45,7 +45,7 @@ En primavera-verano el **anticiclón de las Azores** trae **viento del norte** a
 
 <details><summary>Respuesta modelo</summary>
 
-**Geostrófica:** la **pendiente de la superficie del mar se equilibra con Coriolis** (f·U = g·Δη/Δx). La pendiente empuja del lado alto al bajo, Coriolis desvía a la derecha, y al final **el agua corre a lo largo de las líneas de igual nivel, con el lado alto a su derecha** (HN). Domina lejos de costa y fondo; 1 m en 100 km ≈ 1 m/s. **Termohalina:** el agua del Atlántico norte se enfría y gana sal, **se hunde y vuelve por el fondo**; va a cm/s y el ciclo dura ~mil años.
+**Geostrófica**: la **pendiente de la superficie del mar se equilibra con Coriolis** y el agua corre **a lo largo de las líneas de igual nivel, con el lado alto a la derecha** (HN). **Termohalina**: el agua fría y salada del Atlántico norte **se hunde y vuelve por el fondo**; muy lenta (cm/s, ~1000 años).
 
 </details>
 
@@ -53,7 +53,7 @@ En primavera-verano el **anticiclón de las Azores** trae **viento del norte** a
 
 <details><summary>Respuesta modelo</summary>
 
-**Marea:** ley potencial de **1/7 desde el fondo**. **Viento:** decrece **linealmente desde la superficie hasta d₀ = 20 m** (o el fondo si es menor), con un valor en superficie de **1–3 % del viento horario a 10 m**. **Rotura:** depende de la pendiente del fondo y de la altura de ola en rotura. Son el punto de partida; con datos se ajustan a **medidas de ADCP**.
+**Marea**: ley potencial de **1/7 desde el fondo**. **Viento**: decrece **linealmente desde la superficie hasta 20 m**, con **1–3 % del viento a 10 m** en superficie. **Rotura**: según la pendiente y la ola en rotura. Con datos, se ajustan con **ADCP**.
 
 </details>
 
@@ -61,7 +61,7 @@ En primavera-verano el **anticiclón de las Azores** trae **viento del norte** a
 
 <details><summary>Respuesta modelo</summary>
 
-La fuerza va con **½·ρ·C·A·U²** y **el agua es ~800 veces más densa que el aire**: **1 nudo de corriente hace la misma fuerza que ~29 nudos de viento** (√(ρagua/ρaire) ≈ 29). La obra viva es grande, así que la corriente fija buena parte de la carga media sobre el fondeo. Y a baja velocidad 1–2 nudos son una fracción grande de la velocidad del buque: 1 nudo transversal a 4 nudos desvía ~14°.
+La fuerza va con **ρ·U²** y el agua es **~800 veces más densa que el aire**: **1 nudo de corriente empuja como ~29 nudos de viento**. Además, a poca velocidad 1 nudo es mucho para el buque: **1 nudo transversal a 4 nudos lo desvía ~14°**.
 
 </details>
 
@@ -69,7 +69,7 @@ La fuerza va con **½·ρ·C·A·U²** y **el agua es ~800 veces más densa que 
 
 <details><summary>Respuesta modelo</summary>
 
-Por **efecto Doppler** (ω = σ + k·U), con corriente en contra **la ola se acorta, crece y se peralta**. Si la corriente supera **~c₀/4 hay bloqueo**: la ola no avanza y rompe, antes cuanto más corta es. Pasa en bocas de rías y barras con la vaciante y en corrientes intensas como la de Agulhas (olas anómalas).
+Por **efecto Doppler** la ola **se acorta, crece y se peralta**. Si la corriente supera **~c₀/4 hay bloqueo**: la ola no avanza y rompe. Pasa en **bocas de rías con la vaciante** y en corrientes fuertes como la de Agulhas (olas anómalas).
 
 </details>
 
@@ -77,7 +77,7 @@ Por **efecto Doppler** (ω = σ + k·U), con corriente en contra **la ola se aco
 
 <details><summary>Respuesta modelo</summary>
 
-Porque hay varios ceros, que en el Atlántico se separan metros: el **cero hidrográfico (≈ LAT)** de las cartas náuticas, para sondas y calados; el **cero del puerto** de cada mareógrafo y obra; y el **NMMA (Alicante)** para cotas en tierra. **HAT y LAT** son la pleamar y bajamar astronómicas máxima y mínima, de la **predicción de 18,6 años**; **HSWL y LSWL añaden la marea meteorológica**.
+Porque **hay varios ceros, separados metros**: **cero hidrográfico ≈ LAT** (cartas y calados), **cero del puerto** y **NMMA de Alicante** (tierra). **HAT y LAT**: pleamar y bajamar astronómicas extremas en **18,6 años**. **HSWL y LSWL** añaden la **marea meteorológica**.
 
 </details>
 
@@ -85,7 +85,7 @@ Porque hay varios ceros, que en el Atlántico se separan metros: el **cero hidro
 
 <details><summary>Respuesta modelo</summary>
 
-Se suma lo que necesita el buque (**calado + squat + movimiento por oleaje + resguardo**) y se compara con la sonda del canal: la diferencia es la **marea mínima**, y la ventana es el tiempo con el nivel por encima. En vivas la ventana es más larga que en muertas. **Un anticiclón baja el mar** (~1 cm/hPa) y puede cerrar la ventana de muertas, así que se programa con la **previsión de nivel total**, no con el anuario.
+**Calado + squat + movimiento por oleaje + resguardo − sonda = marea mínima**; la ventana es el tiempo con el nivel por encima de ella. **Un anticiclón baja el mar ~1 cm/hPa** y puede cerrar una ventana de muertas: se programa con la **previsión de nivel total**, no con el anuario.
 
 </details>
 
@@ -93,7 +93,7 @@ Se suma lo que necesita el buque (**calado + squat + movimiento por oleaje + res
 
 <details><summary>Respuesta modelo</summary>
 
-**Condiciones normales** (operación, fatiga): el rango de un año normal; sin datos, entre LAT y HAT. **Condiciones extremas** (estados límite últimos): niveles máximo y mínimo del periodo de retorno de diseño; sin datos, HAT + meteorológica positiva y LAT − negativa. **La pleamar máxima y el temporal máximo casi nunca coinciden**: sumarlos es seguro pero **sobredimensiona**. Mejor un análisis extremal de la **serie de nivel total** o la probabilidad conjunta, y para cada nivel el oleaje compatible.
+**Normales** (operación, fatiga): entre LAT y HAT. **Extremas** (ELU): HAT + meteorológica positiva y LAT − negativa, o el nivel del periodo de retorno. **Pleamar máxima y temporal máximo casi nunca coinciden**: sumarlos **sobredimensiona**; mejor un **análisis extremal del nivel total**.
 
 </details>
 
@@ -101,7 +101,7 @@ Se suma lo que necesita el buque (**calado + squat + movimiento por oleaje + res
 
 <details><summary>Respuesta modelo</summary>
 
-El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año); para 2100 se esperan **0,4–0,8 m** según el escenario. En el proyecto se **suma la subida esperada durante la vida útil**, indicando **escenario y percentil**, y además la **variación local**: subsidencia (delta del Ebro) y diferencias regionales. Para el diseño naval pesa más que el cambio en el viento.
+El mar sube **~4,5 mm/año y se acelera** (2,1 en los noventa); para 2100, **0,4–0,8 m** según el escenario. Se **suma la subida esperada en la vida útil**, indicando **escenario y percentil**, más los **efectos locales** como la subsidencia (delta del Ebro).
 
 </details>
 
@@ -109,7 +109,7 @@ El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año
 
 <details><summary>Respuesta modelo</summary>
 
-**Cota ≥ HSWL_T + ηc,T + resguardo**: el nivel de agua extremo del periodo de retorno, más la cresta de la ola de ese periodo, más un margen. **La cresta no es H/2**: con olas no lineales llega a **0,6–0,7·H**, así que tomar H/2 queda del lado inseguro. También hay que mirar el run-up sobre las columnas y el **nivel mínimo** (accesos y calados).
+**Cota ≥ HSWL + cresta de la ola + resguardo**, todo del periodo de retorno. **La cresta no es H/2**: con olas no lineales llega a **0,6–0,7·H**, así que usar H/2 es inseguro. También se revisan el run-up en las columnas y el nivel mínimo.
 
 </details>
 
@@ -117,7 +117,7 @@ El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año
 
 <details><summary>Respuesta modelo</summary>
 
-**Mareógrafos** (flotador, presión, acústico y **radar, el más usado hoy**; red REDMAR): miden en la costa con mucha resolución, pero **respecto al muelle**: si el terreno se hunde parece que sube el mar, y **se corrige con GNSS**. **Altimetría por satélite** (desde 1992, TOPEX → Jason → Sentinel-6): nivel en todo el océano y su **pendiente, de la que salen las corrientes geostróficas**, pero **falla a 10–20 km de la costa**. SWOT (2022) se acerca más.
+**Mareógrafos** (hoy de **radar**; red REDMAR): mucha precisión en la costa, pero **respecto al muelle**: se corrigen con **GNSS** si el terreno se hunde. **Altimetría** (desde 1992): todo el océano y su pendiente (**corrientes geostróficas**), pero **falla cerca de la costa**.
 
 </details>
 
@@ -125,7 +125,7 @@ El mar ha subido **~11 cm entre 1993 y 2023 y se acelera** (de 2,1 a 4,5 mm/año
 
 <details><summary>Respuesta modelo</summary>
 
-**ADCP:** perfil de velocidad en toda la columna por efecto Doppler; **la referencia para el diseño es una campaña de al menos un año**, para calibrar el modelo y separar la marea. **Radar HF:** mapas horarios de la corriente en el primer metro hasta 100–200 km de la costa. También **derivadores** y **Argo** (perfiles de T y S). Los **modelos 2D** sirven para marea y meteorológica con la columna mezclada; los **3D**, con estratificación. Para diseñar se usa un **reanálisis validado** con análisis extremal.
+**ADCP**: perfil completo por efecto Doppler; **campaña de al menos un año** para calibrar el modelo. **Radar HF**: mapas superficiales hasta 100–200 km de la costa. También derivadores y Argo. Para diseñar: **modelo 2D o 3D (con estratificación) o reanálisis validado**, con análisis extremal.
 
 </details>
 

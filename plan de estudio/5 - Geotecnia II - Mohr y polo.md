@@ -84,7 +84,7 @@ Las GT1 a GT10 siguen las preguntas de autoevaluación de tus apuntes; las GT11 
 
 <details><summary>Respuesta modelo</summary>
 
-Son la parte de la tensión total que soporta el **esqueleto de partículas**: **σ' = σ − u**, y son las que gobiernan la resistencia y la deformación del suelo. Al añadir metros de agua sobre el fondo, **la tensión total y la presión intersticial aumentan lo mismo** (γw por esa altura) y se anulan, así que σ' solo depende del **peso sumergido** del suelo, Σ bi·(γsat − γw).
+La parte de la tensión que soporta el **esqueleto de granos**: **σ' = σ − u**; gobierna la resistencia y la deformación. Al añadir agua encima, **σ y u suben lo mismo** (γw·altura) y se cancelan: σ' solo depende del **peso sumergido**, Σ γsum·b.
 
 </details>
 
@@ -92,7 +92,7 @@ Son la parte de la tensión total que soporta el **esqueleto de partículas**: *
 
 <details><summary>Respuesta modelo</summary>
 
-La vertical efectiva es la **suma de pesos sumergidos** y es continua: en el contacto vale lo mismo arriba y abajo. La horizontal efectiva es **K₀·σ'v**, y **cada suelo tiene su coeficiente de empuje al reposo**: al cambiar de estrato cambia K₀ y σ'h salta. Como u también es continua, la horizontal total salta lo mismo.
+**σ'v es la suma de pesos sumergidos**: continua en el contacto. **σ'h = K₀·σ'v** y **cada estrato tiene su K₀**: al cambiar de capa, σ'h salta. Como u es continua, la horizontal total salta lo mismo.
 
 </details>
 
@@ -100,7 +100,7 @@ La vertical efectiva es la **suma de pesos sumergidos** y es continua: en el con
 
 <details><summary>Respuesta modelo</summary>
 
-La **granulometría por tamizado**: se pasa la muestra por una serie de tamices y se mira qué porcentaje pasa por el tamiz de finos (≈ 0,075–0,08 mm). Si predominan los gruesos (arenas y gravas) es **granular**; si predominan los finos (limos y arcillas), **cohesivo**. Se completa con los **límites de Atterberg**, que dicen si los finos son plásticos (arcilla) o no (limo).
+La **granulometría por tamizado**: el porcentaje que pasa por el **tamiz de 0,075 mm**. Si dominan los gruesos (arenas, gravas), **granular**; si dominan los finos, **cohesivo**. Con los **límites de Atterberg** se distingue arcilla (plástica) de limo.
 
 </details>
 
@@ -108,7 +108,7 @@ La **granulometría por tamizado**: se pasa la muestra por una serie de tamices 
 
 <details><summary>Respuesta modelo</summary>
 
-El **granular** (arena) es muy permeable: el agua sale enseguida al cargarlo, trabaja **drenado** y su resistencia es por **rozamiento** (c' ≈ 0, φ'), que depende de la tensión efectiva. El **cohesivo** (arcilla) es muy poco permeable: ante cargas rápidas el agua no sale y trabaja **sin drenaje**, con resistencia **su** (envolvente horizontal en Mohr). A largo plazo la arcilla consolida y pasa a comportarse drenada.
+**Granular** (arena): muy permeable, trabaja **drenado**, resistencia por **rozamiento** (c' ≈ 0, φ'). **Cohesivo** (arcilla): poco permeable; ante cargas rápidas trabaja **sin drenaje**, con resistencia **su**. A largo plazo la arcilla consolida y trabaja drenada.
 
 </details>
 
@@ -116,7 +116,7 @@ El **granular** (arena) es muy permeable: el agua sale enseguida al cargarlo, tr
 
 <details><summary>Respuesta modelo</summary>
 
-En la **arena** el agua drena casi al instante: la sobrepresión intersticial se disipa enseguida y **la carga pasa directamente a tensión efectiva**. En la **arcilla** el agua no tiene tiempo de salir: al principio **casi toda la carga la toma la presión intersticial** y la tensión efectiva apenas cambia; con el tiempo la sobrepresión se disipa (**consolidación**) y la tensión efectiva va creciendo.
+**Arena**: el agua sale al instante y **la carga pasa enseguida a tensión efectiva**. **Arcilla**: al principio **la carga la toma el agua** (sube u) y σ' casi no cambia; con el tiempo el agua sale (**consolidación**) y σ' crece.
 
 </details>
 
@@ -124,7 +124,7 @@ En la **arena** el agua drena casi al instante: la sobrepresión intersticial se
 
 <details><summary>Respuesta modelo</summary>
 
-El tamizado no sirve por debajo de ~0,075 mm, así que para los finos se usa la **sedimentación**: se dispersa la muestra en agua y se mide cómo sedimentan las partículas (**ley de Stokes**), con el **densímetro (hidrómetro)** o la pipeta. También hay difracción láser. El estándar es la **sedimentación con densímetro**.
+Por debajo de 0,075 mm el tamiz no sirve: se usa la **sedimentación** en agua (**ley de Stokes**), con **densímetro** o pipeta; también hay difracción láser. Lo habitual es la **sedimentación con densímetro**.
 
 </details>
 
@@ -132,7 +132,7 @@ El tamizado no sirve por debajo de ~0,075 mm, así que para los finos se usa la 
 
 <details><summary>Respuesta modelo</summary>
 
-Los **límites de Atterberg**: el **límite líquido** (cuchara de Casagrande o cono de penetración) y el **límite plástico** (humedad a la que un rollito de 3 mm se agrieta). Su diferencia es el **índice de plasticidad**, que con la **carta de Casagrande** clasifica los finos como arcillas o limos de alta o baja plasticidad.
+Los **límites de Atterberg**: **límite líquido** (cuchara de Casagrande o cono) y **límite plástico** (humedad a la que un rollito de 3 mm se agrieta). Su diferencia es el **índice de plasticidad**, y con la **carta de Casagrande** se clasifican los finos.
 
 </details>
 
@@ -140,7 +140,7 @@ Los **límites de Atterberg**: el **límite líquido** (cuchara de Casagrande o 
 
 <details><summary>Respuesta modelo</summary>
 
-1) **Gabinete:** muy barata y de uno a varios meses; batimetría aproximada, geología regional, riesgos geológicos, elementos antrópicos, datos metoceánicos y **definir qué datos faltan**. 2) **Geofísica:** muy cara (barcos especializados, > 1 M$) y más de tres meses; **no es investigación directa, sino interpretación** de un fenómeno físico; da batimetría detallada y un perfil general, y **sirve para optimizar la geotécnica**. 3) **Geotecnia:** extraordinariamente cara; ensayos in situ, toma de muestras y laboratorio, **apoyada en la geofísica**.
+1) **Gabinete**: barata; recopila lo que hay y **define qué falta**. 2) **Geofísica**: cara; batimetría y perfil del subsuelo **por interpretación**, sirve para **optimizar la geotecnia**. 3) **Geotecnia**: carísima; ensayos in situ, muestras y laboratorio.
 
 </details>
 
@@ -148,7 +148,7 @@ Los **límites de Atterberg**: el **límite líquido** (cuchara de Casagrande o 
 
 <details><summary>Respuesta modelo</summary>
 
-Se hinca una varilla con punta cónica a **velocidad constante** y se registran de forma continua la **resistencia por punta (qc)**, el **rozamiento en el fuste (fs)** y la **presión intersticial**. **Punta alta indica arena; baja, arcilla.** La **relación de fricción Rf = fs/qc alta indica arcilla** y baja, arena. Se hace desde el fondo (seabed) o desde el buque dentro de un sondeo (downhole).
+Se hinca un cono a **velocidad constante** y se mide en continuo la **resistencia por punta qc**, el **rozamiento en el fuste fs** y la **presión intersticial**. **qc alta: arena; baja: arcilla.** La **relación de fricción fs/qc alta indica arcilla.**
 
 </details>
 
@@ -156,7 +156,7 @@ Se hinca una varilla con punta cónica a **velocidad constante** y se registran 
 
 <details><summary>Respuesta modelo</summary>
 
-**Apoyadas en el fondo** (aguas someras y medias): **gravedad, monopilote y jacket con pilotes**. **Flotantes** (aguas profundas): **TLP**, fondeada con tendones en tensión; **spar**, un cilindro largo lastrado; y **semisumergible**, con pontonas y columnas y fondeo en catenaria. Al aumentar la profundidad las apoyadas dejan de ser rentables y se pasa a flotantes.
+**Apoyadas** (aguas someras y medias): **gravedad, monopilote y jacket con pilotes**. **Flotantes** (aguas profundas): **TLP** (tendones tensos), **spar** (cilindro largo lastrado) y **semisumergible** (catenaria). Con más profundidad, las apoyadas dejan de ser rentables.
 
 </details>
 
@@ -164,7 +164,7 @@ Se hinca una varilla con punta cónica a **velocidad constante** y se registran 
 
 <details><summary>Respuesta modelo</summary>
 
-**Seabed:** el equipo se apoya en el fondo; **mejor control de ejecución**, sistemas más flexibles y **mucho mayor rendimiento**, pero **menos profundidad de reconocimiento** (menos empuje y par). Es lo habitual para **cimentaciones en suelos**. **Downhole:** se perfora desde el buque (con posicionamiento dinámico o fondeado) o desde una plataforma y se ensaya dentro del sondeo; llega más hondo, pero con **menos precisión y muestras menos «inalteradas»**. Es lo habitual en **petróleo y gas (sustrato rocoso)**.
+**Seabed**: equipo apoyado en el fondo; **más rendimiento y mejor control**, pero **menos penetración**. Lo habitual en **suelos**. **Downhole**: desde el buque, dentro del sondeo; **llega más hondo** pero con **menos precisión y muestras más alteradas**. Lo habitual en **petróleo y gas**.
 
 </details>
 
@@ -172,7 +172,7 @@ Se hinca una varilla con punta cónica a **velocidad constante** y se registran 
 
 <details><summary>Respuesta modelo</summary>
 
-**Batimetría** (ecosonda, multihaz) para la superficie; **sonar de barrido lateral (side scan sonar)** para la morfología; **perfilador** para la superficie y los niveles muy someros; **sísmica de reflexión** (fuentes boomer, sparker o airguns y una cadena de hidrófonos) para la estratigrafía; y sísmica de refracción y magnetometría en casos concretos. Las ondas siguen el **principio de Fermat y las leyes de Snell**. **A más frecuencia, más resolución pero más atenuación y menos penetración.**
+**Ecosonda y multihaz** (batimetría), **sonar de barrido lateral** (morfología), **perfilador** (capas someras) y **sísmica de reflexión** (estratigrafía); a veces refracción y magnetometría. **A más frecuencia, más resolución pero menos penetración.**
 
 </details>
 

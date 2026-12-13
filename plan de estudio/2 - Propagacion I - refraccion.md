@@ -119,7 +119,7 @@ Teoría del tema [Transformación del oleaje](<../07-propagacion/Oceanografia - 
 
 <details><summary>Respuesta modelo</summary>
 
-**Asomeramiento** (cambio de H y L con la profundidad), **refracción** (giro de los frentes por la batimetría o por corrientes), **difracción** (cesión lateral de energía detrás de obstáculos), **refracción-difracción** combinadas en fondo irregular, **reflexión** en estructuras y playas, **disipación** por **rotura** y por **fricción con el fondo**, **interacción ola-corriente** e interacción no lineal entre componentes. El periodo se conserva en todos ellos.
+**Asomeramiento**, **refracción**, **difracción** (y refracción-difracción en fondo irregular), **reflexión**, **disipación por rotura y por fricción con el fondo** e **interacción con corrientes**. Cambian H, L y la dirección; **el periodo se conserva** en todos.
 
 </details>
 
@@ -127,7 +127,7 @@ Teoría del tema [Transformación del oleaje](<../07-propagacion/Oceanografia - 
 
 <details><summary>Respuesta modelo</summary>
 
-Al acercarse a la costa con incidencia normal, al cambiar la profundidad **cambian H y L** (L disminuye). Se calcula **conservando el flujo de energía** E·Cg entre dos secciones: **Ks = √(Cg₀/Cg)**. Hipótesis: proceso **2D y estacionario**, **T constante**, **fondo suave sin reflexión**, **sin disipación por fricción ni aporte de viento**. Ks no crece siempre: **baja hasta ≈ 0,91 hacia kh ≈ 1,2** (donde Cg es máxima) y **solo pasa de 1 por debajo de kh ≈ 0,6**; en reducidas crece mucho.
+Con incidencia normal, al bajar la profundidad **cambian H y L**. Se conserva el flujo de energía: **Ks = √(Cg₀/Cg)**. Hipótesis: 2D, estacionario, T constante, fondo suave, sin reflexión ni fricción. Ks **baja a ≈ 0,91 (kh ≈ 1,2)** y solo supera 1 en aguas someras.
 
 </details>
 
@@ -135,7 +135,7 @@ Al acercarse a la costa con incidencia normal, al cambiar la profundidad **cambi
 
 <details><summary>Respuesta modelo</summary>
 
-Cuando un tren de ondas llega **oblicuo** a un cambio de profundidad, la parte del frente que va por **menos fondo avanza más despacio** y el frente **gira**, tendiendo a ponerse **paralelo a la costa** (también pasa con corrientes). Entre dos **rayos** se conserva el flujo de energía, **E·Cg·b = cte**: si los rayos se separan, H baja; si se juntan, sube. Por eso **la energía se concentra en los cabos y se dispersa en las bahías**. **Kr = √(b₀/b)**, y con batimetría recta y paralela, √(cos θ₀/cos θ).
+Con oleaje oblicuo, la parte del frente en menos fondo **va más despacio** y el frente **gira hacia la costa**. Entre rayos se conserva E·Cg·b: **Kr = √(b₀/b)**. Si los rayos se juntan, H sube: **la energía se concentra en los cabos y se dispersa en las bahías**.
 
 </details>
 
@@ -143,7 +143,7 @@ Cuando un tren de ondas llega **oblicuo** a un cambio de profundidad, la parte d
 
 <details><summary>Respuesta modelo</summary>
 
-Snell, **sen θ/C = cte**, vale con **batimetría recta y paralela**, y sale de la **irrotacionalidad del vector número de onda**. Con batimetría irregular se usa la **teoría del rayo**: Snell local, se trazan los rayos y **Kr sale de su separación** (Munk y Arthur). Limitaciones: **no garantiza densidad de rayos** en la zona de interés, cuesta llevar los resultados a una malla, **no considera corrientes** y **deja de valer donde los rayos se cruzan**. Por eso se usan **modelos de malla de refracción-difracción**.
+**Snell (sen θ/C = cte) vale con batimetría recta y paralela.** Si es irregular, **teoría del rayo**: se trazan rayos con Snell local y Kr sale de su separación. Limitaciones: **falla donde los rayos se cruzan**, no controla la densidad de rayos y no incluye corrientes. Por eso se usan **modelos de malla**.
 
 </details>
 
@@ -151,7 +151,7 @@ Snell, **sen θ/C = cte**, vale con **batimetría recta y paralela**, y sale de 
 
 <details><summary>Respuesta modelo</summary>
 
-Se inicia cuando **la velocidad de las partículas en la cresta supera la celeridad**, la cresta se peralta hasta un **ángulo de 120°** o el frente se pone **vertical**. Criterios: en indefinidas, **por peralte (Michell): H₀/L₀ = 0,142**; en intermedias y reducidas, **Miche**, H/L = 0,142·tanh(kh); **por fondo (Yamada, onda solitaria): H/h = 0,83**; y sobre pendientes suaves, **Goda** y Weggel, que dependen de la pendiente del fondo.
+Rompe cuando la **velocidad de las partículas de la cresta supera la celeridad** (cresta a 120°). Criterios: **Michell, H₀/L₀ = 0,142** (indefinidas); **Miche**, H/L = 0,142·tanh(kh); **Yamada, H/h = 0,83** (por fondo); y **Goda/Weggel**, que tienen en cuenta la pendiente.
 
 </details>
 

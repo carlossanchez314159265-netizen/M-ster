@@ -47,7 +47,7 @@ Escribe cada una en 3 a 5 líneas. Las TO1 a TO5 están en la [sesión 2](<2 - P
 
 <details><summary>Respuesta modelo</summary>
 
-Es la **cesión lateral de energía**, perpendicular a la dirección de propagación, cuando la amplitud tiene una **discontinuidad o grandes variaciones a lo largo de la cresta**: detrás de un dique o donde la refracción produce singularidades. Cambian H y la dirección. Importa sobre todo en el **diseño de puertos** (agitación en el abrigo). La teoría supone **teoría lineal y fondo horizontal**; queda la **ecuación de Helmholtz**, con solución de **Sommerfeld** para un dique semiinfinito (Penney y Price para incidencia oblicua), que es la base de las **tablas de K_D**.
+**Cesión lateral de energía** a lo largo de la cresta cuando hay grandes cambios de amplitud, p. ej. **detrás de un dique**. Clave en la **agitación de puertos**. Se supone **teoría lineal y fondo horizontal**: ecuación de Helmholtz, resuelta por **Sommerfeld** (Penney y Price): de ahí las **tablas de K_D**.
 
 </details>
 
@@ -55,7 +55,7 @@ Es la **cesión lateral de energía**, perpendicular a la dirección de propagac
 
 <details><summary>Respuesta modelo</summary>
 
-En **fondo irregular** la refracción produce grandes variaciones de altura y aparece difracción: hay que resolver las dos a la vez. La **ecuación de la pendiente suave (Berkhoff, 1972)** supone que **la profundidad varía poco en una longitud de onda** (pendiente máxima ≈ 1:3) y teoría lineal; incluye asomeramiento, refracción, difracción y refracción-difracción. Versión **elíptica** para **puertos** y zonas semiencerradas (MSP); versión **parabólica** para **zonas abiertas y playas** (OLUCA, REF/DIF).
+En **fondo irregular** refracción y difracción se dan a la vez. La **ecuación de pendiente suave (Berkhoff, 1972)** las resuelve juntas con asomeramiento, suponiendo que **h varía poco en una longitud de onda**. **Elíptica** para puertos (MSP); **parabólica** para zonas abiertas y playas (OLUCA, REF/DIF).
 
 </details>
 
@@ -63,7 +63,7 @@ En **fondo irregular** la refracción produce grandes variaciones de altura y ap
 
 <details><summary>Respuesta modelo</summary>
 
-El oleaje choca con un obstáculo y vuelve: **R = Hr/Hi**. Con **R = 1** (pared vertical) se forma una **onda estacionaria**; con R < 1, cuasiestacionaria. Valores (Goda): **dique vertical no rebasable 0,7–1**, rebasable 0,5–0,7, **talud de escollera 0,3–0,6**, bloques de hormigón 0,3–0,5, vertical disipador 0,3–0,8 y **playa natural 0,05–0,2**. En taludes depende del **número de Iribarren** (Battjes, Seelig).
+**R = Hr/Hi.** Con R = 1 se forma una **onda estacionaria**. Valores (Goda): **dique vertical 0,7–1**, escollera 0,3–0,6, bloques 0,3–0,5 y **playa natural 0,05–0,2**. En taludes depende del **número de Iribarren**: a más Iribarren, más reflexión.
 
 </details>
 
@@ -71,7 +71,7 @@ El oleaje choca con un obstáculo y vuelve: **R = Hr/Hi**. Con **R = 1** (pared 
 
 <details><summary>Respuesta modelo</summary>
 
-**Ir₀ = tan α/√(H₀/L₀)** compara la pendiente con el peralte de la ola. **Descrestamiento** (Ir₀ < 0,5): playa tendida, rotura progresiva, **playa disipativa**, R < 0,1. **Voluta** (0,5–2,5): la cresta se enrolla, R 0,1–0,3. **Colapso** (2,5–3,0): el pie de la ola se desploma, R 0,3–0,6. **Oscilación** (> 3,0): talud empinado, casi no rompe y **refleja mucho**, R > 0,6. **A más Iribarren, menos disipación y más reflexión.**
+**Ir₀ = tan α/√(H₀/L₀).** **Descrestamiento** (< 0,5): playa tendida y disipativa. **Voluta** (0,5–2,5): la cresta se enrolla. **Colapso** (2,5–3): se desploma el pie. **Oscilación** (> 3): talud empinado, apenas rompe. **A más Iribarren, menos disipación y más reflexión.**
 
 </details>
 

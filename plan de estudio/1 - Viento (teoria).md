@@ -19,7 +19,7 @@ Escribe cada una en 3 a 5 líneas antes de desplegar la respuesta.
 
 <details><summary>Respuesta modelo</summary>
 
-Tres fuerzas. El **gradiente de presión** empuja el aire de altas a bajas presiones, perpendicular a las isobaras, y es mayor cuanto más juntas están. La **fuerza de Coriolis no acelera, solo desvía** (a la derecha en el hemisferio norte); crece con la velocidad y con la latitud y es **nula en el ecuador** (f = 2Ω sen φ). El **rozamiento** frena el aire en el primer kilómetro, menos sobre el mar que sobre tierra.
+**Gradiente de presión**: empuja de altas a bajas, perpendicular a las isobaras. **Coriolis**: no acelera, **solo desvía** (derecha en el HN), crece con la velocidad y la latitud y es nula en el ecuador. **Rozamiento**: frena el aire cerca del suelo, menos sobre el mar.
 
 </details>
 
@@ -27,7 +27,7 @@ Tres fuerzas. El **gradiente de presión** empuja el aire de altas a bajas presi
 
 <details><summary>Respuesta modelo</summary>
 
-Es el viento por encima de la capa límite (**≳ 1 km**), donde no hay rozamiento y el **gradiente de presión se equilibra con Coriolis**. Sopla **paralelo a las isobaras**, más fuerte cuanto más juntas: Vg = Δp/(ρ·f·d). Si las isobaras son curvas es viento de gradiente: antihorario en borrascas y horario en anticiclones (HN). **Buys-Ballot (HN):** con el viento en la espalda, las bajas quedan a la izquierda.
+Viento por encima de la capa límite (**≳ 1 km**), sin rozamiento, donde **el gradiente de presión se equilibra con Coriolis**. Sopla **paralelo a las isobaras**, más fuerte cuanto más juntas. **Buys-Ballot (HN):** de espaldas al viento, las bajas quedan a la izquierda.
 
 </details>
 
@@ -35,7 +35,7 @@ Es el viento por encima de la capa límite (**≳ 1 km**), donde no hay rozamien
 
 <details><summary>Respuesta modelo</summary>
 
-En la borrasca el gradiente apunta hacia dentro y Coriolis hacia fuera, y su diferencia da la aceleración centrípeta: el viento es **subgeostrófico** (V < Vg). En el anticiclón Coriolis apunta hacia dentro y tiene que dar el gradiente y la centrípeta: es **supergeostrófico** (V > Vg). Pero en el anticiclón **el gradiente admisible está limitado** y se anula hacia el centro (isobaras separadas), mientras que en una borrasca el gradiente puede ser muy intenso.
+En la borrasca la centrípeta se resta y el viento es **subgeostrófico**; en el anticiclón se suma a Coriolis y es **supergeostrófico**. Pero **en el anticiclón el gradiente está limitado** (isobaras separadas), y en la borrasca puede ser muy fuerte: por eso las borrascas tienen más viento.
 
 </details>
 
@@ -43,7 +43,7 @@ En la borrasca el gradiente apunta hacia dentro y Coriolis hacia fuera, y su dif
 
 <details><summary>Respuesta modelo</summary>
 
-El rozamiento **frena el viento y lo hace cruzar las isobaras hacia la baja**. Sobre el mar el viento a 10 m es **0,7–0,8·Vg** y gira 10–20°; sobre tierra, 0,4–0,6·Vg y 30–45°, porque la rugosidad es mayor. La capa límite (de Ekman, 0,1–1 km) se engrosa con viento fuerte y con aire frío sobre mar cálido, y se adelgaza con aire cálido sobre mar frío.
+El rozamiento **frena el viento y lo gira hacia la baja**, cruzando las isobaras. **Sobre el mar: 0,7–0,8·Vg y 10–20°**; sobre tierra, 0,4–0,6·Vg y 30–45°, por la mayor rugosidad. La capa límite mide 0,1–1 km.
 
 </details>
 
@@ -51,7 +51,7 @@ El rozamiento **frena el viento y lo hace cruzar las isobaras hacia la baja**. S
 
 <details><summary>Respuesta modelo</summary>
 
-Porque el viento **crece con la altura** y **cuanto más corto es el promedio, mayor es el valor**: en el mismo temporal la racha de 3 s es ~30 % mayor que la media horaria, y la carga, que va con U², un ~70 %. Cada norma fija su referencia: **OMM 10 m y 10 min; ISO 19901-1/DNV 10 m y 1 h; OCIMF 30 s (buques amarrados); NHC 1 min**. Antes de usar un dato o un criterio hay que **llevarlo a la misma altura y promedio**.
+El viento **crece con la altura** y **cuanto más corto el promedio, mayor el valor** (la racha de 3 s es ~30 % mayor que la media horaria; la carga va con U²). Referencias: **OMM 10 m y 10 min; ISO/DNV 10 m y 1 h; OCIMF 30 s**. Hay que llevar todo a la misma altura y promedio.
 
 </details>
 
@@ -59,7 +59,7 @@ Porque el viento **crece con la altura** y **cuanto más corto es el promedio, m
 
 <details><summary>Respuesta modelo</summary>
 
-En atmósfera neutra, **U(z) = (u*/κ)·ln(z/z₀)**: u* es la velocidad de fricción (√(τ/ρa)), κ = 0,4 la constante de von Kármán y **z₀ la longitud de rugosidad** (mar 0,1–1 mm; campo abierto 3 cm). Sobre el mar **la rugosidad la pone el oleaje**: **Charnock**, z₀ = αCh·u*²/g, depende del propio viento y **se resuelve iterando**. El atajo es la **ley potencial** U₁₀·(z/10)^α con α ≈ 0,12: empírica, sin iteración, vale en los primeros 100 m.
+**U(z) = (u*/κ)·ln(z/z₀)**, con u* la velocidad de fricción, κ = 0,4 y z₀ la rugosidad. Sobre el mar **la rugosidad la crea el oleaje**: **Charnock**, z₀ = α·u*²/g, y se resuelve **iterando**. El atajo es la **ley potencial**, U₁₀·(z/10)^0,12.
 
 </details>
 
@@ -67,7 +67,7 @@ En atmósfera neutra, **U(z) = (u*/κ)·ln(z/z₀)**: u* es la velocidad de fric
 
 <details><summary>Respuesta modelo</summary>
 
-Se mira una burbuja que sube y se enfría 9,8 °C/km. **Estable** (aire cálido sobre mar frío, p. ej. primavera en el Cantábrico): la burbuja queda más fría y baja; **mucha cizalla**. **Inestable** (aire frío sobre mar cálido, tras un frente frío): queda más caliente y sigue subiendo; perfil más uniforme y **rachas más fuertes**. **Neutra** (viento fuerte, cielo cubierto): perfil logarítmico, **el caso de diseño habitual**.
+Una burbuja que sube se enfría 9,8 °C/km. **Estable** (aire cálido sobre mar frío): baja de nuevo, **mucha cizalla**. **Inestable** (aire frío sobre mar cálido): sigue subiendo; perfil uniforme y **rachas fuertes**. **Neutra** (viento fuerte): perfil logarítmico, **el de diseño**.
 
 </details>
 
@@ -75,7 +75,7 @@ Se mira una burbuja que sube y se enfría 9,8 °C/km. **Estable** (aire cálido 
 
 <details><summary>Respuesta modelo</summary>
 
-Se mide con la **intensidad de turbulencia Iu = σu/U** (≈ 0,06–0,10 sobre el mar en temporal, el doble en tierra) y la **ráfaga**, máximo de la media de 3 s. El espectro tiene energía en periodos de **segundos a minutos (30–300 s)**, que **excita los movimientos lentos** (avance, deriva) del buque amarrado o con DP. Para buques y flotantes la normativa offshore (ISO 19901-1, DNV) recomienda **Frøya/NPD**, que recoge esa energía de baja frecuencia; Kaimal es para aerogeneradores.
+Con la **intensidad de turbulencia Iu = σu/U** (0,06–0,10 sobre el mar) y la **ráfaga** de 3 s. Su espectro tiene energía en **30–300 s**, que **excita los movimientos lentos** (avance, deriva) del buque amarrado o con DP. Se usa **Frøya/NPD** (ISO, DNV); Kaimal es para aerogeneradores.
 
 </details>
 
@@ -83,7 +83,7 @@ Se mide con la **intensidad de turbulencia Iu = σu/U** (≈ 0,06–0,10 sobre e
 
 <details><summary>Respuesta modelo</summary>
 
-El **tiempo** es el estado de la atmósfera en un lugar y momento y sirve para **operar**; el **clima** es la estadística de muchos años y sirve para **diseñar**. El ecuador recibe más energía que los polos y la atmósfera la redistribuye en **tres células por hemisferio (Hadley, Ferrel, polar)**: calmas ecuatoriales, alisios entre 5 y 30°, altas subtropicales hacia 30° y **vientos del oeste con borrascas entre 30 y 60°, donde está la Península**.
+**Tiempo**: estado de la atmósfera en un momento, para **operar**. **Clima**: estadística de años, para **diseñar**. El exceso de energía ecuatorial se reparte en **tres células por hemisferio** (Hadley, Ferrel, polar). La Península está en la franja de **vientos del oeste y borrascas (30–60°)**.
 
 </details>
 
@@ -91,7 +91,7 @@ El **tiempo** es el estado de la atmósfera en un lugar y momento y sirve para *
 
 <details><summary>Respuesta modelo</summary>
 
-El agua tiene más capacidad calorífica y mezcla el calor, así que **de día la tierra se calienta más que el mar** y de noche se enfría más. De día el aire sube sobre tierra, deja una baja relativa y entra aire del mar: **brisa de mar (virazón)**, con retorno en altura, máxima a primera hora de la tarde. De noche ocurre al revés: **terral, más débil** por el menor contraste. En el HN la brisa gira a la derecha a lo largo del día.
+La tierra se calienta y se enfría más rápido que el mar. **De día** el aire sube sobre tierra y entra aire del mar: **brisa de mar (virazón)**, máxima por la tarde. **De noche**, al revés: **terral**, más débil. En el HN la brisa gira a la derecha a lo largo del día.
 
 </details>
 
@@ -99,7 +99,7 @@ El agua tiene más capacidad calorífica y mezcla el calor, así que **de día l
 
 <details><summary>Respuesta modelo</summary>
 
-**Medidas in situ** (boyas, mástiles, lidar flotante): dan el dato real con turbulencia, pero en un punto, con series cortas y huecos. **Satélite (escaterómetro)**: viento a 10 m a partir de la rugosidad del mar en todo el océano, pero solo al paso del satélite y sin llegar a la costa. **Modelos (reanálisis como ERA5, SIMAR)**: series largas y continuas, pero **suavizan y subestiman los vientos fuertes**. Se combinan: **la serie larga la da el modelo y las medidas la validan y corrigen, sobre todo en los extremos**.
+**In situ** (boyas, lidar): dato real, pero puntual y con series cortas. **Satélite**: cubre todo el océano, pero solo al paso y sin llegar a la costa. **Modelos/reanálisis** (ERA5, SIMAR): series largas, pero **subestiman los extremos**. Se combinan: **el modelo da la serie y las medidas la corrigen**.
 
 </details>
 
@@ -107,7 +107,7 @@ El agua tiene más capacidad calorífica y mezcla el calor, así que **de día l
 
 <details><summary>Respuesta modelo</summary>
 
-El **régimen medio** dice cómo es el viento normalmente: **rosa de vientos y Weibull**; sirve para operabilidad, fatiga y recurso energético. El **régimen extremal** da el peor viento esperable: **máximos anuales (Gumbel, GEV) o picos sobre umbral (POT)**; sirve para cargas de diseño, amarres y estabilidad. **Weibull ajusta el cuerpo, no la cola: no sirve para extremos.** En la rosa, el viento se da **de dónde viene**, y la dirección más frecuente no tiene por qué ser la de los vientos más fuertes.
+**Régimen medio**: cómo es el viento normalmente (**rosa de vientos, Weibull**); para operatividad, fatiga y energía. **Régimen extremal**: el peor viento esperable (**Gumbel/GEV o POT**); para cargas de diseño. **Weibull no sirve para extremos.**
 
 </details>
 
@@ -115,7 +115,7 @@ El **régimen medio** dice cómo es el viento normalmente: **rosa de vientos y W
 
 <details><summary>Respuesta modelo</summary>
 
-Porque la **potencia va con el cubo de la velocidad**, P = ½·ρ·A·U³: un 5 % de error en U es un 16 % en P. Y **la media del cubo no es el cubo de la media**, así que hace falta la distribución completa (Weibull). Además influyen la densidad (más potencia con aire frío) y el perfil supuesto hasta la altura de buje. Una turbina solo puede extraer como máximo el **límite de Betz, 16/27 ≈ 59 %**.
+Porque **P = ½·ρ·A·U³**: un 5 % de error en U es un 16 % en P, y **la media del cubo no es el cubo de la media**, así que hace falta la distribución (Weibull). Una turbina extrae como máximo el **límite de Betz, 59 %**.
 
 </details>
 
@@ -123,7 +123,7 @@ Porque la **potencia va con el cubo de la velocidad**, P = ½·ρ·A·U³: un 5 
 
 <details><summary>Respuesta modelo</summary>
 
-La operabilidad es la fracción del tiempo bajo el límite de la operación; se calcula **mes a mes** y **no basta el porcentaje: hace falta persistencia** (una ventana seguida tan larga como la operación). La probabilidad de ver el valor de periodo de retorno T en N años es **P = 1 − (1 − 1/T)^N**: con T = 50 y N = 25, **≈ 40 %**, así que no es raro. Antes de ajustar extremos hay que corregir el sesgo del reanálisis y usar muchos años.
+La operatividad se calcula **mes a mes** y exige **persistencia** (ventanas seguidas tan largas como la operación), no solo un porcentaje. **P = 1 − (1 − 1/T)^N**: con T = 50 y N = 25 años, **≈ 40 %**, así que **no es raro**.
 
 </details>
 

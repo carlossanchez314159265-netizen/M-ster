@@ -21,7 +21,7 @@ Contesta cada pregunta en 3 a 5 líneas.
 
 <details><summary>Respuesta modelo</summary>
 
-Hay que saber **la altura, el promedio y la fuente**. Si el buque se mueve, el anemómetro da viento **aparente**: hay que pasarlo a **verdadero**. Luego **bajarlo a 10 m** con el perfil (logarítmico, o potencial con α ≈ 0,12) y **llevarlo al promedio de OCIMF, 30 s**, con los factores de conversión entre promedios. Conviene comprobar que la medida no está perturbada por la superestructura del propio buque.
+Su **altura, promedio y fuente**. Si el buque navega, pasar de viento **aparente a verdadero**. Luego **bajarlo a 10 m** con el perfil (log o potencial, α ≈ 0,12) y **convertirlo a 30 s (OCIMF)**. Ojo con la perturbación de la propia superestructura.
 
 </details>
 
@@ -29,7 +29,7 @@ Hay que saber **la altura, el promedio y la fuente**. Si el buque se mueve, el a
 
 <details><summary>Respuesta modelo</summary>
 
-Un **seiche**: una oscilación estacionaria de la dársena con su **periodo propio** (T = 4L/√(gh) si está abierta por un extremo). Lo pueden excitar **ondas infragravitatorias** de la mar de fondo (que los diques no frenan) o **saltos de presión atmosférica** (meteotsunami, como la rissaga, con cielo despejado). Si el periodo de la excitación se parece al de la dársena hay **resonancia**. El nivel sube poco, pero **en los nodos la corriente es máxima** y los buques se mueven en avance y deriva.
+Un **seiche**: la dársena oscila con su **periodo propio** (4L/√(gh) si es abierta), excitado por **ondas infragravitatorias** o por un **salto de presión (meteotsunami)**. Hay **resonancia**: el nivel sube poco, pero **en los nodos la corriente es máxima** y mueve a los buques.
 
 </details>
 
@@ -37,7 +37,7 @@ Un **seiche**: una oscilación estacionaria de la dársena con su **periodo prop
 
 <details><summary>Respuesta modelo</summary>
 
-**Estable** (aire cálido sobre mar frío): la mezcla vertical se frena, hay **mucha cizalla** y el viento crece rápido con la altura. **Inestable** (aire frío sobre mar cálido): la mezcla es fuerte, el perfil es **más uniforme** y las **rachas son más fuertes**. El **caso neutro** (viento fuerte, cielo cubierto), con el **perfil logarítmico**, es el de diseño habitual, porque con viento fuerte domina la turbulencia mecánica.
+**Estable** (aire cálido sobre mar frío): poca mezcla, **mucha cizalla**. **Inestable** (aire frío sobre mar cálido): mucha mezcla, **perfil uniforme y rachas fuertes**. Se diseña con el **caso neutro** y perfil logarítmico, porque con viento fuerte domina la turbulencia mecánica.
 
 </details>
 
@@ -45,7 +45,7 @@ Un **seiche**: una oscilación estacionaria de la dársena con su **periodo prop
 
 <details><summary>Respuesta modelo</summary>
 
-El **transporte de Ekman** va **90° a la derecha del viento** (HN): con viento del norte, **hacia el oeste**, mar adentro. El agua superficial se aleja de la costa, el nivel baja ligeramente junto a ella y **sube agua profunda, fría y rica en nutrientes**: es el **afloramiento**. Por eso el agua está fría en verano y las rías son tan productivas. En invierno, con viento del sur, hay hundimiento.
+El **transporte de Ekman** va **90° a la derecha del viento** (HN): con viento del norte, **hacia el oeste, mar adentro**. El agua superficial se aleja y **sube agua profunda, fría y rica en nutrientes**: **afloramiento**.
 
 </details>
 
@@ -53,7 +53,7 @@ El **transporte de Ekman** va **90° a la derecha del viento** (HN): con viento 
 
 <details><summary>Respuesta modelo</summary>
 
-La marea real no sigue a la Luna: es una **onda larga** que se propaga a √(gh) y **gira alrededor de puntos anfidrómicos**, donde la amplitud es nula. La amplitud local la fijan **la batimetría y la forma de la costa**. El Cantábrico recibe la onda del Atlántico, lejos de los anfidrómicos y con amplificación en la plataforma: **macromareal**. El Mediterráneo es una cuenca casi cerrada, conectada por el estrecho de Gibraltar, y la onda atlántica apenas entra: **micromareal**, con carreras comparables a la marea meteorológica.
+La marea es una **onda larga que gira alrededor de puntos anfidrómicos**, y su amplitud depende de la **batimetría y la costa**. El **Cantábrico** recibe la onda atlántica amplificada por la plataforma: **macromareal**. El **Mediterráneo** está casi cerrado y la onda apenas entra: **micromareal**.
 
 </details>
 
@@ -61,7 +61,7 @@ La marea real no sigue a la Luna: es una **onda larga** que se propaga a √(gh)
 
 <details><summary>Respuesta modelo</summary>
 
-El nivel es una suma: **SWL = nivel medio + marea astronómica + marea meteorológica**, y en la obra hay que añadir el oleaje (**set-up y run-up**, o la cresta) y la **subida del nivel del mar en la vida útil**. La **HAT solo es astronómica**: no incluye la meteorológica (borrasca y viento hacia la costa), que puede sumar decímetros o metros. Todo **referido a un cero** concreto. Y no hay que sumar los extremos sin más: mejor un análisis extremal del nivel total.
+**Nivel medio + marea astronómica + meteorológica**, más el **oleaje (set-up, run-up)** y la **subida del nivel en la vida útil**, todo **referido a un cero**. **La HAT solo es astronómica**: le falta la meteorológica, que suma decímetros o metros.
 
 </details>
 
