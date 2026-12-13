@@ -62,6 +62,7 @@ No quites nunca las **sesiones 3 y 5** (geotecnia), la **2** (refracción) ni el
 
 ## Material que usa el plan
 
+- **[Glosario](Glosario.md)** ([PDF para el Kindle](<Glosario (Kindle).pdf>)): unos 120 términos que salen en el plan y no se explican, de las 5 partes del temario.
 - **Para el Kindle** (69 preguntas de teoría con respuesta modelo: transformación del oleaje, viento, mareas, corrientes y nivel, geotecnia y las del simulacro):
   - [Respuestas cortas, de 3 a 5 líneas](<Preguntas de teoria - respuestas cortas (Kindle).pdf>): lo que pondrías en el examen. Son las mismas que hay en las sesiones.
   - [Respuestas largas](<Preguntas de teoria - respuestas largas (Kindle).pdf>): más explicadas, para entender el porqué.
