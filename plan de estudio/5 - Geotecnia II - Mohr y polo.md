@@ -11,7 +11,7 @@ El otro ejercicio de geotecnia que tienes del profesor (página 6 del PDF) pide 
 1. **Repaso de la sesión 3 (10 min).** Sin mirar, rehaz la tabla del [examen de 2025](<3 - Geotecnia I - perfiles de tensiones.md#examen-13-01-2025-ejercicio-22>) solo hasta z = 15 m.
 2. **Receta de Mohr (10 min).** Mira la [foto 2 de tus apuntes, plasticidad, Mohr y resistencia](<../06-geotecnia/apuntes/apuntes_02_plasticidad_y_ensayos.jpg>) y copia la [receta](#receta).
 3. **Ejercicio del profesor, punto A (35 min).** [PDF de ejercicios del profesor](<../examenes/2o parcial - Ejercicios del profesor (13-01-2026 y 13-01-2025).pdf>), página 6, apartados a) a d). Dibuja el círculo **a escala** en papel cuadriculado. La solución, mía, está [abajo](#ejercicio-del-profesor-punto-a).
-4. **[G2](#g2-círculo-de-mohr-con-τ) y [G3](#g3-rotura-drenada-y-sin-drenaje) (20 min).**
+4. **[G2](#g2-círculo-de-mohr-con-τ) y [G3](#g3-rotura-drenada-y-sin-drenaje) (20 min).** Todos los ejercicios de Mohr y rotura, con los círculos dibujados, están también en un [PDF](<../06-geotecnia/Ejercicios de Mohr y rotura (con solucion).pdf>) (incluye uno nuevo: ¿rompe el punto A?).
 5. **[Preguntas de teoría GT1 a GT12](#preguntas) (25 min).** Escribe en 3 a 5 líneas. Antes, mira las [fotos 3 y 4](<../06-geotecnia/apuntes/apuntes_03_reconocimiento_fondo_marino.jpg>) ([foto 4](<../06-geotecnia/apuntes/apuntes_04_ensayo_penetracion_y_cimentaciones.jpg>)). Si te sobra tiempo, hojea el [capítulo 5 de reconocimiento del fondo](<../06-geotecnia/Capitulo 5 - Reconocimiento del fondo marino.pdf>): págs. 14–15 (fases), 20 y 30–32 (geofísica), 42–51 (CPT y SPT) y 53 (seabed frente a downhole).
 
 ## Receta
