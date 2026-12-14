@@ -1,0 +1,569 @@
+{
+ "titulo": "Test Kahoot · Ingeniería de Integración",
+ "asignatura": "Ingeniería de Integración · UPM Navales · 2026/27",
+ "descripcion": "50 preguntas de los Kahoots de repaso de clase (bloques 5, 6 y 7). No son de exámenes anteriores. Las de verdadero/falso y de respuesta múltiple se han reescrito con cuatro opciones y una sola correcta.",
+ "etiqueta": "Kahoot",
+ "clave": "iint-kahoot-quiz-1",
+ "temas": {
+  "5": "B5 · Análisis de alternativas y selección del concepto (Kahoot 1)",
+  "6": "B6 · Definición del diseño y MDO (Kahoot 2)",
+  "7": "B7 · Implementación, interfaces e integración (Kahoot 2)"
+ },
+ "temas_cortos": {
+  "5": "B5 Alternativas",
+  "6": "B6 MDO",
+  "7": "B7 Interfaces"
+ },
+ "preguntas": [
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál es la principal diferencia entre arquitectura y diseño?",
+   "correcta": "La arquitectura define bloques y relaciones; el diseño concreta la solución",
+   "incorrectas": [
+    "No existe diferencia real: son dos nombres para la misma fase del proyecto",
+    "El diseño se realiza siempre antes que la arquitectura, que lo resume",
+    "La arquitectura solo estudia los costes y el diseño las prestaciones técnicas"
+   ],
+   "explicacion": "Arquitectura: bloques, funciones e interfaces. Diseño: dimensiones, componentes y valores concretos."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En una matriz de Pugh, ¿qué significa un «+»?",
+   "correcta": "Que es mejor que la referencia en ese criterio",
+   "incorrectas": [
+    "Que es la alternativa ganadora de la matriz",
+    "Que ese criterio tiene un peso positivo en la suma",
+    "Que la alternativa cumple el requisito asociado al criterio"
+   ],
+   "explicacion": "En Pugh: + mejor, 0 similar y − peor que la referencia (datum)."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué significa que una solución esté en el frente de Pareto?",
+   "correcta": "Que no se puede mejorar un criterio sin empeorar otro",
+   "incorrectas": [
+    "Que es la mejor solución posible y debe elegirse directamente",
+    "Que gana a las demás alternativas en la mayoría de los criterios",
+    "Que tiene la mayor suma ponderada para cualquier juego de pesos"
+   ],
+   "explicacion": "Estar en el frente no significa ser la mejor solución: solo que no se puede mejorar un criterio sin empeorar otro."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En Point-Based Design, normalmente…",
+   "correcta": "Se parte de una solución y se mejora iterativamente",
+   "incorrectas": [
+    "Se mantienen muchas alternativas abiertas hasta el final",
+    "Se comparan obligatoriamente las alternativas mediante AHP",
+    "Se eliminan siempre los diseños dominados antes de empezar"
+   ],
+   "explicacion": "Point-Based: una solución → iterar → mejorar."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué caracteriza mejor al Set-Based Design?",
+   "correcta": "Mantener varias posibilidades abiertas e ir restringiéndolas",
+   "incorrectas": [
+    "Optimizar una única solución mediante sucesivas iteraciones",
+    "Usar siempre criterios igualmente ponderados en la decisión",
+    "Elegir pronto la alternativa aparentemente mejor y desarrollarla a fondo"
+   ],
+   "explicacion": "Set-Based: varias posibilidades → aprender → restringir → converger."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cómo se aplica correctamente el método de Pugh?",
+   "correcta": "Comparando, eliminando, modificando y combinando alternativas, y volviendo a comparar",
+   "incorrectas": [
+    "Puntuando las alternativas una sola vez y eligiendo la de mayor puntuación",
+    "Asignando pesos con la escala de Saaty y calculando la suma ponderada",
+    "Eliminando las dominadas y escogiendo la de menor coste del frente de Pareto"
+   ],
+   "explicacion": "Pugh es iterativo: comparar → aprender → eliminar → modificar → combinar → volver a comparar."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Una alternativa obtiene en Pugh: +, +, 0, −, +. ¿Cuál es su puntuación global?",
+   "correcta": "+2",
+   "incorrectas": [
+    "+1",
+    "+4",
+    "+3"
+   ],
+   "explicacion": "Tres «+» menos un «−» = +2; el 0 no suma."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál sería mejor ejemplo de una MOE (medida de efectividad)?",
+   "correcta": "Porcentaje de misiones de rescate completadas con éxito",
+   "incorrectas": [
+    "Potencia instalada en la planta propulsora del buque",
+    "Espesor de las planchas del casco en la zona de proa",
+    "Velocidad máxima del buque en pruebas de mar con calma"
+   ],
+   "explicacion": "La MOE mide el resultado desde la perspectiva del usuario: el éxito de la misión."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál sería una MOP (medida de prestación)?",
+   "correcta": "Alcance del sensor",
+   "incorrectas": [
+    "Valoración global de una alternativa",
+    "Éxito de la misión",
+    "Personas rescatadas por año"
+   ],
+   "explicacion": "MOP = prestación técnica: velocidad, alcance, precisión, carga, tiempo de respuesta."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál de los siguientes es un parámetro de diseño?",
+   "correcta": "Capacidad de combustible",
+   "incorrectas": [
+    "Éxito de misión",
+    "Disponibilidad operacional",
+    "Número de personas rescatadas"
+   ],
+   "explicacion": "Parámetros de diseño: eslora, potencia instalada, combustible, tipo de sensor."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Cuál es una limitación de la matriz de Pugh tal como se plantea inicialmente?",
+   "correcta": "Todos los criterios tienen la misma importancia",
+   "incorrectas": [
+    "Exige conocer la utilidad de cada alternativa",
+    "Solo admite comparar dos alternativas a la vez",
+    "Necesita pesos calculados con la escala de Saaty"
+   ],
+   "explicacion": "En Pugh todos los criterios pesan igual al principio: es una de sus limitaciones."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Suma ponderada: Coste 40 %, Mantenibilidad 20 %, Disponibilidad 40 %. ¿Qué criterio tiene mayor influencia?",
+   "correcta": "Coste y Disponibilidad por igual",
+   "incorrectas": [
+    "Mantenibilidad",
+    "Coste",
+    "Disponibilidad"
+   ],
+   "explicacion": "Coste y Disponibilidad pesan ambos un 40 %."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En la escala de Saaty, un valor 9 indica…",
+   "correcta": "Importancia extrema",
+   "incorrectas": [
+    "Igual importancia",
+    "Importancia fuerte",
+    "Importancia moderada"
+   ],
+   "explicacion": "1 igual, 3 moderada, 5 fuerte, 7 muy fuerte, 9 extrema."
+  },
+  {
+   "tema": 5,
+   "pregunta": "En AHP, si A es 5 veces preferible a B, ¿qué valor aparece al comparar B frente a A?",
+   "correcta": "1/5",
+   "incorrectas": [
+    "−5",
+    "5",
+    "0"
+   ],
+   "explicacion": "La matriz de comparaciones de AHP es recíproca."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Una alternativa tiene utilidad 0,8 en prestaciones. ¿Qué significa?",
+   "correcta": "Que es bastante preferida: la utilidad expresa preferencias, no magnitudes físicas",
+   "incorrectas": [
+    "Que alcanza exactamente el 80 % de las prestaciones físicas máximas posibles",
+    "Que tiene un 80 % de probabilidad de cumplir todos sus requisitos de prestación",
+    "Que cuesta un 80 % de lo que cuesta la alternativa de referencia"
+   ],
+   "explicacion": "La utilidad representa preferencias del decisor, no una magnitud física."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Utilidad 0,9 en coste y 0,5 en prestaciones, con pesos del 50 % cada uno. ¿Utilidad global?",
+   "correcta": "0,70",
+   "incorrectas": [
+    "0,90",
+    "0,45",
+    "1,40"
+   ],
+   "explicacion": "0,5·0,9 + 0,5·0,5 = 0,70."
+  },
+  {
+   "tema": 5,
+   "pregunta": "A: utilidad 0,6 segura. B: 50 % de obtener 1 y 50 % de obtener 0. ¿Cuál tiene mayor utilidad esperada?",
+   "correcta": "A",
+   "incorrectas": [
+    "B",
+    "No puede calcularse",
+    "Son iguales"
+   ],
+   "explicacion": "UE(A) = 0,6; UE(B) = 0,5·1 + 0,5·0 = 0,5."
+  },
+  {
+   "tema": 5,
+   "pregunta": "A domina a B si…",
+   "correcta": "A no es peor en ninguno y es mejor en al menos uno",
+   "incorrectas": [
+    "La suma ponderada de A es mayor que la de B",
+    "A es estrictamente mejor que B en todos los criterios",
+    "A gana a B en más criterios de los que pierde"
+   ],
+   "explicacion": "Dominar no es ganar en más criterios: es no perder en ninguno y ganar en alguno."
+  },
+  {
+   "tema": 5,
+   "pregunta": "A cuesta 100 y alcanza 500 km. B cuesta 120 y alcanza 500 km. Se quiere minimizar coste y maximizar alcance. ¿Qué ocurre?",
+   "correcta": "A domina a B",
+   "incorrectas": [
+    "B domina a A",
+    "Hacen falta obligatoriamente pesos para decidir",
+    "Ninguna domina a la otra"
+   ],
+   "explicacion": "A es igual en alcance y mejor en coste."
+  },
+  {
+   "tema": 5,
+   "pregunta": "A cuesta 100 y tiene 8 h de autonomía. B cuesta 80 y tiene 6 h. ¿Existe dominancia?",
+   "correcta": "Ninguna domina a la otra",
+   "incorrectas": [
+    "Depende de la escala de Saaty",
+    "A domina a B",
+    "B domina a A"
+   ],
+   "explicacion": "A gana en autonomía y B en coste."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué hace falta para identificar las alternativas no dominadas mediante Pareto?",
+   "correcta": "Saber si cada criterio se maximiza o se minimiza",
+   "incorrectas": [
+    "Conocer los pesos de todos los criterios",
+    "Calcular la utilidad global de cada alternativa",
+    "Tener una alternativa de referencia (datum)"
+   ],
+   "explicacion": "Pareto no necesita pesos: solo el sentido de cada criterio."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Una alternativa pertenece al frente de Pareto. ¿Qué podemos afirmar?",
+   "correcta": "Ninguna alternativa disponible la domina",
+   "incorrectas": [
+    "Obtendrá la máxima puntuación en la matriz de Pugh",
+    "Tiene la mayor utilidad global de todas las alternativas",
+    "Es la alternativa óptima y la que hay que seleccionar"
+   ],
+   "explicacion": "No significa que sea la óptima ni la de mayor utilidad: solo que no está dominada."
+  },
+  {
+   "tema": 5,
+   "pregunta": "¿Qué aspecto NO es característico del Point-Based Design?",
+   "correcta": "Explorar varias alternativas en paralelo",
+   "incorrectas": [
+    "Partir de una solución inicial",
+    "Modificar la solución e iterar",
+    "Intentar hacer funcionar esa solución"
+   ],
+   "explicacion": "Explorar en paralelo es propio del Set-Based Design."
+  },
+  {
+   "tema": 5,
+   "pregunta": "Tras aplicar Pareto quedan 5 no dominadas. ¿Qué harías si necesitas seleccionar una sola?",
+   "correcta": "Incorporar preferencias mediante pesos, utilidad u otro método de decisión",
+   "incorrectas": [
+    "Elegir automáticamente la de menor coste porque es la más segura",
+    "Volver a incluir las dominadas para tener más información",
+    "Elegir cualquiera, porque al estar en el frente son equivalentes entre sí"
+   ],
+   "explicacion": "Pareto solo elimina las claramente inferiores; para elegir hay que introducir preferencias."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Implementar un producto significa principalmente…",
+   "correcta": "Convertir el diseño en algo real",
+   "incorrectas": [
+    "Ensamblar todos los subsistemas",
+    "Optimizar el sistema completo",
+    "Validar la necesidad del usuario"
+   ],
+   "explicacion": "Fabricar, comprar, reutilizar, modificar o desarrollar software."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué relación hay entre implementar e integrar?",
+   "correcta": "Son procesos distintos: implementar crea los elementos e integrar los une",
+   "incorrectas": [
+    "Son el mismo proceso con dos nombres distintos según la norma usada",
+    "Integrar es la parte de la implementación que se hace en el astillero",
+    "Implementar se hace siempre después de integrar todos los subsistemas"
+   ],
+   "explicacion": "Implementar no es integrar."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Cuál NO es uno de los cuatro tipos canónicos de interfaz?",
+   "correcta": "Flujo de requisitos",
+   "incorrectas": [
+    "Conexión física",
+    "Flujo de energía",
+    "Flujo de información"
+   ],
+   "explicacion": "Canónicos: conexión física y flujos de energía, masa e información."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En MDO, ¿qué sería una variable de diseño?",
+   "correcta": "Eslora del buque",
+   "incorrectas": [
+    "Precio del combustible",
+    "Gravedad",
+    "Resistencia calculada"
+   ],
+   "explicacion": "Precio del combustible = parámetro; gravedad = constante; resistencia = variable de estado."
+  },
+  {
+   "tema": 6,
+   "pregunta": "En MDO, ¿qué sería una variable de estado?",
+   "correcta": "Resistencia al avance",
+   "incorrectas": [
+    "Densidad del agua",
+    "Precio del combustible",
+    "Manga seleccionada"
+   ],
+   "explicacion": "Es un resultado interno calculado por los modelos."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Una solución cumple todas las restricciones. ¿Qué se puede afirmar?",
+   "correcta": "Que es viable, pero no necesariamente óptima",
+   "incorrectas": [
+    "Que es la solución óptima del problema",
+    "Que ya no hace falta seguir optimizando",
+    "Que domina a todas las demás soluciones"
+   ],
+   "explicacion": "Viable no es lo mismo que óptima."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Según las diapositivas, ¿cuáles son ideas clave del MDO?",
+   "correcta": "Todas: acoplamiento, mejor compromiso, análisis integrado y explorar combinaciones",
+   "incorrectas": [
+    "Solo que las decisiones de una disciplina afectan a las demás disciplinas",
+    "Solo buscar el mejor compromiso entre prestaciones, coste y restricciones",
+    "Solo analizar el sistema integrado y explorar muchas combinaciones de diseño"
+   ],
+   "explicacion": "Las cuatro aparecen como ideas clave del MDO."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Cuál sería un objetivo de optimización?",
+   "correcta": "Minimizar consumo",
+   "incorrectas": [
+    "Cumplir estabilidad",
+    "Autonomía ≥ 4.000 NM",
+    "Velocidad ≥ 25 kn"
+   ],
+   "explicacion": "Estabilidad, autonomía ≥ 4.000 NM y velocidad ≥ 25 kn son restricciones."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Por qué MDO analiza conjuntamente varias disciplinas?",
+   "correcta": "Porque interactúan entre ellas",
+   "incorrectas": [
+    "Para eliminar restricciones",
+    "Para reducir los requisitos",
+    "Para evitar modelos físicos"
+   ],
+   "explicacion": "Las decisiones de una disciplina afectan a las demás."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué documento define «qué acordamos entre ambos lados» de una interfaz?",
+   "correcta": "ICD",
+   "incorrectas": [
+    "IRD",
+    "IDD",
+    "CDR"
+   ],
+   "explicacion": "IRD = qué necesito; ICD = qué acordamos; IDD = cómo lo implemento."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué describe principalmente un IDD?",
+   "correcta": "Cómo implemento mi lado",
+   "incorrectas": [
+    "Qué acuerdan ambas partes",
+    "Qué necesita la interfaz",
+    "Cómo valido el sistema"
+   ],
+   "explicacion": "IDD = Interface Definition Document: cómo implemento mi lado."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Un cable Ethernet que alimenta y transmite datos a un equipo, ¿qué tipos de interfaz representa?",
+   "correcta": "Varios a la vez: conexión física, energía e información",
+   "incorrectas": [
+    "Solo una conexión física entre los dos equipos",
+    "Solo un flujo de información entre sistemas",
+    "Ninguno canónico: es un flujo de requisitos"
+   ],
+   "explicacion": "Una misma conexión puede ser a la vez conexión física, flujo de energía eléctrica y de información."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué suele hacer más delicada una interfaz externa?",
+   "correcta": "Une distintas responsabilidades",
+   "incorrectas": [
+    "Siempre es bidireccional",
+    "Siempre utiliza software",
+    "No puede probarse"
+   ],
+   "explicacion": "Conecta elementos bajo distintas responsabilidades de diseño, suministro u operación."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Dos equipos funcionan perfectamente por separado, pero fallan al conectarlos. ¿Dónde buscarías primero?",
+   "correcta": "En sus interfaces",
+   "incorrectas": [
+    "En la CDR",
+    "En los stakeholders",
+    "En la arquitectura funcional"
+   ],
+   "explicacion": "Muchos fallos ocurren entre componentes que por sí solos son correctos."
+  },
+  {
+   "tema": 6,
+   "pregunta": "¿Qué caracteriza principalmente a BLISS?",
+   "correcta": "Coordina el nivel sistema y las disciplinas",
+   "incorrectas": [
+    "Utiliza exclusivamente inteligencia artificial",
+    "Optimiza cada disciplina de forma aislada",
+    "Elimina el nivel de sistema del problema"
+   ],
+   "explicacion": "BLISS trabaja en dos niveles (disciplina y sistema) más coordinación."
+  },
+  {
+   "tema": 6,
+   "pregunta": "El diseño A cuesta menos y el B consume menos; ambos cumplen requisitos. ¿Cuál es mejor?",
+   "correcta": "Depende del compromiso entre objetivos",
+   "incorrectas": [
+    "Siempre A, porque el coste manda",
+    "Siempre B, porque el consumo manda",
+    "Son equivalentes al cumplir ambos"
+   ],
+   "explicacion": "No siempre existe una única solución mejor en todo."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Si cada disciplina encuentra individualmente su óptimo, ¿qué pasa con el sistema completo?",
+   "correcta": "No está garantizado que el sistema esté optimizado",
+   "incorrectas": [
+    "El sistema completo queda optimizado automáticamente",
+    "El sistema es óptimo si se cumplen todas las restricciones",
+    "Solo hace falta repetir el cálculo de la disciplina más cara"
+   ],
+   "explicacion": "El óptimo de cada disciplina no garantiza el óptimo del sistema."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Aumentamos la velocidad del buque. ¿Qué cadena es más coherente?",
+   "correcta": "Más velocidad → más potencia → más peso → más resistencia",
+   "incorrectas": [
+    "Más velocidad → menos resistencia → más autonomía del buque",
+    "Más velocidad → menos potencia necesaria → menos peso total",
+    "Más velocidad → menos combustible a bordo → más peso en rosca"
+   ],
+   "explicacion": "Es el problema del acoplamiento entre disciplinas."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Un optimizador encuentra una solución desde cierto diseño inicial. ¿Es seguro que sea el óptimo global?",
+   "correcta": "No necesariamente",
+   "incorrectas": [
+    "Sí, si usa gradientes",
+    "Sí, si cumple requisitos",
+    "Sí, si minimiza un objetivo"
+   ],
+   "explicacion": "Puede ser un óptimo local; depende del punto de partida y del algoritmo."
+  },
+  {
+   "tema": 6,
+   "pregunta": "Se reduce peso quitando espacio de mantenimiento y se siguen cumpliendo las prestaciones. ¿Qué problema tiene?",
+   "correcta": "No considera la mantenibilidad",
+   "incorrectas": [
+    "Le falta el análisis hidrodinámico",
+    "Ninguno: es la solución óptima",
+    "Le sobran restricciones al problema"
+   ],
+   "explicacion": "Es una optimización local que empeora otra dimensión del sistema."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Un radar envía la velocidad en nudos y el receptor la interpreta en m/s. Ambos equipos funcionan bien. ¿Qué ha fallado?",
+   "correcta": "La definición de la interfaz",
+   "incorrectas": [
+    "La fabricación de los equipos",
+    "La implementación física del cableado",
+    "La arquitectura interna del radar"
+   ],
+   "explicacion": "Hay que definir significado, formato y unidades de los datos."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Dónde debería definirse que un dato se envía en nudos y no en m/s?",
+   "correcta": "ICD",
+   "incorrectas": [
+    "Plan de integración",
+    "Solo en el IDD",
+    "CDR"
+   ],
+   "explicacion": "El ICD define unidades, mensajes y protocolos acordados entre ambos lados."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Un equipo aumenta de peso. ¿Qué razonamiento representa mejor la Ingeniería de Integración?",
+   "correcta": "Analizar impactos en varias disciplinas",
+   "incorrectas": [
+    "Aceptarlo si el equipo sigue funcionando",
+    "Revisar solo el cálculo de estructuras",
+    "Cambiar el equipo inmediatamente"
+   ],
+   "explicacion": "Un cambio en un subsistema puede afectar a otros."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Si una interfaz está perfectamente especificada, ¿hacen falta pruebas de integración?",
+   "correcta": "Sí: las interfaces se verifican durante la integración",
+   "incorrectas": [
+    "No: una buena especificación sustituye a las pruebas",
+    "Solo si la interfaz es externa al sistema",
+    "Solo si lo exige la CDR para ese subsistema"
+   ],
+   "explicacion": "Las interfaces se verifican durante la integración aunque estén bien especificadas."
+  },
+  {
+   "tema": 7,
+   "pregunta": "Un equipo pesa más, consume más potencia y necesita más refrigeración. ¿Mejor decisión?",
+   "correcta": "Evaluar el impacto global",
+   "incorrectas": [
+    "Aumentar la refrigeración",
+    "Sustituirlo siempre",
+    "Aumentar la potencia instalada"
+   ],
+   "explicacion": "Visión de sistema, no parches locales."
+  },
+  {
+   "tema": 7,
+   "pregunta": "¿Qué significan las siglas CDR?",
+   "correcta": "Critical Design Review",
+   "incorrectas": [
+    "Configuration Design Review",
+    "Comprehensive Design Review",
+    "Concept Design Review"
+   ],
+   "explicacion": "La CDR aprueba el diseño final y da luz verde a fabricar."
+  }
+ ]
+}

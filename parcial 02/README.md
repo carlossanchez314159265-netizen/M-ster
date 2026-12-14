@@ -6,6 +6,9 @@ Test de práctica de los **bloques 5 a 11** de las presentaciones IINT 2026/27 d
 |---|---|
 | [Test interactivo](test_interactivo.html) | 96 preguntas autocorregibles con filtro por bloque, barajado, explicación al momento e historial de fallos («Repasar falladas», «Ver mis fallos»). Descárgalo y ábrelo en el navegador |
 | [Test en Markdown](TEST.md) | Las mismas preguntas con la solución desplegable |
+| [Test Kahoot](test_kahoot.html) | 50 preguntas de los Kahoots de repaso de clase (bloques 5, 6 y 7), con el mismo diseño e historial de fallos propio |
+| [Test Kahoot en Markdown](TEST_KAHOOT.md) | Las preguntas del Kahoot con la solución desplegable |
+| [Kahoots (PDF)](Kahoots_IDI_preguntas_y_respuestas.pdf) | Las preguntas y respuestas originales de los Kahoots |
 
 | Bloque | Tema | Preguntas |
 |---|---|---|
@@ -18,3 +21,7 @@ Test de práctica de los **bloques 5 a 11** de las presentaciones IINT 2026/27 d
 | B11 | Adaptación de la ingeniería de sistemas (tailoring) | 10 |
 
 Algunas preguntas tienen cálculos cortos (Pugh, suma ponderada, utilidad esperada, P × I), que se hacen de cabeza. El banco de preguntas está en `herramientas/bancos/iint_parcial2.json`.
+
+## Test Kahoot
+
+Sale de los Kahoots de repaso de clase (no de exámenes anteriores): Kahoot 1 = bloque 5 (24 preguntas) y Kahoot 2 = bloques 6 y 7 (26 preguntas). Las de verdadero/falso y las de varias respuestas se han reescrito para tener cuatro opciones con una sola correcta, y se han alargado algunas incorrectas para que la longitud no delate la respuesta. Banco: `herramientas/bancos/iint_kahoot.json`.
