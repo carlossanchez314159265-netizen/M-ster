@@ -48,6 +48,10 @@ Comprobación con el dibujo: la cuerda desde el polo mide 2R·cos 20° = 98,2 kP
 
 **d) Punto B:** con c' = 0 y φ' = 30°, la menor σ'3 que aguanta sin romper es σ'3 = σ'1·tan²(45° − 15°) = 200/3 = **66,7 kPa**. Si σ'3 bajara de ahí, el círculo tocaría la envolvente y el suelo rompería.
 
+De dónde sale la fórmula: el círculo de rotura es tangente a la envolvente; en el triángulo origen–centro–T hay un ángulo recto en T, así que **sen φ' = R/c = (σ'1 − σ'3)/(σ'1 + σ'3)**. Con φ' = 30°: 200 − σ'3 = 0,5·(200 + σ'3) → σ'3 = 66,7.
+
+![Apartado d: círculo de rotura tangente a la envolvente](<img/mohr_rotura_apartado_d.png>)
+
 </details>
 
 ## G2. Círculo de Mohr con τ
