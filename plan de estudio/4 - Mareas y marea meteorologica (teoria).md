@@ -20,6 +20,10 @@
 
 Oscilación periódica del nivel por la **atracción de la Luna y el Sol**, **predecible con años de antelación**. La fuerza generadora es la **atracción local menos la del centro de la Tierra**: hacia la Luna en la cara cercana y al revés en la lejana. Resultado: **dos abultamientos**.
 
+**Croquis** (en el examen basta con dibujar los tres pasos a mano):
+
+![Croquis: atracción de la Luna, fuerza de marea y dos abultamientos](<img/croquis_marea_dos_abultamientos.png>)
+
 </details>
 
 **2. ¿Por qué el Sol, con mucha más masa que la Luna, produce menos marea?**
