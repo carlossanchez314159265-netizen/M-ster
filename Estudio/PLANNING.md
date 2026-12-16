@@ -1,5 +1,28 @@
 # Planning de estudio – Economía y Gestión Marítimo-Portuaria
 
+## Plan final: examen del 17 dic (3 h en total)
+
+Qué entra:
+- **David**: contabilidad de costes, para redactar.
+- **Puertos (Parra)**: tipo test.
+- **Capell**: tipo test, con poco peso.
+
+Elena no entra en este examen y macroeconomía se evalúa con el trabajo.
+
+| Tiempo | Qué hacer | Material |
+|---|---|---|
+| 0:00 – 0:20 | Leer los esquemas de las 10 preguntas y la chuleta final | [`David/CONTABILIDAD_COSTES_DESARROLLO.md`](David/CONTABILIDAD_COSTES_DESARROLLO.md) |
+| 0:20 – 1:20 | Escribir de memoria las 5 más probables (1, 3, 6, 7 y 9), unos 10 min cada una, y corregir con la respuesta modelo | Mismo archivo |
+| 1:20 – 1:30 | Descanso | — |
+| 1:30 – 1:50 | Leer las «Cifras que caen fácil» de Puertos y Capell | [`Puertos y Capell/README.md`](Puertos%20y%20Capell/README.md) |
+| 1:50 – 2:30 | Test de Puertos: filtros «Ley de puertos» y «Gobernanza» | [`test_puertos_capell.html`](Puertos%20y%20Capell/test_puertos_capell.html) |
+| 2:30 – 2:45 | Test de Capell: los dos filtros de Capell | Mismo test |
+| 2:45 – 3:00 | «Repasar falladas» hasta no fallar ninguna y releer la chuleta de David | Test y chuleta |
+
+**Mañana antes del examen:** solo la chuleta de David y «Ver mis fallos» del test.
+
+---
+
 > Hoy: 13 nov 2026. **Examen Elena Seco: 23 nov 2026**. **Resto de la asignatura: 17 dic 2026.**
 
 ## Partes
