@@ -16,7 +16,26 @@ Los modelos Femap de 2025-12 y 2026-07 no están aquí: súbelos si los tienes.
 
 Todo va en **mm, N y MPa** (1 MPa = 1 N/mm²). El material de los modelos es *AISI Carbon Steel 1022 Hot Rolled* de la biblioteca de Femap (el «A24»). Míralo en **Model → Material → Edit** y pon su E y su μ en el Excel (el modelo de 2024 trae μ = 0,29).
 
-> No he podido abrir Femap aquí: los menús salen de la guía de Femap de la rama y de Femap 2412. Si algún nombre no coincide exactamente en tu versión, busca el equivalente en el mismo menú. Los números que doy son **teóricos** (calculados en el Excel), no leídos del modelo.
+> No he podido abrir Femap aquí. Los menús de los apartados **A** y **1** están confirmados con las capturas del profesor (`../femap_profesor/`, Femap 2412 Student). Los del Data Table, Query y Transform salen de la guía de Femap de la rama y no aparecen en esas capturas: si algún nombre no coincide, busca el equivalente en el mismo menú. Los números que doy son **teóricos** (calculados en el Excel), no leídos del modelo.
+
+## A. Antes del examen: licencia y prueba (guías del profesor)
+
+**Licencia** (`../femap_profesor/Femap_licencia.pdf`). Si al abrir Femap no te pide el `license.dat`:
+
+1. **Help → Manage Licensing…**
+2. License Type: **FlexLM License Server**.
+3. En **License Location** pulsa los **tres puntos (…)**, aunque el círculo ya esté en verde.
+4. Se abre la carpeta `C:\Program Files\Siemens\Femap 2412 Student`: elige **license.dat** → **Abrir**.
+5. **Connect** → **OK**. Debe salir «Successful Connection».
+
+**Prueba de que calcula** (`../femap_profesor/Prueba_femap.pdf`, con una viga en voladizo de 1000 N):
+
+1. **Model → Analysis…** → en el Analysis Set Manager, **New…**
+2. Ponle un **título que reconozcas** (lo recomienda el profe, para no confundir Output Sets), Analysis Program **Simcenter Nastran**, Analysis Type **1..Static** → **OK**.
+3. **Analyze**. Se abre el Nastran Analysis Monitor y debe terminar en «Completed Successfully».
+4. Sigue con el apartado 1 para ver la deformada. Si la viga se mueve en la animación, todo funciona.
+
+Hazlo en casa con el modelo de un examen anterior antes del día del examen.
 
 ---
 
@@ -24,7 +43,7 @@ Todo va en **mm, N y MPa** (1 MPa = 1 N/mm²). El material de los modelos es *AI
 
 Los modelos de 2025 guardan **dos tipos** de resultados:
 
-- **NX NASTRAN Case 1**: análisis **estático**. Es el que vale para tensiones y cambios de dimensiones.
+- **NX NASTRAN Case 1** (en los modelos que calcules tú con Femap 2412 se llama **Simcenter NASTRAN Case 1**): análisis **estático**. Es el que vale para tensiones y cambios de dimensiones.
 - **Eigenvalue 1 −10,78…** (o −7,69 / −7,90): un modo de **pandeo**. Sus desplazamientos están **normalizados** (el máximo vale 1), así que **no son milímetros**. Solo sirven para ver la forma de pandeo y el factor de carga.
 
 **F5 (View → Select) → Deformed and Contour Data… → Output Set → NX NASTRAN Case 1.**
@@ -33,7 +52,9 @@ Los modelos de 2025 guardan **dos tipos** de resultados:
 
 ## 1. Ver los resultados en colores (para la captura)
 
-En F5 → **Deformed and Contour Data…**:
+Ruta de las capturas del profesor: **View → Select…** (F5) → **Deformed and Contour Data…** → **Output Set** (el de tu análisis) → **Output Vectors → Deform: Total Translation** → **OK**. En la ventana View Select marca **Deformed Style: Animate** (o *Deform*) y **Contour Style: Contour** → **OK**.
+
+En **Deformed and Contour Data…**:
 
 1. **Deform**: `Total Translation` o una componente (`T1`, `T2`, `T3` = desplazamiento en X, Y, Z).
 2. **Contour**: la magnitud que pidan:
