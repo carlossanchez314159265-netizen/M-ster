@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITULO}}</title>
+<style>
+:root{--bg:#eef2f4;--surface:#fff;--ink:#14232f;--muted:#5a6b78;--line:#d3dce2;--accent:#b4572a;--accent-ink:#fff;--ok:#1f7a4d;--ok-bg:#e1f2e8;--bad:#b3261e;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1820;--surface:#16222c;--ink:#e4ebf0;--muted:#93a4b1;--line:#2a3a47;--accent:#e08a5c;--accent-ink:#1a0f08;--ok:#5fcf93;--ok-bg:#15301f;--bad:#ff8a80;color-scheme:dark}}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;padding:20px 16px 48px}
+main{max-width:720px;margin:0 auto;display:grid;gap:16px}
+h1{font-size:clamp(24px,5vw,32px);line-height:1.15;margin:0}p{margin:0}.muted{color:var(--muted);font-size:14px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:600 15px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:11px 15px;cursor:pointer}
+button.p{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}button:disabled{opacity:.45}
+.chip{border-radius:999px;padding:8px 12px;font-size:14px;font-weight:500}.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h2{font-size:clamp(19px,3.6vw,23px);line-height:1.3;margin:0}
+textarea{width:100%;min-height:120px;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;resize:vertical}
+.modelo{background:var(--ok-bg);border-left:3px solid var(--ok);border-radius:0 8px 8px 0;padding:12px}
+h3{font-size:15px;margin:0}
+label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}input{accent-color:var(--accent);width:18px;height:18px;flex:none;margin:3px 0 0}
+.bar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.bar i{display:block;height:100%;background:var(--ok)}
+.sep{justify-content:space-between}
+</style></head><body><main>
+<header><h1>{{TITULO}}</h1><p class="muted">Escribe tu respuesta, compárala con el modelo y marca las ideas que incluiste. Preguntas originales sacadas de los apuntes; no son de exámenes anteriores.</p></header>
+<section class="box"><div class="row" id="temas"></div>
+<div class="row"><button class="chip" id="prio">Solo prioritarias</button><button class="chip" id="pend">Solo pendientes</button><button class="chip" id="mezcla">Barajar</button></div>
+<div class="bar"><i id="barra"></i></div><p class="muted" id="estado"></p></section>
+<section class="box" id="carta">
+<p class="muted" id="meta"></p><h2 id="preg"></h2>
+<textarea id="resp" aria-label="Tu respuesta" placeholder="Contesta aquí (o en papel, como en el examen)"></textarea>
+<button class="p" id="ver">Ver respuesta modelo</button>
+<div id="sol" hidden style="display:grid;gap:12px"><div class="modelo"><h3>Respuesta modelo</h3><p id="mod"></p></div>
+<div><h3>¿Qué ideas has incluido?</h3><div id="claves"></div></div><p class="muted" id="res"></p>
+<button class="p" id="guardar">Guardar y seguir</button></div>
+<div class="row sep"><button id="ant">Anterior</button><button id="sig">Saltar</button></div></section>
+<section class="box" id="vacio" hidden><h2>No queda ninguna pregunta en esta selección</h2><p>Cambia los filtros o quita «Solo pendientes» para repasarlas todas.</p></section>
+<button id="borrar">Borrar mi progreso</button>
+</main>
+<script>
+const Q={{DATOS}},CL="{{CLAVE}}",$=i=>document.getElementById(i);
+let P={};try{P=JSON.parse(localStorage.getItem(CL))||{}}catch(e){}
+let tema=null,prio=false,pend=false,mez=false,lista=[],i=0;
+const temas=[...new Set(Q.map(q=>q.t))],hecha=q=>P[q.id]===1;
+function save(){try{localStorage.setItem(CL,JSON.stringify(P))}catch(e){}}
+function filtra(){lista=Q.filter(q=>(!tema||q.t===tema)&&(!prio||q.p)&&(!pend||!hecha(q)));
+ if(mez)for(let a=lista.length-1;a>0;a--){const b=Math.floor(Math.random()*(a+1));[lista[a],lista[b]]=[lista[b],lista[a]]}i=0;pinta()}
+function chips(){$('temas').replaceChildren(...[null,...temas].map(t=>{const b=document.createElement('button');b.className='chip';b.textContent=t||'Todos';b.setAttribute('aria-pressed',t===tema);b.onclick=()=>{tema=t;chips();filtra()};return b}));
+ $('prio').setAttribute('aria-pressed',prio);$('pend').setAttribute('aria-pressed',pend);$('mezcla').setAttribute('aria-pressed',mez)}
+function estado(){const s=Q.filter(q=>(!tema||q.t===tema)&&(!prio||q.p)),d=s.filter(hecha).length,m=s.filter(q=>q.id in P&&!hecha(q)).length;
+ $('barra').style.width=(s.length?100*d/s.length:0)+'%';$('estado').textContent=`${d} de ${s.length} dominadas · ${m} incompletas`}
+function pinta(){estado();const v=!lista.length;$('vacio').hidden=!v;$('carta').hidden=v;if(v)return;const q=lista[i];
+ $('meta').textContent=`${i+1} de ${lista.length} · Tema ${q.t}${q.p?' · Prioritaria':''}${q.id in P?(hecha(q)?' · Dominada':` · Última vez ${Math.round(P[q.id]*100)} %`):''}`;
+ $('preg').textContent=q.q;$('resp').value='';$('sol').hidden=true;$('ver').hidden=false;$('mod').textContent=q.r;
+ $('claves').replaceChildren(...q.k.map(k=>{const l=document.createElement('label'),c=document.createElement('input');c.type='checkbox';c.onchange=cuenta;l.append(c,k);return l}));cuenta();
+ $('ant').disabled=i===0;$('sig').disabled=i>=lista.length-1}
+const marc=()=>$('claves').querySelectorAll('input:checked').length;
+function cuenta(){const n=lista[i].k.length,m=marc();$('res').textContent=m===n?'Completa: quedará como dominada.':`${m} de ${n} ideas: quedará pendiente para repasar.`}
+$('ver').onclick=()=>{$('sol').hidden=false;$('ver').hidden=true};
+$('guardar').onclick=()=>{const q=lista[i];P[q.id]=marc()/q.k.length;save();
+ if(pend&&hecha(q)){lista.splice(i,1);if(i>=lista.length)i=Math.max(0,lista.length-1)}else if(i<lista.length-1)i++;else{estado();filtra();return}pinta();$('preg').scrollIntoView({block:'center'})};
+$('ant').onclick=()=>{i--;pinta()};$('sig').onclick=()=>{i++;pinta()};
+$('prio').onclick=()=>{prio=!prio;chips();filtra()};$('pend').onclick=()=>{pend=!pend;chips();filtra()};$('mezcla').onclick=()=>{mez=!mez;chips();filtra()};
+$('borrar').onclick=()=>{if(confirm('¿Borrar todo tu progreso?')){P={};save();filtra()}};
+chips();filtra();
+</script></body></html>
