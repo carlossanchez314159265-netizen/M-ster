@@ -1,21 +1,17 @@
-# M-ster
+# Seguridad marítima
 
-Material del máster, organizado con **una rama por asignatura**. Esta rama (`main`) solo contiene este índice.
+Apuntes y material de la asignatura (máster). Trata la seguridad del buque y la investigación de accidentes marítimos.
 
-| Rama | Asignatura |
-| --- | --- |
-| `apoyo-logistico-integrado` | Apoyo logístico integrado (ALI) |
-| `oceanografia` | Oceanografía (83000111, plan 2023) — por bloques/temas |
-| `iint` | IINT 2026-27 — bloques y bibliografía |
-| `ship-dynamics` | Ship Dynamics (DB) |
-| `offshore-dynamics` | Offshore Dynamics (DAO) |
-| `ampliacion-matematicas` | Ampliación de matemáticas |
-| `diseno-plantas-energia-propulsion` | Diseño Integral de Plantas de Energía y Propulsión |
-| `economia-gestion-maritimo-portuarias` | Economía y gestión de empresas marítimo-portuarias |
-| `proceso-construccion-buques` | Proceso integral de construcción de buques |
-| `hch` | HCH (83000087, plan 2023) |
-| `diseno-estructuras-navales` | Diseño de Estructuras Navales |
+## Apuntes
 
-## Asignaciones por revisar
+| Tema | Contenido | Archivo | Páginas |
+| --- | --- | --- | --- |
+| 1 | Principios de seguridad industrial y marítima | [T01 - Principios de seguridad.pdf](<apuntes/T01 - Principios de seguridad.pdf>) | 50 |
+| 2 | Seguridad del buque: OMI, UE, sociedades de clasificación y Administración | [IASB_2026_tema_2.pdf](apuntes/IASB_2026_tema_2.pdf) | 19 |
+| 3 | Seguridad del diseño y las operaciones | [IASB_2026_tema_3.pdf](apuntes/IASB_2026_tema_3.pdf) | 17 |
+| 4 | Principios de investigación de accidentes marítimos | [IASB_2026_tema_4_ppios-iam.pdf](apuntes/IASB_2026_tema_4_ppios-iam.pdf) | 12 |
+| Sin número | Estudio del factor humano | [Estudio del factor humano.pdf](<apuntes/Estudio del factor humano.pdf>) | 25 |
+| 6 | Metodologías de análisis | [Tema 6 Analisis.pdf](<apuntes/Tema 6 Analisis.pdf>) | 29 |
+| 7 | Informes y recomendaciones de seguridad | [Tema 7 Informes y rs.pdf](<apuntes/Tema 7 Informes y rs.pdf>) | 11 |
 
-La asignatura de varios archivos se dedujo del nombre y no está confirmada. Con confianza muy baja: `ship-dynamics`, `offshore-dynamics`, `ampliacion-matematicas`, `diseno-plantas-energia-propulsion`, `economia-gestion-maritimo-portuarias` y `proceso-construccion-buques`. Con confianza baja: `hch`. Revisar y mover si alguna es incorrecta.
+El tema 5 no aparece con ese número entre los archivos; podría ser el del factor humano, sin confirmar.
